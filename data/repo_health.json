@@ -1,0 +1,7384 @@
+{
+ "fetched": "2026-12-01",
+ "repos": {
+  "001tmf/blatant-why": {
+   "pushed_at": "2026-10-16",
+   "archived": false
+  },
+  "0xtcg/aldy": {
+   "pushed_at": "2026-11-17",
+   "archived": false
+  },
+  "1234zou/mokit": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "2003100127/deepdlncud": {
+   "pushed_at": "2025-04-11",
+   "archived": false
+  },
+  "20171130/equivariant-nn-zoo": {
+   "pushed_at": "2022-08-09",
+   "archived": false
+  },
+  "23aibox/23aibox-dfinder": {
+   "pushed_at": "2022-11-06",
+   "archived": false
+  },
+  "23verse/pier": {
+   "pushed_at": "2022-04-21",
+   "archived": false
+  },
+  "3biocompbio/pyscomotif": {
+   "pushed_at": "2023-11-18",
+   "archived": false
+  },
+  "3d-beacons/3d-beacons-front-end": {
+   "pushed_at": "2026-09-07",
+   "archived": false
+  },
+  "3dem/dynamight": {
+   "pushed_at": "2025-09-18",
+   "archived": false
+  },
+  "3dmol/3dmol.js": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "50637/hnsppi_v1.1": {
+   "pushed_at": "2023-06-22",
+   "archived": false
+  },
+  "595693085/wgnn-dta": {
+   "pushed_at": "2022-06-18",
+   "archived": false
+  },
+  "5age-zhang/asfp": {
+   "pushed_at": "2021-02-05",
+   "archived": false
+  },
+  "9527567/ambermdrun": {
+   "pushed_at": "2026-06-27",
+   "archived": false
+  },
+  "a-r-j/graphein": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "a96123155/dti-mlcd": {
+   "pushed_at": "2020-05-12",
+   "archived": false
+  },
+  "aai-research-lab/fastmdxplora": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "aamini/chemprop": {
+   "pushed_at": "2021-07-29",
+   "archived": false
+  },
+  "abdelazim-abdelgawwad/easyparm": {
+   "pushed_at": "2026-05-21",
+   "archived": false
+  },
+  "abelavit/phoglystruct": {
+   "pushed_at": "2018-11-22",
+   "archived": false
+  },
+  "abelcarreras/dynaphopy": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "ablab-nthu/csar": {
+   "pushed_at": "2017-12-10",
+   "archived": false
+  },
+  "aboria/aboria": {
+   "pushed_at": "2019-05-19",
+   "archived": false
+  },
+  "aborrel/tox21bodymap": {
+   "pushed_at": "2020-04-21",
+   "archived": false
+  },
+  "accio/amidd": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "acellera/acegen-open": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "acellera/htmd": {
+   "pushed_at": "2026-10-23",
+   "archived": false
+  },
+  "acellera/moleculekit": {
+   "pushed_at": "2026-10-30",
+   "archived": false
+  },
+  "acesuit/mace": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "acesuit/mace-foundations": {
+   "pushed_at": "2026-08-26",
+   "archived": false
+  },
+  "acnash/rdrugtrajectory": {
+   "pushed_at": "2021-03-29",
+   "archived": false
+  },
+  "acylation/obsidian-chem": {
+   "pushed_at": "2025-10-01",
+   "archived": false
+  },
+  "adam-sam-brown/ksrepo": {
+   "pushed_at": "2017-07-12",
+   "archived": false
+  },
+  "adc-connect/adcc": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "adibayaseen/hemonet": {
+   "pushed_at": "2021-03-11",
+   "archived": false
+  },
+  "adicksonlab/wepy": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "admislf/minn-dti": {
+   "pushed_at": "2022-05-08",
+   "archived": false
+  },
+  "affjljoo3581/samsung-ai-challenge-for-scientific-discovery": {
+   "pushed_at": "2021-11-12",
+   "archived": false
+  },
+  "ag-peter/encodermap": {
+   "pushed_at": "2026-07-06",
+   "archived": false
+  },
+  "agentsmd/agents.md": {
+   "pushed_at": "2026-09-10",
+   "archived": false
+  },
+  "agentteam-taichuai/scienceclaw": {
+   "pushed_at": "2026-05-09",
+   "archived": false
+  },
+  "aibresearchmoldy/moldyv01": {
+   "pushed_at": "2025-05-12",
+   "archived": false
+  },
+  "aiidateam/aiida_core": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "ailabstw/dockcov2": {
+   "pushed_at": "2021-01-20",
+   "archived": false
+  },
+  "ailabstw/scdrug": {
+   "pushed_at": "2023-05-08",
+   "archived": false
+  },
+  "aiqm/aimnet": {
+   "pushed_at": "2019-11-21",
+   "archived": false
+  },
+  "aiqm/torchani": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "airi-institute/nabladft": {
+   "pushed_at": "2026-04-17",
+   "archived": false
+  },
+  "akensert/molgraph": {
+   "pushed_at": "2026-03-09",
+   "archived": false
+  },
+  "akiyamalab/cycpeptmp": {
+   "pushed_at": "2025-05-10",
+   "archived": false
+  },
+  "akiyamalab/cycpeptppb": {
+   "pushed_at": "2023-05-17",
+   "archived": false
+  },
+  "akiyamalab/restretto": {
+   "pushed_at": "2025-11-12",
+   "archived": false
+  },
+  "akiyamalab/spdrank": {
+   "pushed_at": "2019-08-06",
+   "archived": false
+  },
+  "aksub99/moldqn-pytorch": {
+   "pushed_at": "2023-03-24",
+   "archived": false
+  },
+  "aksub99/molecular-vae": {
+   "pushed_at": "2021-03-31",
+   "archived": false
+  },
+  "alanavc/bnreduction": {
+   "pushed_at": "2023-02-10",
+   "archived": false
+  },
+  "alanderos91/biosimulator.jl": {
+   "pushed_at": "2025-04-23",
+   "archived": false
+  },
+  "alanwilter/acpype": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "albert-lau-lab/tactics_protein_analysis": {
+   "pushed_at": "2024-02-08",
+   "archived": false
+  },
+  "albertopessia/drda": {
+   "pushed_at": "2026-09-16",
+   "archived": false
+  },
+  "alchemistry/alchemlyb": {
+   "pushed_at": "2026-11-01",
+   "archived": false
+  },
+  "ale94mleon/bindflow": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "ale94mleon/moldrug": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "alepandini/mdsubsampler": {
+   "pushed_at": "2024-07-24",
+   "archived": false
+  },
+  "algbio/emerald": {
+   "pushed_at": "2026-06-15",
+   "archived": false
+  },
+  "alibaba/graph-gpt": {
+   "pushed_at": "2026-04-07",
+   "archived": false
+  },
+  "aligfellow/graphrc": {
+   "pushed_at": "2026-10-12",
+   "archived": false
+  },
+  "aligfellow/xyzrender": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "alijam82/mdipa": {
+   "pushed_at": "2021-12-23",
+   "archived": false
+  },
+  "alirezabk1382927-sys/plant-compound-extractor": {
+   "missing": true
+  },
+  "alisn72/dpct": {
+   "pushed_at": "2020-10-02",
+   "archived": false
+  },
+  "allen-tildesley/examples": {
+   "pushed_at": "2026-10-30",
+   "archived": false
+  },
+  "alma-revers/bahama": {
+   "pushed_at": "2022-07-07",
+   "archived": false
+  },
+  "alncat/opusdsd": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "alphamind-club/mlpa": {
+   "pushed_at": "2024-07-16",
+   "archived": false
+  },
+  "alterlab-ieu/alterlab-academic-skills": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "alubbock/thunor-web": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "alvesvm/scam_detective": {
+   "pushed_at": "2021-06-09",
+   "archived": false
+  },
+  "amara86/bio-gats": {
+   "pushed_at": "2021-03-15",
+   "archived": false
+  },
+  "amaslan/dimelo-seq": {
+   "pushed_at": "2022-03-30",
+   "archived": false
+  },
+  "amathelier/dnashapedtfbs": {
+   "pushed_at": "2018-06-11",
+   "archived": false
+  },
+  "amber-md/pytraj": {
+   "pushed_at": "2026-03-06",
+   "archived": false
+  },
+  "ambf0632/compounddb4j": {
+   "pushed_at": "2024-10-09",
+   "archived": false
+  },
+  "ambuj-uf/apop": {
+   "pushed_at": "2022-02-10",
+   "archived": false
+  },
+  "amisteromid/simorgh": {
+   "pushed_at": "2026-10-09",
+   "archived": false
+  },
+  "ammvitor/cat": {
+   "pushed_at": "2018-11-23",
+   "archived": false
+  },
+  "amsswanglab/guidingnet": {
+   "pushed_at": "2020-08-09",
+   "archived": false
+  },
+  "andeplane/atomify": {
+   "pushed_at": "2026-11-09",
+   "archived": false
+  },
+  "andreabeccari/molecular_anatomy": {
+   "pushed_at": "2021-05-31",
+   "archived": false
+  },
+  "andrecamara/kronrlsmkl": {
+   "pushed_at": "2016-06-27",
+   "archived": false
+  },
+  "andrewneteye4343/scdock": {
+   "pushed_at": "2026-07-28",
+   "archived": false
+  },
+  "angelruizmoreno/jupyter_dock": {
+   "pushed_at": "2023-10-30",
+   "archived": false
+  },
+  "anhnda/adrpmodels": {
+   "pushed_at": "2020-10-13",
+   "archived": false
+  },
+  "annialeksandra/combind": {
+   "pushed_at": "2022-06-12",
+   "archived": false
+  },
+  "antismash/antismash": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "antuneslab/rmsx": {
+   "pushed_at": "2026-07-20",
+   "archived": false
+  },
+  "antwiser/chemfh": {
+   "pushed_at": "2024-04-29",
+   "archived": false
+  },
+  "anyolabs/molai-publication": {
+   "pushed_at": "2024-11-11",
+   "archived": false
+  },
+  "apax-hub/apax": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "aqlaboratory/pnerf": {
+   "pushed_at": "2019-07-22",
+   "archived": false
+  },
+  "aranyics/redcm": {
+   "pushed_at": "2021-04-19",
+   "archived": false
+  },
+  "arefeen/tapas": {
+   "pushed_at": "2020-05-16",
+   "archived": false
+  },
+  "aresio/fumoso": {
+   "pushed_at": "2019-01-04",
+   "archived": false
+  },
+  "aresio/hyperbeta": {
+   "pushed_at": "2025-05-26",
+   "archived": false
+  },
+  "aretasg/dockit": {
+   "pushed_at": "2020-09-09",
+   "archived": false
+  },
+  "arm61/pylj": {
+   "pushed_at": "2026-10-14",
+   "archived": false
+  },
+  "arnab28122000/talindrew-mcp": {
+   "pushed_at": "2026-10-27",
+   "archived": false
+  },
+  "arneschneuing/diffsbdd": {
+   "pushed_at": "2025-06-25",
+   "archived": false
+  },
+  "arohou/gp2s": {
+   "pushed_at": "2023-01-12",
+   "archived": false
+  },
+  "aromanro/hartreefock": {
+   "pushed_at": "2026-09-09",
+   "archived": false
+  },
+  "aromanro/pythoncompphys": {
+   "pushed_at": "2023-03-07",
+   "archived": false
+  },
+  "aromanro/solarsystem": {
+   "pushed_at": "2025-12-29",
+   "archived": false
+  },
+  "aropha/get-chemical-smiles-by-cas-or-name": {
+   "pushed_at": "2022-04-14",
+   "archived": false
+  },
+  "ary2260/openpom": {
+   "pushed_at": "2025-10-17",
+   "archived": false
+  },
+  "asad/smsd": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "asapdiscovery/asapdiscovery": {
+   "pushed_at": "2026-09-10",
+   "archived": false
+  },
+  "asarigun/awesome-denovo-papers": {
+   "pushed_at": "2023-11-21",
+   "archived": false
+  },
+  "asiomchen/molalchemy": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "askcos/askcos-core": {
+   "pushed_at": "2026-11-19",
+   "archived": true
+  },
+  "asm3-nist/dart-ms-dbb": {
+   "pushed_at": "2021-05-03",
+   "archived": false
+  },
+  "aspirincode/alphappimd": {
+   "pushed_at": "2024-06-09",
+   "archived": false
+  },
+  "aspirincode/awesome-ai4molconformation-md": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "aspirincode/papers-for-molecular-design-using-dl": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "aspuru-guzik-group/selfies": {
+   "pushed_at": "2025-05-17",
+   "archived": false
+  },
+  "astexuk/esp_dnn": {
+   "pushed_at": "2023-03-02",
+   "archived": false
+  },
+  "astrazeneca/awesome-drug-discovery-knowledge-graphs": {
+   "pushed_at": "2026-07-27",
+   "archived": false
+  },
+  "astrazeneca/awesome-drug-pair-scoring": {
+   "pushed_at": "2026-10-06",
+   "archived": false
+  },
+  "astrazeneca/chemicalx": {
+   "pushed_at": "2023-09-11",
+   "archived": false
+  },
+  "astrazeneca/diffabxl": {
+   "pushed_at": "2025-06-11",
+   "archived": false
+  },
+  "astrazeneca/fragler": {
+   "pushed_at": "2022-07-06",
+   "archived": false
+  },
+  "astrazeneca/kallisto": {
+   "pushed_at": "2024-02-01",
+   "archived": false
+  },
+  "astrazeneca/kgem-in-drug-discovery": {
+   "pushed_at": "2026-01-08",
+   "archived": false
+  },
+  "astrazeneca/skywalkr": {
+   "pushed_at": "2022-11-30",
+   "archived": false
+  },
+  "astrazeneca/stargazer": {
+   "pushed_at": "2023-08-14",
+   "archived": false
+  },
+  "atb-uq/pythinfilm": {
+   "pushed_at": "2025-02-21",
+   "archived": false
+  },
+  "atfrank/rnaposers": {
+   "pushed_at": "2022-07-18",
+   "archived": false
+  },
+  "atomconsortium/ampl": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "atomflow-ai/molecode": {
+   "pushed_at": "2026-06-04",
+   "archived": false
+  },
+  "atomicarchitects/datasets": {
+   "pushed_at": "2026-05-03",
+   "archived": false
+  },
+  "atomicarchitects/dens": {
+   "pushed_at": "2025-02-11",
+   "archived": false
+  },
+  "atomicarchitects/equiformer": {
+   "pushed_at": "2025-02-11",
+   "archived": false
+  },
+  "atomicarchitects/equiformer_v2": {
+   "pushed_at": "2026-04-10",
+   "archived": false
+  },
+  "atomicarchitects/equiformer_v3": {
+   "pushed_at": "2026-04-17",
+   "archived": false
+  },
+  "atomicarchitects/symphony": {
+   "pushed_at": "2025-02-24",
+   "archived": false
+  },
+  "atomistic-machine-learning/schnetpack": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "atomisticnet/aenet": {
+   "pushed_at": "2026-10-11",
+   "archived": false
+  },
+  "atomscience-org/ampl": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "augmented-nature/alphafold-mcp-server": {
+   "pushed_at": "2025-12-21",
+   "archived": false
+  },
+  "augmented-nature/chembl-mcp-server": {
+   "pushed_at": "2025-12-21",
+   "archived": false
+  },
+  "augmented-nature/pubchem-mcp-server": {
+   "pushed_at": "2025-12-21",
+   "archived": false
+  },
+  "augus1999/bayesian-flow-network-for-chemistry": {
+   "pushed_at": "2026-11-17",
+   "archived": false
+  },
+  "augustwester/gflownet": {
+   "pushed_at": "2023-09-07",
+   "archived": false
+  },
+  "ausaxs/ausaxs": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "autodesk/molecular-design-toolkit": {
+   "pushed_at": "2018-04-02",
+   "archived": false
+  },
+  "aveviort/hyperset": {
+   "pushed_at": "2024-05-10",
+   "archived": false
+  },
+  "avis-md/avis": {
+   "pushed_at": "2020-03-11",
+   "archived": false
+  },
+  "awfderry/collapse": {
+   "pushed_at": "2023-08-11",
+   "archived": false
+  },
+  "awslabs/dgl-lifesci": {
+   "pushed_at": "2023-11-01",
+   "archived": false
+  },
+  "awslabs/hcls-agent-skills": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "awslabs/quantum-computing-exploration-for-drug-discovery-on-aws": {
+   "pushed_at": "2026-08-11",
+   "archived": true
+  },
+  "azevedolab/sandres": {
+   "pushed_at": "2026-11-13",
+   "archived": false
+  },
+  "azminewasi/awesome-graph-research-icml2024": {
+   "pushed_at": "2024-11-16",
+   "archived": false
+  },
+  "azminewasi/awsome-compbio-bioinformatics": {
+   "pushed_at": "2024-04-15",
+   "archived": false
+  },
+  "azra3lzz/lagat": {
+   "pushed_at": "2022-08-31",
+   "archived": false
+  },
+  "backofenlab/peakhood": {
+   "pushed_at": "2022-09-01",
+   "archived": false
+  },
+  "baker-laboratory/rosettafold-all-atom": {
+   "pushed_at": "2026-05-18",
+   "archived": false
+  },
+  "bakerlabncsu/scope": {
+   "pushed_at": "2020-12-29",
+   "archived": false
+  },
+  "balajimadhvn/nayancode": {
+   "missing": true
+  },
+  "ball-project/ball": {
+   "pushed_at": "2026-06-15",
+   "archived": false
+  },
+  "banma12956/acrnet": {
+   "pushed_at": "2026-09-29",
+   "archived": false
+  },
+  "baojingxiao/apbscore": {
+   "pushed_at": "2020-08-06",
+   "archived": false
+  },
+  "barabasi-lab/ai-bind": {
+   "pushed_at": "2024-05-06",
+   "archived": false
+  },
+  "baranwa2/metabolicpathwayprediction": {
+   "pushed_at": "2023-10-16",
+   "archived": false
+  },
+  "barupal/exposome": {
+   "pushed_at": "2020-09-12",
+   "archived": false
+  },
+  "basf/molpipeline": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "bayer-group/xsmiles": {
+   "missing": true
+  },
+  "bbmdo/bioprotis": {
+   "pushed_at": "2026-07-16",
+   "archived": false
+  },
+  "becksteinlab/gromacswrapper": {
+   "pushed_at": "2026-11-21",
+   "archived": false
+  },
+  "belindabgarana/dmea": {
+   "pushed_at": "2023-11-06",
+   "archived": false
+  },
+  "ben1ahrens/claude-science-windows": {
+   "pushed_at": "2026-08-04",
+   "archived": false
+  },
+  "benb111/awesome-small-molecule-ml": {
+   "pushed_at": "2023-11-25",
+   "archived": false
+  },
+  "bene51/3dscript": {
+   "pushed_at": "2025-06-06",
+   "archived": false
+  },
+  "benedekrozemberczki/pdn": {
+   "pushed_at": "2025-12-28",
+   "archived": false
+  },
+  "benevolentai/deeplytough": {
+   "pushed_at": "2023-04-07",
+   "archived": false
+  },
+  "benevolentai/guacamol": {
+   "pushed_at": "2024-02-11",
+   "archived": false
+  },
+  "bengeof/qpoweredcompound2denovodrugpropmax": {
+   "pushed_at": "2021-12-18",
+   "archived": false
+  },
+  "bengeof/target2denovodrug": {
+   "pushed_at": "2022-01-22",
+   "archived": false
+  },
+  "benjaminviart/pickpocket": {
+   "pushed_at": "2021-04-12",
+   "archived": false
+  },
+  "benstaf/chemgan-challenge": {
+   "pushed_at": "2023-03-24",
+   "archived": false
+  },
+  "bgi2016/pssmhcpan": {
+   "pushed_at": "2017-02-24",
+   "archived": false
+  },
+  "bgruening/galaxytools": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "bhattacharya-lab/equipnas": {
+   "pushed_at": "2024-04-24",
+   "archived": false
+  },
+  "bhklab/pharmacodi_snakemake_pipeline": {
+   "pushed_at": "2021-11-17",
+   "archived": false
+  },
+  "bhklab/synergxdb": {
+   "pushed_at": "2024-10-30",
+   "archived": false
+  },
+  "bhklab/toxicogx": {
+   "pushed_at": "2023-03-09",
+   "archived": false
+  },
+  "bhlee1117/hybtrack": {
+   "pushed_at": "2018-04-30",
+   "archived": false
+  },
+  "bigcat-um/psnpbind-webapp": {
+   "pushed_at": "2022-08-08",
+   "archived": false
+  },
+  "bigchem/online-chem": {
+   "pushed_at": "2019-06-27",
+   "archived": false
+  },
+  "bigchem/transformer-cnn": {
+   "pushed_at": "2025-10-10",
+   "archived": false
+  },
+  "bimsbbioinfo/compassdock": {
+   "pushed_at": "2026-02-13",
+   "archived": false
+  },
+  "bimsbbioinfo/pocketvina": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "bindwell/plapt": {
+   "pushed_at": "2025-03-27",
+   "archived": false
+  },
+  "binghong-ml/retro_star": {
+   "pushed_at": "2022-07-09",
+   "archived": false
+  },
+  "bio-coding/pplkc-": {
+   "pushed_at": "2019-03-08",
+   "archived": false
+  },
+  "bio-ontology-research-group/multi-drug-embedding": {
+   "pushed_at": "2020-08-28",
+   "archived": false
+  },
+  "bio-phys/bioen": {
+   "pushed_at": "2026-10-27",
+   "archived": false
+  },
+  "bio-phys/mdbenchmark": {
+   "pushed_at": "2024-09-05",
+   "archived": false
+  },
+  "bio2bel/bio2bel": {
+   "pushed_at": "2021-11-03",
+   "archived": false
+  },
+  "biocheming/watvina": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "biocomputingup/ring-pymol": {
+   "pushed_at": "2025-09-17",
+   "archived": false
+  },
+  "biocore/q2-qemistree": {
+   "pushed_at": "2023-04-11",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_amber_md_setup": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_command-line": {
+   "pushed_at": "2025-03-12",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_cwl_tutorial": {
+   "pushed_at": "2025-03-12",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_godmd": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_haddock": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_ligand_parameterization": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_md_setup": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_protein-complex_md_setup": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "bioexcel/biobb_wf_virtual-screening": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "bioexcel/biobb_workflows": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "bioexcel/pymdsetup": {
+   "pushed_at": "2019-01-16",
+   "archived": false
+  },
+  "biogenies/countfitter": {
+   "pushed_at": "2025-07-01",
+   "archived": false
+  },
+  "bioinfkaustin/gromacs-on-colab": {
+   "pushed_at": "2023-10-06",
+   "archived": false
+  },
+  "bioinfomachinelearning/bio-diffusion": {
+   "pushed_at": "2025-05-30",
+   "archived": false
+  },
+  "bioinfomachinelearning/flowdock": {
+   "pushed_at": "2026-09-07",
+   "archived": false
+  },
+  "bioinfomachinelearning/posebench": {
+   "pushed_at": "2026-09-01",
+   "archived": false
+  },
+  "bioinformaticscsu/bnnr": {
+   "pushed_at": "2022-07-21",
+   "archived": false
+  },
+  "bioinformaticscsu/hgimc": {
+   "pushed_at": "2022-07-21",
+   "archived": false
+  },
+  "bioinformaticscsu/mlmc": {
+   "pushed_at": "2021-11-27",
+   "archived": false
+  },
+  "bioinformaticscsu/msbmf": {
+   "pushed_at": "2022-07-21",
+   "archived": false
+  },
+  "bioinformaticsiasbs/draw": {
+   "pushed_at": "2023-06-08",
+   "archived": false
+  },
+  "biolab/orange3": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "biomed-ai/graphsite": {
+   "pushed_at": "2024-08-03",
+   "archived": false
+  },
+  "biomed-ai/lmetalsite": {
+   "pushed_at": "2025-10-23",
+   "archived": false
+  },
+  "biomed-ai/molrep": {
+   "pushed_at": "2024-09-17",
+   "archived": false
+  },
+  "biomg/mcnn": {
+   "pushed_at": "2022-04-26",
+   "archived": false
+  },
+  "biopandas/biopandas": {
+   "pushed_at": "2026-10-17",
+   "archived": false
+  },
+  "biopython/biopython": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "biosystemsum/deepmol": {
+   "pushed_at": "2026-03-26",
+   "archived": false
+  },
+  "biotender-max/awesome-bio-agent-skills": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "bkellerlab/commonnnclustering": {
+   "pushed_at": "2025-12-05",
+   "archived": false
+  },
+  "blazerye/drugassist": {
+   "pushed_at": "2025-04-02",
+   "archived": false
+  },
+  "blevine37/pyspawn17": {
+   "pushed_at": "2026-01-04",
+   "archived": false
+  },
+  "bm2-lab/deepreac": {
+   "pushed_at": "2021-09-29",
+   "archived": false
+  },
+  "bm2-lab/drsim": {
+   "pushed_at": "2022-06-28",
+   "archived": false
+  },
+  "bm2-lab/fl-qsar": {
+   "pushed_at": "2020-12-10",
+   "archived": false
+  },
+  "boehringer-ingelheim/mol-jepa": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "boehringer-ingelheim/pypept": {
+   "pushed_at": "2025-11-05",
+   "archived": false
+  },
+  "boom5426/awesome-phenotypic-drug-discovery": {
+   "pushed_at": "2025-10-17",
+   "archived": false
+  },
+  "boom5426/awesome-virtual-cell": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "boutroslab/htsvis": {
+   "pushed_at": "2018-09-19",
+   "archived": false
+  },
+  "bowman-lab/enspara": {
+   "pushed_at": "2026-03-11",
+   "archived": false
+  },
+  "bracerino/umlip-interactive": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "bradyajohnston/molecularnodes": {
+   "pushed_at": "2026-11-24",
+   "archived": false
+  },
+  "bridgedb/bridgedb": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "broadinstitute/lincs-cell-painting": {
+   "pushed_at": "2022-08-04",
+   "archived": false
+  },
+  "brooksresearchgroup-um/pycharmm-workshop": {
+   "pushed_at": "2026-06-30",
+   "archived": false
+  },
+  "brsynth/retropathrl": {
+   "pushed_at": "2025-04-02",
+   "archived": false
+  },
+  "brsynth/rp2paths": {
+   "pushed_at": "2026-01-28",
+   "archived": false
+  },
+  "brucefan1983/gpumd": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "brucefan1983/molecular-dynamics-simulation": {
+   "pushed_at": "2026-01-26",
+   "archived": false
+  },
+  "bruninglab/warpdock": {
+   "pushed_at": "2023-10-12",
+   "archived": false
+  },
+  "bsdexabio/openmdlr-amber": {
+   "pushed_at": "2022-03-08",
+   "archived": false
+  },
+  "bthedragonmaster/pikachu": {
+   "pushed_at": "2026-08-31",
+   "archived": false
+  },
+  "burgerandreas/hip": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "by256/icsg3d": {
+   "pushed_at": "2023-02-15",
+   "archived": false
+  },
+  "bytedance/anewomni": {
+   "pushed_at": "2026-06-06",
+   "archived": false
+  },
+  "bytedance/protenix-dock": {
+   "pushed_at": "2025-03-24",
+   "archived": false
+  },
+  "c-motono/cryptothml": {
+   "pushed_at": "2025-07-24",
+   "archived": false
+  },
+  "c-zhou/yahs": {
+   "pushed_at": "2024-11-04",
+   "archived": false
+  },
+  "cailing20/fdce": {
+   "pushed_at": "2021-05-27",
+   "archived": false
+  },
+  "calebbell/thermo": {
+   "pushed_at": "2026-07-13",
+   "archived": false
+  },
+  "canisw/tf3p": {
+   "pushed_at": "2022-01-11",
+   "archived": false
+  },
+  "cansyl/deepscreen": {
+   "pushed_at": "2024-07-25",
+   "archived": false
+  },
+  "cansyl/druidom": {
+   "pushed_at": "2021-12-06",
+   "archived": false
+  },
+  "cansyl/mdeepred": {
+   "pushed_at": "2021-05-16",
+   "archived": false
+  },
+  "cao-lab-zcmu/mcnebula2": {
+   "pushed_at": "2026-08-19",
+   "archived": false
+  },
+  "caodh/surfdock": {
+   "pushed_at": "2025-09-29",
+   "archived": false
+  },
+  "carlesperez94/frag_pele": {
+   "pushed_at": "2021-08-06",
+   "archived": false
+  },
+  "carlocamilloni/structural-bioinformatics": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "carlssonlab/conformalpredictor": {
+   "pushed_at": "2025-01-20",
+   "archived": false
+  },
+  "carthurs/crimsonflowsolver": {
+   "pushed_at": "2022-01-23",
+   "archived": false
+  },
+  "case-esac/idrug": {
+   "pushed_at": "2020-05-25",
+   "archived": false
+  },
+  "cbdd/rdock": {
+   "pushed_at": "2026-07-01",
+   "archived": false
+  },
+  "cbi-society/cheminfotutorial1023": {
+   "pushed_at": "2023-10-26",
+   "archived": false
+  },
+  "cbigr/htsplotter": {
+   "pushed_at": "2023-06-07",
+   "archived": false
+  },
+  "cbioportal/cbioportal": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "cbouy/mols2grid": {
+   "pushed_at": "2025-12-27",
+   "archived": false
+  },
+  "cch1999/posecheck": {
+   "pushed_at": "2024-11-03",
+   "archived": false
+  },
+  "cclib/cclib": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "ccsb-scripps/autodock-vina": {
+   "pushed_at": "2026-10-15",
+   "archived": false
+  },
+  "cddleiden/drugex": {
+   "pushed_at": "2026-10-15",
+   "archived": false
+  },
+  "cddleiden/pcmol": {
+   "pushed_at": "2025-03-27",
+   "archived": false
+  },
+  "cddleiden/qsprpred": {
+   "pushed_at": "2026-09-11",
+   "archived": false
+  },
+  "cdk/cdk": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "cdk/cdkbook": {
+   "pushed_at": "2025-12-08",
+   "archived": false
+  },
+  "chaidiscovery/chai-lab": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "chainer/chainer-chemistry": {
+   "pushed_at": "2023-04-20",
+   "archived": false
+  },
+  "chang-group/geombd3": {
+   "pushed_at": "2024-07-05",
+   "archived": false
+  },
+  "chaninlab/hcvpred": {
+   "pushed_at": "2020-01-17",
+   "archived": false
+  },
+  "chao1224/chatdrug": {
+   "pushed_at": "2024-05-28",
+   "archived": false
+  },
+  "chao1224/moleculestm": {
+   "pushed_at": "2025-06-27",
+   "archived": false
+  },
+  "chao1224/n_gram_graph": {
+   "pushed_at": "2021-04-14",
+   "archived": false
+  },
+  "chao1224/neuralmd": {
+   "pushed_at": "2025-11-04",
+   "archived": false
+  },
+  "chao1224/proteindt": {
+   "pushed_at": "2025-01-11",
+   "archived": false
+  },
+  "chapmandu2/incucytedrc": {
+   "pushed_at": "2017-01-04",
+   "archived": false
+  },
+  "charles-abreu/grasp": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "charlesdavid/jedi": {
+   "pushed_at": "2022-03-01",
+   "archived": false
+  },
+  "charlesxu90/helm-gpt": {
+   "pushed_at": "2026-05-15",
+   "archived": false
+  },
+  "chatterjeeayan/ai-bind": {
+   "pushed_at": "2024-05-06",
+   "archived": false
+  },
+  "chelsea486mhz/senpai": {
+   "pushed_at": "2023-06-25",
+   "archived": false
+  },
+  "chem4word/version3": {
+   "pushed_at": "2024-12-17",
+   "archived": false
+  },
+  "chemalot/chemalot": {
+   "pushed_at": "2023-06-04",
+   "archived": false
+  },
+  "chembience/chembience": {
+   "pushed_at": "2026-05-27",
+   "archived": true
+  },
+  "chembl/chembl_multitask_model": {
+   "pushed_at": "2026-06-24",
+   "archived": false
+  },
+  "chembl/chembl_structure_pipeline": {
+   "pushed_at": "2025-11-24",
+   "archived": false
+  },
+  "chembl/chembl_webresource_client": {
+   "pushed_at": "2026-03-24",
+   "archived": false
+  },
+  "chembl/ensembleflex": {
+   "pushed_at": "2025-09-10",
+   "archived": false
+  },
+  "chembl/fpsim2": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "chemfiles/chemfiles": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "chemgymrl/chemgymrl": {
+   "pushed_at": "2024-02-28",
+   "archived": false
+  },
+  "chemlab/chemlab": {
+   "pushed_at": "2023-06-08",
+   "archived": false
+  },
+  "chemosim-lab/prolif": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "chemplexity/molecules": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "chemprop/chemprop": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "chenchenwang-aidd/mlmm-gbsa": {
+   "pushed_at": "2026-08-11",
+   "archived": false
+  },
+  "chenchenwu-hub/molcontroller": {
+   "pushed_at": "2020-08-30",
+   "archived": false
+  },
+  "chenfushi/hichip_peaks": {
+   "pushed_at": "2021-01-25",
+   "archived": false
+  },
+  "chengf-lab/aopedf": {
+   "pushed_at": "2019-11-11",
+   "archived": false
+  },
+  "chengf-lab/deepdr": {
+   "pushed_at": "2019-07-29",
+   "archived": false
+  },
+  "chengiuseppe/pymm": {
+   "pushed_at": "2023-10-17",
+   "archived": false
+  },
+  "chenxiaowei-vincent/xgraphboost": {
+   "pushed_at": "2021-07-16",
+   "archived": false
+  },
+  "chiang-yuan/llamp": {
+   "pushed_at": "2025-11-11",
+   "archived": false
+  },
+  "chicheng45/gaussium": {
+   "pushed_at": "2021-05-18",
+   "archived": false
+  },
+  "chloschen/mamba": {
+   "pushed_at": "2025-11-15",
+   "archived": false
+  },
+  "choderalab/espaloma": {
+   "pushed_at": "2026-04-16",
+   "archived": false
+  },
+  "choderalab/openmm-tutorials": {
+   "pushed_at": "2017-08-26",
+   "archived": false
+  },
+  "choderalab/openmmtools": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "choderalab/perses": {
+   "pushed_at": "2025-10-28",
+   "archived": false
+  },
+  "choderalab/pymbar": {
+   "pushed_at": "2026-02-12",
+   "archived": false
+  },
+  "choderalab/software-development": {
+   "pushed_at": "2022-12-05",
+   "archived": false
+  },
+  "choderalab/yank": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "chopralab/candock": {
+   "pushed_at": "2020-02-27",
+   "archived": false
+  },
+  "chopralab/lemon": {
+   "pushed_at": "2020-06-02",
+   "archived": false
+  },
+  "chung-research-group/core-mof-tools": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "chunhualilab/sreprhot": {
+   "pushed_at": "2021-09-16",
+   "archived": false
+  },
+  "chunqiux/egna": {
+   "pushed_at": "2022-12-13",
+   "archived": false
+  },
+  "chunqiux/grasr": {
+   "pushed_at": "2022-12-13",
+   "archived": false
+  },
+  "chupvl/awesome-ls-ventures": {
+   "pushed_at": "2024-09-13",
+   "archived": false
+  },
+  "ci-lab-cz/crem-dock": {
+   "pushed_at": "2026-09-01",
+   "archived": false
+  },
+  "ci-lab-cz/easydock": {
+   "pushed_at": "2026-11-10",
+   "archived": false
+  },
+  "ci-lab-cz/pharmd": {
+   "pushed_at": "2023-12-15",
+   "archived": false
+  },
+  "ci-lab-cz/streamd": {
+   "pushed_at": "2026-09-18",
+   "archived": false
+  },
+  "cimm-kzn/cgrtools": {
+   "pushed_at": "2022-10-31",
+   "archived": false
+  },
+  "cimm-kzn/cimtools": {
+   "pushed_at": "2025-01-21",
+   "archived": false
+  },
+  "cimm-kzn/rudrec": {
+   "pushed_at": "2020-12-29",
+   "archived": false
+  },
+  "cinziak/screengarden": {
+   "pushed_at": "2021-11-19",
+   "archived": false
+  },
+  "ckoenigs/pharmebinet": {
+   "pushed_at": "2026-11-17",
+   "archived": false
+  },
+  "clapeyronthermo/clapeyron.jl": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "clauswilke/macv_smd": {
+   "pushed_at": "2014-02-08",
+   "archived": false
+  },
+  "clinfo/kgcn": {
+   "pushed_at": "2023-08-03",
+   "archived": false
+  },
+  "clinfo/sbmolgen": {
+   "pushed_at": "2022-04-21",
+   "archived": false
+  },
+  "clotelab/rnaentropy": {
+   "pushed_at": "2016-01-29",
+   "archived": false
+  },
+  "cmdm-lab/game": {
+   "pushed_at": "2017-07-17",
+   "archived": false
+  },
+  "cnobles/iguide": {
+   "pushed_at": "2026-08-08",
+   "archived": false
+  },
+  "cole-group/fegrow": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "cole-group/qubekit": {
+   "pushed_at": "2020-06-23",
+   "archived": false
+  },
+  "coleygroup/molpal": {
+   "pushed_at": "2024-06-15",
+   "archived": false
+  },
+  "coleygroup/pyscreener": {
+   "pushed_at": "2025-09-04",
+   "archived": false
+  },
+  "coleygroup/rxn-ebm": {
+   "pushed_at": "2022-12-15",
+   "archived": false
+  },
+  "coleygroup/shepherd": {
+   "pushed_at": "2026-03-31",
+   "archived": false
+  },
+  "coleygroup/shepherd2": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "colorcatalyst/catalyst-mcp": {
+   "pushed_at": "2026-10-04",
+   "archived": false
+  },
+  "colvars/colvars": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "comp-medchem/ligextract": {
+   "pushed_at": "2026-07-31",
+   "archived": false
+  },
+  "compbiochbiophlab/sbm-openmm": {
+   "pushed_at": "2026-01-16",
+   "archived": false
+  },
+  "complat/chem_scanner": {
+   "pushed_at": "2021-07-15",
+   "archived": false
+  },
+  "complat/chemotion_eln": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "complat/ketcher-rails": {
+   "pushed_at": "2024-08-06",
+   "archived": false
+  },
+  "computational-biology/metbp": {
+   "pushed_at": "2023-06-15",
+   "archived": false
+  },
+  "connorcoley/rdchiral": {
+   "pushed_at": "2023-09-18",
+   "archived": false
+  },
+  "connorcoley/retrosim": {
+   "pushed_at": "2018-03-12",
+   "archived": false
+  },
+  "connorcoley/scscore": {
+   "pushed_at": "2021-01-20",
+   "archived": false
+  },
+  "conorfwild/pandda": {
+   "pushed_at": "2020-08-06",
+   "archived": false
+  },
+  "conradry/prtm": {
+   "pushed_at": "2024-06-02",
+   "archived": true
+  },
+  "coryandar/catnip": {
+   "pushed_at": "2019-12-17",
+   "archived": false
+  },
+  "cosconatilab/pyrmd": {
+   "pushed_at": "2023-06-23",
+   "archived": false
+  },
+  "cosmol-studio/cosmolkit": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "cpillar/acp-capspred": {
+   "pushed_at": "2024-02-03",
+   "archived": false
+  },
+  "craabreu/ufedmm": {
+   "pushed_at": "2026-10-17",
+   "archived": false
+  },
+  "crcollins/molml": {
+   "pushed_at": "2019-07-31",
+   "archived": false
+  },
+  "crepeia/wati": {
+   "pushed_at": "2025-09-19",
+   "archived": false
+  },
+  "crest-lab/crest": {
+   "pushed_at": "2026-06-16",
+   "archived": false
+  },
+  "cristian931/t-ardis": {
+   "pushed_at": "2022-05-12",
+   "archived": false
+  },
+  "csb-karacalab/bindkin": {
+   "pushed_at": "2021-06-28",
+   "archived": false
+  },
+  "csb-karacalab/prot-on": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "csb-l/predaot": {
+   "pushed_at": "2023-05-17",
+   "archived": false
+  },
+  "csbg-lsu/bionoinet": {
+   "pushed_at": "2021-06-22",
+   "archived": false
+  },
+  "csbio/bean-counter": {
+   "pushed_at": "2022-08-11",
+   "archived": false
+  },
+  "csbio/cg-target": {
+   "pushed_at": "2021-10-05",
+   "archived": false
+  },
+  "csbio/orthrus": {
+   "pushed_at": "2021-05-27",
+   "archived": false
+  },
+  "csclab/rmut": {
+   "pushed_at": "2019-02-11",
+   "archived": false
+  },
+  "csubiogroup/bacpi": {
+   "pushed_at": "2022-12-01",
+   "archived": false
+  },
+  "cthoyt/chembl-downloader": {
+   "pushed_at": "2025-09-14",
+   "archived": false
+  },
+  "curieshicy/jrgui": {
+   "pushed_at": "2018-09-13",
+   "archived": false
+  },
+  "cusbg/ahoj-project": {
+   "pushed_at": "2024-06-14",
+   "archived": false
+  },
+  "cusbg/p2rank-framework": {
+   "pushed_at": "2026-02-11",
+   "archived": false
+  },
+  "cxhernandez/molencoder": {
+   "pushed_at": "2026-01-16",
+   "archived": false
+  },
+  "cybercatq/pycadd": {
+   "pushed_at": "2025-11-21",
+   "archived": false
+  },
+  "cycle20/ezcancertarget": {
+   "pushed_at": "2026-07-17",
+   "archived": false
+  },
+  "cyllab/calcus": {
+   "pushed_at": "2026-09-19",
+   "archived": false
+  },
+  "cyllab/ccinput": {
+   "pushed_at": "2026-06-11",
+   "archived": false
+  },
+  "cytokineking/esmfold2-pipeline": {
+   "pushed_at": "2026-11-07",
+   "archived": false
+  },
+  "cytoscape/cytoscape": {
+   "pushed_at": "2026-10-09",
+   "archived": false
+  },
+  "czjczj/iifdti": {
+   "pushed_at": "2022-04-07",
+   "archived": false
+  },
+  "czodrowskilab/vsflow": {
+   "pushed_at": "2025-02-24",
+   "archived": false
+  },
+  "d-seams/seams-core": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "dahvida/np_fingerprints": {
+   "pushed_at": "2024-04-03",
+   "archived": false
+  },
+  "dan2097/opsin": {
+   "pushed_at": "2026-11-21",
+   "archived": false
+  },
+  "danielatrivella/np3_ms_workflow": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "danielecook/awesome-bioinformatics": {
+   "pushed_at": "2026-09-27",
+   "archived": false
+  },
+  "dankem/pygromods": {
+   "pushed_at": "2024-08-27",
+   "archived": false
+  },
+  "dask/dask": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "datamol-io/datamol": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "datamol-io/molfeat": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "datamol-io/safe": {
+   "pushed_at": "2026-09-09",
+   "archived": false
+  },
+  "dataprofessor/bioinformatics_freecodecamp": {
+   "pushed_at": "2021-05-22",
+   "archived": false
+  },
+  "dataprofessor/parp1": {
+   "pushed_at": "2026-03-11",
+   "archived": false
+  },
+  "dauparas/ligandmpnn": {
+   "pushed_at": "2025-02-06",
+   "archived": false
+  },
+  "dauparas/proteinmpnn": {
+   "pushed_at": "2024-08-14",
+   "archived": false
+  },
+  "david-oconnor/molchanica": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "davidbuterez/mf-pcba": {
+   "pushed_at": "2025-07-29",
+   "archived": false
+  },
+  "daviddesancho/mastermsm": {
+   "pushed_at": "2021-09-29",
+   "archived": false
+  },
+  "davidhoksza/bioalphabet": {
+   "pushed_at": "2023-09-09",
+   "archived": false
+  },
+  "deargen/mt-dti": {
+   "pushed_at": "2020-11-06",
+   "archived": false
+  },
+  "debbiemarkslab/evcouplings": {
+   "pushed_at": "2026-11-05",
+   "archived": false
+  },
+  "deepchem/deepchem": {
+   "pushed_at": "2026-08-20",
+   "archived": false
+  },
+  "deepgraphlearning/s3f": {
+   "pushed_at": "2024-12-03",
+   "archived": false
+  },
+  "deepgraphlearning/torchdrug": {
+   "pushed_at": "2024-08-12",
+   "archived": false
+  },
+  "deeplab-ai/denvis": {
+   "pushed_at": "2022-10-03",
+   "archived": false
+  },
+  "deepmodeling/deepmd-kit": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "deepmodeling/dmff": {
+   "pushed_at": "2026-07-21",
+   "archived": false
+  },
+  "deepmodeling/dpti": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "deepmodeling/uni-mol": {
+   "pushed_at": "2025-05-29",
+   "archived": false
+  },
+  "deeprank/iscore": {
+   "pushed_at": "2022-06-25",
+   "archived": false
+  },
+  "deeptime-ml/deeptime": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "degiacom/biobox": {
+   "pushed_at": "2026-10-05",
+   "archived": false
+  },
+  "degiacom/jabberdock": {
+   "pushed_at": "2022-11-17",
+   "archived": false
+  },
+  "degiacomi-lab/molearn": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "deltagroupnjupt/vina-gpu-2.0": {
+   "pushed_at": "2023-10-27",
+   "archived": false
+  },
+  "deltagroupnjupt/vina-gpu-2.1": {
+   "pushed_at": "2024-10-01",
+   "archived": false
+  },
+  "denoptim-project/denoptim": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "deshan-zhou/multidti": {
+   "pushed_at": "2021-02-24",
+   "archived": false
+  },
+  "devalab/deeppocket": {
+   "pushed_at": "2025-05-06",
+   "archived": false
+  },
+  "developer-y/cs-video-courses": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "devslem/mol-air": {
+   "pushed_at": "2025-12-02",
+   "archived": false
+  },
+  "dewancse/smt-genetic": {
+   "pushed_at": "2018-12-12",
+   "archived": false
+  },
+  "dewberryants/asciimol": {
+   "pushed_at": "2026-06-24",
+   "archived": false
+  },
+  "dftbplus/dftbplus": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "dftd3/simple-dftd3": {
+   "pushed_at": "2026-10-28",
+   "archived": false
+  },
+  "dftd4/dftd4": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "dgkontopoulos/structuprint": {
+   "pushed_at": "2021-07-15",
+   "archived": false
+  },
+  "dhimmel/integrate": {
+   "pushed_at": "2017-09-22",
+   "archived": false
+  },
+  "diamondspark/psg-bar": {
+   "pushed_at": "2022-04-29",
+   "archived": false
+  },
+  "difacquim/ecif": {
+   "pushed_at": "2021-09-23",
+   "archived": false
+  },
+  "diffqc/dqc": {
+   "pushed_at": "2022-03-13",
+   "archived": false
+  },
+  "digimatchem/lobsterpy": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "digital-chemistry-laboratory/morfeus": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "dingyan20/bbb-penetration-prediction": {
+   "pushed_at": "2025-05-21",
+   "archived": false
+  },
+  "discngine/fpocket": {
+   "pushed_at": "2026-03-09",
+   "archived": false
+  },
+  "djwooten/synergy": {
+   "pushed_at": "2026-05-12",
+   "archived": false
+  },
+  "dkoes/pharmit": {
+   "pushed_at": "2026-03-11",
+   "archived": false
+  },
+  "dmis-lab/moable": {
+   "pushed_at": "2023-10-17",
+   "archived": false
+  },
+  "dmis-lab/perceivercpi": {
+   "pushed_at": "2023-11-09",
+   "archived": false
+  },
+  "dmis-lab/resimnet": {
+   "pushed_at": "2023-12-20",
+   "archived": false
+  },
+  "dmlc/xgboost": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "dmnfarrell/epitopepredict": {
+   "pushed_at": "2024-08-02",
+   "archived": false
+  },
+  "donof/donofsw": {
+   "pushed_at": "2026-05-18",
+   "archived": false
+  },
+  "doseresponse/bmd": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "dosorio/peptides": {
+   "pushed_at": "2024-01-23",
+   "archived": false
+  },
+  "doyle-lab-ucla/auto-qchem": {
+   "pushed_at": "2026-01-14",
+   "archived": false
+  },
+  "dptech-corp/uni-3dar": {
+   "pushed_at": "2025-04-21",
+   "archived": false
+  },
+  "dptech-corp/uni-dock": {
+   "pushed_at": "2026-07-20",
+   "archived": false
+  },
+  "dptech-corp/uni-fold": {
+   "pushed_at": "2024-06-26",
+   "archived": false
+  },
+  "dptech-corp/uni-gbsa": {
+   "pushed_at": "2026-01-13",
+   "archived": false
+  },
+  "dqwei-lab/atc": {
+   "pushed_at": "2019-07-05",
+   "archived": false
+  },
+  "dqwei-lab/spvec": {
+   "pushed_at": "2020-01-08",
+   "archived": false
+  },
+  "dqwei-lab/sts": {
+   "pushed_at": "2019-09-19",
+   "archived": false
+  },
+  "dralgroup/mlatom": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "drewnutt/open_combind": {
+   "pushed_at": "2024-07-26",
+   "archived": false
+  },
+  "drorlab/pensa": {
+   "pushed_at": "2025-02-12",
+   "archived": false
+  },
+  "drrdom/crem": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "drrdom/pmapper": {
+   "pushed_at": "2025-05-08",
+   "archived": false
+  },
+  "drsalonsogil/montecarbo": {
+   "pushed_at": "2021-05-13",
+   "archived": false
+  },
+  "drug-design/course": {
+   "pushed_at": "2026-10-06",
+   "archived": false
+  },
+  "drugbud-suite/cadd_vault": {
+   "pushed_at": "2025-03-16",
+   "archived": false
+  },
+  "drugbud-suite/dockm8": {
+   "pushed_at": "2026-07-05",
+   "archived": false
+  },
+  "drugclaw/drugclaw": {
+   "pushed_at": "2026-03-23",
+   "archived": false
+  },
+  "drugdesignubuja/fdgamd": {
+   "pushed_at": "2025-09-10",
+   "archived": false
+  },
+  "drugdesignubuja/fdmd": {
+   "pushed_at": "2019-06-18",
+   "archived": false
+  },
+  "ds3lab/rosenet": {
+   "pushed_at": "2021-03-21",
+   "archived": false
+  },
+  "dseeliger/pmx": {
+   "pushed_at": "2021-04-16",
+   "archived": false
+  },
+  "dsimb/medusa": {
+   "pushed_at": "2022-10-18",
+   "archived": false
+  },
+  "dspoel/soup": {
+   "pushed_at": "2020-12-04",
+   "archived": false
+  },
+  "dspsleeporg/smiles-transformer": {
+   "pushed_at": "2022-12-22",
+   "archived": false
+  },
+  "duaneloh/dragonfly": {
+   "pushed_at": "2026-10-14",
+   "archived": false
+  },
+  "duartegroup/autode": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "duartegroup/cgbind": {
+   "pushed_at": "2023-05-30",
+   "archived": false
+  },
+  "duartegroup/molfunc": {
+   "pushed_at": "2021-11-08",
+   "archived": false
+  },
+  "dubingxue/mlgl-mp": {
+   "pushed_at": "2023-04-27",
+   "archived": false
+  },
+  "dunni3/flowmol": {
+   "pushed_at": "2026-04-26",
+   "archived": false
+  },
+  "dunni3/keypoint-diffusion": {
+   "pushed_at": "2023-12-18",
+   "archived": false
+  },
+  "dwhswenson/contact_map": {
+   "pushed_at": "2026-10-28",
+   "archived": false
+  },
+  "dylanwal/chemistry_drawer": {
+   "pushed_at": "2026-03-21",
+   "archived": false
+  },
+  "easonyd88/compuchem_selflearn_resources": {
+   "pushed_at": "2026-01-05",
+   "archived": false
+  },
+  "ebjerrum/scikit-mol": {
+   "pushed_at": "2025-11-02",
+   "archived": false
+  },
+  "ecp-copa/examinimd": {
+   "pushed_at": "2024-07-11",
+   "archived": false
+  },
+  "ecrl/graphchem": {
+   "pushed_at": "2026-07-23",
+   "archived": false
+  },
+  "ecrl/padelpy": {
+   "pushed_at": "2026-07-25",
+   "archived": false
+  },
+  "edapinenut/cbgbench": {
+   "pushed_at": "2025-09-14",
+   "archived": false
+  },
+  "edapinenut/geoab": {
+   "pushed_at": "2024-06-17",
+   "archived": false
+  },
+  "edapinenut/ppflow": {
+   "pushed_at": "2025-05-17",
+   "archived": false
+  },
+  "edbeard/chemdataextractor-uvvis2018": {
+   "pushed_at": "2020-06-29",
+   "archived": false
+  },
+  "eddyblue/ens-vs": {
+   "pushed_at": "2019-12-08",
+   "archived": false
+  },
+  "eddyblue/fwavina": {
+   "pushed_at": "2020-02-05",
+   "archived": false
+  },
+  "edvardlindelof/graph-neural-networks-for-drug-discovery": {
+   "pushed_at": "2020-04-28",
+   "archived": false
+  },
+  "effiechantzi/combsecretomics": {
+   "pushed_at": "2020-05-08",
+   "archived": false
+  },
+  "eipgen/atomistic-machine-learning-for-computational-chemistry": {
+   "pushed_at": "2026-10-23",
+   "archived": false
+  },
+  "ekraka/ssnet": {
+   "pushed_at": "2021-11-13",
+   "archived": false
+  },
+  "elcorto/pwtools": {
+   "pushed_at": "2026-09-12",
+   "archived": false
+  },
+  "electrostatics/apbs": {
+   "pushed_at": "2026-11-15",
+   "archived": false
+  },
+  "elejeune11/sarc-graph": {
+   "pushed_at": "2023-05-09",
+   "archived": false
+  },
+  "elelab/lipiddyn": {
+   "pushed_at": "2024-06-17",
+   "archived": false
+  },
+  "elelab/rosettaddgprediction": {
+   "pushed_at": "2025-11-25",
+   "archived": false
+  },
+  "elelab/sno_investigation_pipelines": {
+   "pushed_at": "2023-01-19",
+   "archived": false
+  },
+  "eleutherai/mp_nerf": {
+   "pushed_at": "2023-01-18",
+   "archived": false
+  },
+  "eljost/pysisyphus": {
+   "pushed_at": "2026-02-11",
+   "archived": false
+  },
+  "elseviersoftwarex/softx-d-16-00074": {
+   "pushed_at": "2017-05-22",
+   "archived": false
+  },
+  "elseviersoftwarex/softx-d-17-00005": {
+   "pushed_at": "2017-07-04",
+   "archived": false
+  },
+  "elseviersoftwarex/softx-d-17-00029": {
+   "pushed_at": "2017-04-03",
+   "archived": false
+  },
+  "elseviersoftwarex/softx-d-17-00063": {
+   "pushed_at": "2017-10-18",
+   "archived": false
+  },
+  "elseviersoftwarex/softx-d-18-00001": {
+   "pushed_at": "2018-03-20",
+   "archived": false
+  },
+  "emayol/homolwat": {
+   "pushed_at": "2020-04-30",
+   "archived": false
+  },
+  "embl-hentze-group/htseq-clip": {
+   "pushed_at": "2025-07-16",
+   "archived": false
+  },
+  "emdadi/dsplmf": {
+   "pushed_at": "2020-10-29",
+   "archived": false
+  },
+  "enginaybey/sensdeep": {
+   "pushed_at": "2023-02-24",
+   "archived": false
+  },
+  "enserink-lab/screenwerk": {
+   "pushed_at": "2023-11-08",
+   "archived": false
+  },
+  "environmentontology/environmental-exposure-ontology": {
+   "pushed_at": "2026-09-03",
+   "archived": false
+  },
+  "epam/indigo": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "epam/indigoeln": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "epam/ketcher": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "episolrelease/episol": {
+   "pushed_at": "2026-11-06",
+   "archived": false
+  },
+  "ergroup/reddb": {
+   "pushed_at": "2021-06-19",
+   "archived": false
+  },
+  "erhard-lab/price": {
+   "pushed_at": "2018-02-13",
+   "archived": false
+  },
+  "erikkjellgren/slowquant": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "erikmaris/diffusionlab": {
+   "pushed_at": "2024-11-18",
+   "archived": false
+  },
+  "erikmarklund/mkvsites": {
+   "pushed_at": "2021-07-11",
+   "archived": false
+  },
+  "ersilia-os/ersilia": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "ersilia-os/zaira-chem-v1": {
+   "pushed_at": "2026-07-07",
+   "archived": false
+  },
+  "esamtolba/tcr_com": {
+   "pushed_at": "2019-10-21",
+   "archived": false
+  },
+  "espressomd/espresso": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "essex-lab/grand": {
+   "pushed_at": "2023-06-12",
+   "archived": false
+  },
+  "ethanbass/chromconverter": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "eugenebang/dreamwalk": {
+   "pushed_at": "2023-07-28",
+   "archived": false
+  },
+  "eved1018/ispip": {
+   "pushed_at": "2025-02-23",
+   "archived": false
+  },
+  "excelsior511/stackcppred": {
+   "pushed_at": "2019-11-04",
+   "archived": false
+  },
+  "excitedstates/qfit-3.0": {
+   "pushed_at": "2026-10-14",
+   "archived": false
+  },
+  "experimental-design/bofire": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "exscientia/abodybuilder3": {
+   "pushed_at": "2024-10-23",
+   "archived": false
+  },
+  "fabio-gil-z/alphamod": {
+   "pushed_at": "2026-07-01",
+   "archived": false
+  },
+  "facebookresearch/esm": {
+   "pushed_at": "2024-02-07",
+   "archived": true
+  },
+  "fahbench/fahbench": {
+   "pushed_at": "2023-01-09",
+   "archived": false
+  },
+  "fanglabntu/cil-expmrm": {
+   "pushed_at": "2023-05-21",
+   "archived": false
+  },
+  "fangpingwan/deepcpi": {
+   "pushed_at": "2020-04-28",
+   "archived": false
+  },
+  "farshidrayhanuiu/frnet-dti": {
+   "pushed_at": "2023-12-24",
+   "archived": false
+  },
+  "fastdatascience/drug_named_entity_recognition": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "fbarthels/bandit": {
+   "pushed_at": "2020-08-13",
+   "archived": false
+  },
+  "felixjwong/antibioticsai": {
+   "pushed_at": "2023-10-14",
+   "archived": false
+  },
+  "fenglei104/deepprotacs": {
+   "pushed_at": "2023-03-14",
+   "archived": false
+  },
+  "ferdooshn/mdgraphemb": {
+   "pushed_at": "2025-06-11",
+   "archived": false
+  },
+  "fermiqc/fermi.jl": {
+   "pushed_at": "2026-07-31",
+   "archived": false
+  },
+  "fhaive/nextcast": {
+   "pushed_at": "2024-10-31",
+   "archived": false
+  },
+  "filipspl/annapurna": {
+   "pushed_at": "2024-04-05",
+   "archived": false
+  },
+  "fimrie/densefs": {
+   "pushed_at": "2024-09-02",
+   "archived": false
+  },
+  "flemingtonlab/splicetools": {
+   "pushed_at": "2024-07-19",
+   "archived": false
+  },
+  "foldingathome/coronavirus": {
+   "pushed_at": "2020-10-27",
+   "archived": false
+  },
+  "foly93/md_frombasicstoapplication": {
+   "pushed_at": "2025-09-11",
+   "archived": false
+  },
+  "fomightez/circos-binder": {
+   "pushed_at": "2024-05-01",
+   "archived": false
+  },
+  "forlilab/autodock-gpu": {
+   "pushed_at": "2026-08-11",
+   "archived": false
+  },
+  "forlilab/meeko": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "forlilab/ringtail": {
+   "pushed_at": "2026-11-24",
+   "archived": false
+  },
+  "fragmax/fragmaxapp": {
+   "pushed_at": "2024-12-17",
+   "archived": false
+  },
+  "frank-39/generalizedta": {
+   "pushed_at": "2021-12-24",
+   "archived": false
+  },
+  "fraunhofer-itmp/pemt": {
+   "pushed_at": "2026-09-28",
+   "archived": false
+  },
+  "ftd007/pinet": {
+   "pushed_at": "2022-02-16",
+   "archived": false
+  },
+  "fullswing/compret": {
+   "pushed_at": "2020-06-04",
+   "archived": false
+  },
+  "fusarolimichele/diana": {
+   "pushed_at": "2026-10-22",
+   "archived": false
+  },
+  "futianfan/clinical-trial-outcome-prediction": {
+   "pushed_at": "2025-06-24",
+   "archived": false
+  },
+  "futianfan/dst": {
+   "pushed_at": "2023-07-17",
+   "archived": false
+  },
+  "futianfan/reinforced-genetic-algorithm": {
+   "pushed_at": "2023-07-17",
+   "archived": false
+  },
+  "fwangccnu/acid": {
+   "pushed_at": "2019-08-22",
+   "archived": false
+  },
+  "fwangccnu/ailde": {
+   "pushed_at": "2020-04-22",
+   "archived": false
+  },
+  "fzj-jsc/speadi": {
+   "pushed_at": "2026-10-20",
+   "archived": false
+  },
+  "gadsbyfly/pybiomed": {
+   "pushed_at": "2023-04-10",
+   "archived": false
+  },
+  "gardner-binflab/razor": {
+   "pushed_at": "2021-02-22",
+   "archived": false
+  },
+  "garywei944/chemflow": {
+   "pushed_at": "2024-05-10",
+   "archived": false
+  },
+  "gbabbitt/droids-1.0---free-software-project-for-comparative-protein-dynamics": {
+   "pushed_at": "2018-06-07",
+   "archived": false
+  },
+  "gcorso/diffdock": {
+   "pushed_at": "2025-05-02",
+   "archived": false
+  },
+  "geem-lab/overreact": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "geerkelab/etox-allies": {
+   "pushed_at": "2018-12-10",
+   "archived": false
+  },
+  "gem-net/chemsearch": {
+   "pushed_at": "2022-11-19",
+   "archived": false
+  },
+  "gemdat-repos/gemdat": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "general-molecular-simulations/so3lr": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "generatebio/chroma": {
+   "pushed_at": "2026-10-13",
+   "archived": false
+  },
+  "genki-kudo/pocket-to-concavity": {
+   "pushed_at": "2024-10-02",
+   "archived": false
+  },
+  "gensi-thuair/molcraft": {
+   "pushed_at": "2025-10-27",
+   "archived": false
+  },
+  "genular/pandora": {
+   "pushed_at": "2025-04-04",
+   "archived": false
+  },
+  "gersteinlab/genai4drug": {
+   "pushed_at": "2024-11-30",
+   "archived": false
+  },
+  "ghddi-ailab/targeting2019-ncov": {
+   "pushed_at": "2024-10-08",
+   "archived": false
+  },
+  "ghiander/novana": {
+   "pushed_at": "2025-03-10",
+   "archived": false
+  },
+  "ghl1995/lctc": {
+   "pushed_at": "2021-02-26",
+   "archived": false
+  },
+  "ghlclab/phexpo": {
+   "pushed_at": "2020-05-12",
+   "archived": false
+  },
+  "girder/girder": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "gist-csbl/amp-bert": {
+   "pushed_at": "2025-02-20",
+   "archived": false
+  },
+  "gist-csbl/bayesherg": {
+   "pushed_at": "2025-05-30",
+   "archived": false
+  },
+  "gist-csbl/deside-ddi": {
+   "pushed_at": "2021-12-29",
+   "archived": false
+  },
+  "github-gs/qpa": {
+   "pushed_at": "2019-09-10",
+   "archived": false
+  },
+  "glambard/smiles-x": {
+   "pushed_at": "2025-06-25",
+   "archived": false
+  },
+  "global-chem/global-chem": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "glotzerlab/freud": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "glotzerlab/hoomd-blue": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "glotzerlab/hoomd-examples": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "gmdsilva/fastconformation": {
+   "pushed_at": "2025-07-17",
+   "archived": false
+  },
+  "gmpavanlab/swarm-cg": {
+   "pushed_at": "2024-08-19",
+   "archived": false
+  },
+  "gmpavanlab/swarmcg": {
+   "pushed_at": "2024-08-19",
+   "archived": false
+  },
+  "gmum/geo-gcn": {
+   "pushed_at": "2022-02-04",
+   "archived": false
+  },
+  "gnina/gnina": {
+   "pushed_at": "2026-10-30",
+   "archived": false
+  },
+  "gnina/libmolgrid": {
+   "pushed_at": "2025-11-03",
+   "archived": false
+  },
+  "gnina/soltrannet": {
+   "pushed_at": "2021-07-06",
+   "archived": false
+  },
+  "gnn4dr/drkg": {
+   "pushed_at": "2022-04-19",
+   "archived": false
+  },
+  "gomc-wsu/py-mcmd": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "google-deepmind/alphafold3": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "google-research/bert": {
+   "pushed_at": "2024-07-23",
+   "archived": true
+  },
+  "gozsari/awesome-gnn-based-drug-discovery": {
+   "pushed_at": "2024-04-01",
+   "archived": false
+  },
+  "gph82/mdciao": {
+   "pushed_at": "2026-06-19",
+   "archived": false
+  },
+  "greatchenlab/deep-b3": {
+   "pushed_at": "2022-06-06",
+   "archived": false
+  },
+  "grecolab/tindermix": {
+   "pushed_at": "2020-12-16",
+   "archived": false
+  },
+  "gregorpatof/nrgten_package": {
+   "pushed_at": "2023-04-05",
+   "archived": false
+  },
+  "griffithlab/dgi-db": {
+   "pushed_at": "2025-08-12",
+   "archived": false
+  },
+  "grimme-lab/censo": {
+   "pushed_at": "2026-11-10",
+   "archived": false
+  },
+  "grimme-lab/dxtb": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "grimme-lab/xtb": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "grimme-lab/xtb-python": {
+   "pushed_at": "2024-09-03",
+   "archived": false
+  },
+  "grimme-lab/xtb_docs": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "grossfieldlab/loos": {
+   "pushed_at": "2026-11-10",
+   "archived": false
+  },
+  "gu-yaowen/currmg": {
+   "pushed_at": "2023-09-22",
+   "archived": false
+  },
+  "gu-yaowen/redda": {
+   "pushed_at": "2024-11-11",
+   "archived": false
+  },
+  "guanjq/targetdiff": {
+   "pushed_at": "2024-01-10",
+   "archived": false
+  },
+  "guidmt/gmiec-shiny": {
+   "pushed_at": "2020-09-22",
+   "archived": false
+  },
+  "ha01994/grank": {
+   "pushed_at": "2023-02-18",
+   "archived": false
+  },
+  "haascp/mocca": {
+   "pushed_at": "2024-09-05",
+   "archived": false
+  },
+  "hachmannlab/chemml": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "haddocking/haddock3": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "haddocking/prodigy-lig": {
+   "pushed_at": "2025-10-01",
+   "archived": false
+  },
+  "haiping1010/deepbindpoc": {
+   "pushed_at": "2020-02-08",
+   "archived": false
+  },
+  "haiping1010/deepbindrg": {
+   "pushed_at": "2019-08-14",
+   "archived": false
+  },
+  "hande-qmc/hande": {
+   "pushed_at": "2026-10-19",
+   "archived": false
+  },
+  "hanjunwei-lab/subtypedrugdata": {
+   "pushed_at": "2021-01-22",
+   "archived": false
+  },
+  "hannahmdoherty/chemgapp": {
+   "pushed_at": "2025-08-22",
+   "archived": false
+  },
+  "hannesstark/boltzgen": {
+   "pushed_at": "2026-11-01",
+   "archived": false
+  },
+  "hannesstark/equibind": {
+   "pushed_at": "2025-02-19",
+   "archived": false
+  },
+  "happyalfred2016/grgmf": {
+   "pushed_at": "2020-03-13",
+   "archived": false
+  },
+  "harinikannan98/pda-pred": {
+   "pushed_at": "2025-05-20",
+   "archived": false
+  },
+  "harry-maan/gmx_qk": {
+   "pushed_at": "2024-12-11",
+   "archived": false
+  },
+  "harryjubb/arpeggio": {
+   "pushed_at": "2026-03-05",
+   "archived": false
+  },
+  "hart-lab/drugz": {
+   "pushed_at": "2021-08-09",
+   "archived": false
+  },
+  "haschka/pdb-nma-analysis": {
+   "pushed_at": "2022-10-11",
+   "archived": false
+  },
+  "hauldhut/graphdrp": {
+   "pushed_at": "2020-05-22",
+   "archived": false
+  },
+  "hehew321/ideepc": {
+   "pushed_at": "2021-06-01",
+   "archived": false
+  },
+  "hehh77/3dgt-ddi": {
+   "pushed_at": "2022-02-21",
+   "archived": false
+  },
+  "helikarlab/como": {
+   "pushed_at": "2026-05-19",
+   "archived": false
+  },
+  "hello-qm/catgo-lrg": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "hema-ted/pycdft": {
+   "pushed_at": "2020-05-27",
+   "archived": false
+  },
+  "henrium/molsets": {
+   "pushed_at": "2025-01-28",
+   "archived": false
+  },
+  "henrycousins/gspa": {
+   "pushed_at": "2022-12-16",
+   "archived": false
+  },
+  "hernanchavezthielemann/gro2lam": {
+   "pushed_at": "2023-12-09",
+   "archived": false
+  },
+  "hetio/hetionet": {
+   "pushed_at": "2023-04-03",
+   "archived": false
+  },
+  "hewg2008/aromtool": {
+   "pushed_at": "2023-03-24",
+   "archived": false
+  },
+  "hfang-bristol/pia": {
+   "pushed_at": "2024-03-25",
+   "archived": false
+  },
+  "hfooladi/gnns-for-chemists": {
+   "pushed_at": "2026-09-02",
+   "archived": false
+  },
+  "hibakob/microbundlecompute": {
+   "pushed_at": "2024-03-29",
+   "archived": false
+  },
+  "hibakob/microbundlepillartrack": {
+   "pushed_at": "2024-08-15",
+   "archived": false
+  },
+  "hicai-zju/scikgs": {
+   "pushed_at": "2026-01-21",
+   "archived": false
+  },
+  "hiteshpatel379/pywater": {
+   "pushed_at": "2026-07-11",
+   "archived": false
+  },
+  "hits-mbm/conan": {
+   "pushed_at": "2019-11-04",
+   "archived": false
+  },
+  "hits-mbm/gromacs-fda": {
+   "pushed_at": "2024-06-18",
+   "archived": false
+  },
+  "hits-mcm/gromacs-ramd": {
+   "pushed_at": "2026-09-07",
+   "archived": false
+  },
+  "hjkgrp/molsimplify": {
+   "pushed_at": "2026-11-03",
+   "archived": false
+  },
+  "hkqiu/unified_ml4polymers": {
+   "pushed_at": "2025-05-06",
+   "archived": false
+  },
+  "hmakkimd/polysmart": {
+   "pushed_at": "2026-01-21",
+   "archived": false
+  },
+  "hoecker-lab/pocketoptimizer": {
+   "pushed_at": "2026-10-22",
+   "archived": false
+  },
+  "hongli-ma/rnanetmotif": {
+   "pushed_at": "2022-04-21",
+   "archived": false
+  },
+  "hongxinxiang/awesome-ai-bioinformatics": {
+   "pushed_at": "2023-03-05",
+   "archived": false
+  },
+  "hongxinxiang/imagemol": {
+   "pushed_at": "2025-02-27",
+   "archived": false
+  },
+  "hopejsh/cognitionbiochem": {
+   "pushed_at": "2026-08-23",
+   "archived": false
+  },
+  "hornauerp/deephys": {
+   "pushed_at": "2026-11-09",
+   "archived": false
+  },
+  "horsedayday/dualgcn": {
+   "pushed_at": "2023-05-10",
+   "archived": false
+  },
+  "hshimlab/crispr-cas-docker": {
+   "pushed_at": "2023-01-09",
+   "archived": false
+  },
+  "hsiaoyi0504/awesome-cheminformatics": {
+   "pushed_at": "2024-03-15",
+   "archived": false
+  },
+  "hsulab/gdpy": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "htalibart/ppsuite": {
+   "pushed_at": "2026-06-23",
+   "archived": false
+  },
+  "htdashti/ctpic": {
+   "pushed_at": "2020-05-07",
+   "archived": false
+  },
+  "huanlab/buddy": {
+   "pushed_at": "2024-12-19",
+   "archived": false
+  },
+  "huayu1111/kddanet": {
+   "pushed_at": "2020-09-25",
+   "archived": false
+  },
+  "hubiodatalab/druggen": {
+   "pushed_at": "2026-08-11",
+   "archived": false
+  },
+  "hubiodatalab/selformer": {
+   "pushed_at": "2026-05-06",
+   "archived": false
+  },
+  "huiliucode/cafe_plugin": {
+   "pushed_at": "2016-04-23",
+   "archived": false
+  },
+  "huiliucode/mdbuilder": {
+   "pushed_at": "2023-02-16",
+   "archived": false
+  },
+  "human-centric-machine-learning/nevae": {
+   "pushed_at": "2019-11-22",
+   "archived": false
+  },
+  "huxiaoti/deeptrio": {
+   "pushed_at": "2023-11-16",
+   "archived": false
+  },
+  "huzqatpku/sam-dta": {
+   "pushed_at": "2023-01-11",
+   "archived": false
+  },
+  "hypahub/hypacadd_notebook": {
+   "pushed_at": "2022-08-18",
+   "archived": false
+  },
+  "hysonlab/biomedkg": {
+   "pushed_at": "2025-12-08",
+   "archived": false
+  },
+  "hzacode/cheminformant": {
+   "pushed_at": "2026-09-04",
+   "archived": false
+  },
+  "hzhou3ga/medicascy": {
+   "pushed_at": "2019-10-14",
+   "archived": false
+  },
+  "i-molecule/bitenet": {
+   "pushed_at": "2026-07-13",
+   "archived": false
+  },
+  "i-shah/genra-py": {
+   "pushed_at": "2024-05-28",
+   "archived": false
+  },
+  "ianawatson/lilly-medchem-rules": {
+   "pushed_at": "2026-06-24",
+   "archived": false
+  },
+  "ianevskialeksandr/synergyfinder": {
+   "pushed_at": "2022-05-21",
+   "archived": false
+  },
+  "ibm/molformer": {
+   "pushed_at": "2025-09-17",
+   "archived": false
+  },
+  "ibm/trajcast": {
+   "pushed_at": "2025-09-23",
+   "archived": false
+  },
+  "icams/calphy": {
+   "pushed_at": "2026-11-22",
+   "archived": false
+  },
+  "icimrak/espresso": {
+   "pushed_at": "2023-07-24",
+   "archived": false
+  },
+  "ideaconsult/ambit-mirror": {
+   "pushed_at": "2026-10-17",
+   "archived": false
+  },
+  "idruglab/fp-gnn_cyp": {
+   "pushed_at": "2022-05-14",
+   "archived": false
+  },
+  "idruglab/hignn": {
+   "pushed_at": "2022-12-16",
+   "archived": false
+  },
+  "ifaust83/cgheliparm": {
+   "pushed_at": "2018-05-17",
+   "archived": false
+  },
+  "ifilot/pyqint": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "ifmlab/chemflow": {
+   "pushed_at": "2022-07-19",
+   "archived": false
+  },
+  "igashov/difflinker": {
+   "pushed_at": "2024-04-17",
+   "archived": false
+  },
+  "igashov/retrobridge": {
+   "pushed_at": "2024-03-26",
+   "archived": false
+  },
+  "igem-ulaval/toeholder": {
+   "pushed_at": "2025-02-15",
+   "archived": false
+  },
+  "ignaciot/mechspy": {
+   "pushed_at": "2020-06-23",
+   "archived": false
+  },
+  "ihh/dart": {
+   "pushed_at": "2020-06-13",
+   "archived": false
+  },
+  "ihmwg/modelcif": {
+   "pushed_at": "2026-02-05",
+   "archived": false
+  },
+  "ikmckenz/adme-pred-py": {
+   "pushed_at": "2023-03-27",
+   "archived": false
+  },
+  "ilkhamfy/paretomol": {
+   "pushed_at": "2026-11-04",
+   "archived": false
+  },
+  "illidanlab/molsearch": {
+   "pushed_at": "2023-09-09",
+   "archived": false
+  },
+  "imandehzangi/ocsvm": {
+   "pushed_at": "2019-07-19",
+   "archived": false
+  },
+  "immortal71/openoncology": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "inab/etox": {
+   "pushed_at": "2017-11-02",
+   "archived": false
+  },
+  "inductiva/inductiva": {
+   "pushed_at": "2026-01-09",
+   "archived": false
+  },
+  "inefable12/herramientas_basicas": {
+   "pushed_at": "2025-02-08",
+   "archived": false
+  },
+  "infatoshi/batmobile": {
+   "pushed_at": "2026-01-17",
+   "archived": false
+  },
+  "infectionmedicineproteomics/sidewinder": {
+   "pushed_at": "2026-01-27",
+   "archived": false
+  },
+  "inflexa-ai/inflexa": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "influencefunctional/e2edna": {
+   "pushed_at": "2022-02-28",
+   "archived": false
+  },
+  "ingcoder/dock-prep": {
+   "pushed_at": "2025-04-23",
+   "archived": false
+  },
+  "ingcoder/unomd": {
+   "pushed_at": "2026-07-08",
+   "archived": false
+  },
+  "inoue0426/awesome-computational-biology": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "inpacdb/pepvis": {
+   "pushed_at": "2019-07-03",
+   "archived": false
+  },
+  "insilichem/biobrigit": {
+   "pushed_at": "2026-04-10",
+   "archived": false
+  },
+  "insilichem/biometall": {
+   "pushed_at": "2026-06-09",
+   "archived": false
+  },
+  "insilichem/biometallv2": {
+   "pushed_at": "2026-07-09",
+   "archived": false
+  },
+  "insilichem/esigen": {
+   "pushed_at": "2019-01-23",
+   "archived": false
+  },
+  "insilichem/garleek": {
+   "pushed_at": "2019-02-12",
+   "archived": false
+  },
+  "insilichem/gaudi": {
+   "pushed_at": "2024-05-10",
+   "archived": false
+  },
+  "insilichem/gpathfinder": {
+   "pushed_at": "2024-09-25",
+   "archived": false
+  },
+  "insilichem/ommprotocol": {
+   "pushed_at": "2022-04-07",
+   "archived": false
+  },
+  "insilichem/pychimera": {
+   "pushed_at": "2019-03-28",
+   "archived": false
+  },
+  "insilichem/talaia": {
+   "pushed_at": "2024-05-10",
+   "archived": false
+  },
+  "insilichem/tangram": {
+   "pushed_at": "2019-03-26",
+   "archived": false
+  },
+  "insilicomedicine/gentrl": {
+   "pushed_at": "2024-07-25",
+   "archived": false
+  },
+  "insitro/kindel": {
+   "pushed_at": "2025-09-02",
+   "archived": false
+  },
+  "ipudu/awesome-molecular-dynamics": {
+   "pushed_at": "2021-08-02",
+   "archived": false
+  },
+  "ipudu/scfpy": {
+   "pushed_at": "2018-12-03",
+   "archived": false
+  },
+  "isayev/ani1_dataset": {
+   "pushed_at": "2022-08-08",
+   "archived": false
+  },
+  "isayev/ase_ani": {
+   "pushed_at": "2024-03-11",
+   "archived": false
+  },
+  "isayev/release": {
+   "pushed_at": "2021-12-08",
+   "archived": false
+  },
+  "isayevlab/aimnetcentral": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "isayevlab/auto3d_pkg": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "isblab/af_pipeline": {
+   "pushed_at": "2026-09-07",
+   "archived": false
+  },
+  "ischemist/project-procrustes": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "isglobal-brge/ctdquerier": {
+   "pushed_at": "2022-10-05",
+   "archived": false
+  },
+  "ishan-kumar2/molecular_vae_pytorch": {
+   "pushed_at": "2021-03-04",
+   "archived": false
+  },
+  "isidroc/qaffp_regression": {
+   "pushed_at": "2020-03-11",
+   "archived": false
+  },
+  "isidroc/rdkittutorial": {
+   "pushed_at": "2014-09-28",
+   "archived": false
+  },
+  "ispectrongit/ispectron": {
+   "pushed_at": "2021-02-17",
+   "archived": false
+  },
+  "isra3l/ligpargen": {
+   "pushed_at": "2024-12-18",
+   "archived": false
+  },
+  "isrc11/maya": {
+   "pushed_at": "2026-08-06",
+   "archived": false
+  },
+  "isxudongzhang/molormer": {
+   "pushed_at": "2024-10-06",
+   "archived": false
+  },
+  "isyslab-hust/deeptmpred": {
+   "pushed_at": "2024-02-01",
+   "archived": false
+  },
+  "iterative/dvc": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "iupac/iupac_smiles_plus": {
+   "pushed_at": "2023-12-12",
+   "archived": false
+  },
+  "ivanantolo/cosmopharm": {
+   "pushed_at": "2025-06-30",
+   "archived": false
+  },
+  "jacksonburns/chemeleon": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "jacksonburns/fastprop": {
+   "pushed_at": "2025-12-12",
+   "archived": false
+  },
+  "jacksonburns/mordred-community": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "jaechang-hits/sciagent-skills": {
+   "missing": true
+  },
+  "jaechanglim/cvae": {
+   "pushed_at": "2022-03-20",
+   "archived": false
+  },
+  "jag1g13/pycgtool": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "jamesgleave/dd_protocol": {
+   "pushed_at": "2023-11-30",
+   "archived": false
+  },
+  "jamesgleave/deepdockinggui": {
+   "pushed_at": "2022-10-20",
+   "archived": false
+  },
+  "janoschmenke/metis": {
+   "pushed_at": "2024-10-15",
+   "archived": false
+  },
+  "jasonlinchina/rcsm": {
+   "pushed_at": "2019-08-02",
+   "archived": false
+  },
+  "jbohnslav/deepethogram": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "jehadaldahdooh/micha": {
+   "missing": true
+  },
+  "jensengroup/fragbuilder": {
+   "pushed_at": "2014-10-31",
+   "archived": false
+  },
+  "jensengroup/propka": {
+   "pushed_at": "2026-07-31",
+   "archived": false
+  },
+  "jensengroup/xyz2mol": {
+   "pushed_at": "2025-01-22",
+   "archived": false
+  },
+  "jewettaij/moltemplate": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "jfbldevs/virushound-i": {
+   "pushed_at": "2023-05-25",
+   "archived": false
+  },
+  "jgassens/chemdraft": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "jgreener64/allopred": {
+   "pushed_at": "2022-03-28",
+   "archived": false
+  },
+  "jhsmit/pyhdx": {
+   "pushed_at": "2026-03-30",
+   "archived": false
+  },
+  "jiangdada1221/drugorchestra": {
+   "pushed_at": "2023-11-11",
+   "archived": false
+  },
+  "jianim/mulga": {
+   "pushed_at": "2023-07-24",
+   "archived": false
+  },
+  "jianzushen/computational-chemistry-skill": {
+   "pushed_at": "2026-07-27",
+   "archived": false
+  },
+  "jieluyan/multi-branch-cnn": {
+   "pushed_at": "2021-12-15",
+   "archived": false
+  },
+  "jiezheng-shanghaitech/kg4sl": {
+   "pushed_at": "2023-08-01",
+   "archived": false
+  },
+  "jinmiaos/ac-caps": {
+   "missing": true
+  },
+  "jinyuansun/gpse": {
+   "pushed_at": "2023-03-05",
+   "archived": false
+  },
+  "jinzhezenggroup/computational-chemistry-agent-skills": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "jku-vds-lab/cime": {
+   "pushed_at": "2023-01-12",
+   "archived": false
+  },
+  "jmorado/paramol": {
+   "pushed_at": "2022-11-13",
+   "archived": false
+  },
+  "johannanyff/bmceasy": {
+   "pushed_at": "2019-12-09",
+   "archived": false
+  },
+  "johnlamb/pyconsfold": {
+   "pushed_at": "2021-03-26",
+   "archived": false
+  },
+  "johnsonklose/awesome-science-foundation-model": {
+   "pushed_at": "2026-06-17",
+   "archived": false
+  },
+  "jono-m/organoid": {
+   "pushed_at": "2023-12-13",
+   "archived": false
+  },
+  "joofio/py4chemoinformatics": {
+   "pushed_at": "2021-02-10",
+   "archived": false
+  },
+  "jornod/aop-helpfinder": {
+   "pushed_at": "2021-11-18",
+   "archived": false
+  },
+  "josejimenezluna/delfta": {
+   "pushed_at": "2025-05-05",
+   "archived": false
+  },
+  "jostorge/diffusion-hopping": {
+   "pushed_at": "2023-10-02",
+   "archived": false
+  },
+  "jparkhill/tensormol": {
+   "pushed_at": "2021-02-11",
+   "archived": false
+  },
+  "jpfon/mtk": {
+   "pushed_at": "2019-10-14",
+   "archived": false
+  },
+  "jr-marchand/caviar": {
+   "pushed_at": "2023-07-23",
+   "archived": false
+  },
+  "jrc-combine/foresee": {
+   "pushed_at": "2020-01-21",
+   "archived": false
+  },
+  "jrwnter/gruenifai": {
+   "pushed_at": "2023-01-05",
+   "archived": false
+  },
+  "jsheunis/quality-and-denoising-in-rtfmri-nf": {
+   "pushed_at": "2020-04-26",
+   "archived": false
+  },
+  "jssweller/drughive": {
+   "pushed_at": "2024-10-31",
+   "archived": false
+  },
+  "judftteam/best-of-atomistic-machine-learning": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "julesopp/crystal-builder": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "juliamolsim/dftk.jl": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "juliamolsim/molly.jl": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "julian-z98/scaffoldgenerator": {
+   "pushed_at": "2023-10-26",
+   "archived": false
+  },
+  "julie-forman-kay-lab/idpconformergenerator": {
+   "pushed_at": "2026-11-13",
+   "archived": false
+  },
+  "julipetal/petalnet": {
+   "pushed_at": "2017-03-16",
+   "archived": false
+  },
+  "jun-csbio/targetdbpplus": {
+   "pushed_at": "2021-07-27",
+   "archived": false
+  },
+  "junxia97/awesome-pretrain-on-molecules": {
+   "pushed_at": "2023-06-17",
+   "archived": false
+  },
+  "jutzca/acute-pharmacological-treatment-in-sci": {
+   "pushed_at": "2023-04-26",
+   "archived": false
+  },
+  "jvalegre/aqme": {
+   "pushed_at": "2026-09-28",
+   "archived": false
+  },
+  "jvalegre/robert": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "jwohlwend/boltz": {
+   "pushed_at": "2026-05-29",
+   "archived": false
+  },
+  "jwxia2014/hdac3i-finder": {
+   "pushed_at": "2022-08-12",
+   "archived": false
+  },
+  "jwxia2014/mubd-decoymaker2.0": {
+   "pushed_at": "2024-11-01",
+   "archived": false
+  },
+  "k-dense-ai/drug-discovery-agent-skills": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "k-dense-ai/k-dense-byok": {
+   "pushed_at": "2026-10-16",
+   "archived": false
+  },
+  "k-dense-ai/scientific-agent-skills": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "k-georgiou/pharmacon": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "k-ujihara/ncdk": {
+   "pushed_at": "2023-03-21",
+   "archived": false
+  },
+  "kad-ecoli/mmcif2biolip": {
+   "pushed_at": "2025-06-19",
+   "archived": false
+  },
+  "kailiwang1/deepdtaf": {
+   "pushed_at": "2024-01-21",
+   "archived": false
+  },
+  "kailiwang1/rlbind": {
+   "pushed_at": "2024-01-21",
+   "archived": false
+  },
+  "kaist-amsg/localretro": {
+   "pushed_at": "2026-01-27",
+   "archived": false
+  },
+  "kalarislabs/research-agent-skills": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "kalininalab/glyles": {
+   "pushed_at": "2025-08-19",
+   "archived": false
+  },
+  "kamerlinlab/kif": {
+   "pushed_at": "2026-11-15",
+   "archived": false
+  },
+  "kanz76/ssi-ddi": {
+   "pushed_at": "2021-06-17",
+   "archived": false
+  },
+  "karimrahimian/sars2mutant": {
+   "pushed_at": "2023-03-29",
+   "archived": false
+  },
+  "karishmakaushiklab/b-amp": {
+   "pushed_at": "2022-11-04",
+   "archived": false
+  },
+  "kassonlab/gmxapi": {
+   "pushed_at": "2023-04-27",
+   "archived": false
+  },
+  "keenthera/secse": {
+   "pushed_at": "2026-11-10",
+   "archived": false
+  },
+  "keiji-ai/pytrial": {
+   "pushed_at": "2026-08-01",
+   "archived": false
+  },
+  "keiserlab/e3fp": {
+   "pushed_at": "2025-02-04",
+   "archived": false
+  },
+  "keiserlab/luna": {
+   "pushed_at": "2025-09-18",
+   "archived": false
+  },
+  "keiserlab/torch_pgn": {
+   "pushed_at": "2024-09-10",
+   "archived": false
+  },
+  "kent-tokyo/chematic": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "keserulab/sh2db": {
+   "pushed_at": "2025-04-29",
+   "archived": false
+  },
+  "keunwan-kist/ecbs": {
+   "pushed_at": "2019-08-09",
+   "archived": false
+  },
+  "kevingreenman/awesome-chemical-engineering-education": {
+   "pushed_at": "2026-10-07",
+   "archived": false
+  },
+  "kevinid/molecule_generator": {
+   "pushed_at": "2018-12-07",
+   "archived": false
+  },
+  "kexinhuang12345/deeppurpose": {
+   "pushed_at": "2024-06-10",
+   "archived": false
+  },
+  "kexinhuang12345/moltrans": {
+   "pushed_at": "2022-07-15",
+   "archived": false
+  },
+  "khavernathy/mcmd": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "kiharalab/dove": {
+   "pushed_at": "2023-05-12",
+   "archived": false
+  },
+  "kilicogluh/lbd-covid": {
+   "pushed_at": "2022-09-06",
+   "archived": false
+  },
+  "kimjc95/computational-chemistry": {
+   "pushed_at": "2025-06-15",
+   "archived": false
+  },
+  "kimmo1019/deepcdr": {
+   "pushed_at": "2023-06-26",
+   "archived": false
+  },
+  "kinisi-dev/kinisi": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "klaris-ak/chemfate": {
+   "pushed_at": "2020-05-13",
+   "archived": false
+  },
+  "kliment-olechnovic/voronota": {
+   "pushed_at": "2026-09-04",
+   "archived": false
+  },
+  "kmansouri/opera": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "knorrfg/pyparadigm": {
+   "pushed_at": "2026-02-11",
+   "archived": false
+  },
+  "kochgroup/intro_pharma_ai": {
+   "pushed_at": "2026-10-26",
+   "archived": false
+  },
+  "kohulan/decimer": {
+   "pushed_at": "2021-05-03",
+   "archived": false
+  },
+  "koszullab/instagraal": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "kotakasahara/omegagene": {
+   "pushed_at": "2023-05-09",
+   "archived": false
+  },
+  "kotori-y/pysmash": {
+   "pushed_at": "2021-06-17",
+   "archived": false
+  },
+  "kotori-y/scopy": {
+   "pushed_at": "2023-02-09",
+   "archived": false
+  },
+  "koushikphy/interactive_data_editor": {
+   "pushed_at": "2024-09-03",
+   "archived": false
+  },
+  "krab1k/atomicchargecalculator": {
+   "missing": true
+  },
+  "kratman/lichem_qmmm": {
+   "pushed_at": "2018-01-12",
+   "archived": false
+  },
+  "ksharindam/chemcanvas": {
+   "pushed_at": "2026-11-06",
+   "archived": false
+  },
+  "kuelumbus/rdkit-pypi": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "kuhlman-lab/thermompnn": {
+   "pushed_at": "2026-09-09",
+   "archived": false
+  },
+  "kuixu/vrmol": {
+   "pushed_at": "2020-12-24",
+   "archived": false
+  },
+  "kuratahiroyuki/ican": {
+   "pushed_at": "2022-08-06",
+   "archived": false
+  },
+  "kusterlab/atlantic": {
+   "pushed_at": "2020-04-21",
+   "archived": false
+  },
+  "kxz18/pepmimic": {
+   "pushed_at": "2026-09-17",
+   "archived": false
+  },
+  "kxz18/unimomo": {
+   "pushed_at": "2025-12-07",
+   "archived": false
+  },
+  "kyllev/smiles-mapper": {
+   "pushed_at": "2024-06-14",
+   "archived": false
+  },
+  "kyonofx/mlcgmd": {
+   "pushed_at": "2023-08-26",
+   "archived": false
+  },
+  "kzra/pykrev": {
+   "pushed_at": "2024-10-23",
+   "archived": false
+  },
+  "l-ramirez-lopez/prospectr": {
+   "pushed_at": "2026-08-26",
+   "archived": false
+  },
+  "lab-cosmo/atomistic-cookbook": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "lab-cosmo/flashmd": {
+   "pushed_at": "2026-09-23",
+   "archived": false
+  },
+  "lab-cosmo/torch-pme": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "lab-cosmo/upet": {
+   "pushed_at": "2026-11-15",
+   "archived": false
+  },
+  "labbit-eu/transport_tools": {
+   "pushed_at": "2026-08-27",
+   "archived": false
+  },
+  "labimm/drugpy": {
+   "pushed_at": "2025-02-20",
+   "archived": false
+  },
+  "labioquim/visualdynamics": {
+   "pushed_at": "2026-11-14",
+   "archived": false
+  },
+  "labnams/pathome-drug": {
+   "pushed_at": "2021-06-10",
+   "archived": false
+  },
+  "laboratoire-de-chemoinformatique/synplanner": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "laboratoire-de-chemoinformatique/synthi": {
+   "pushed_at": "2025-01-08",
+   "archived": false
+  },
+  "labsyspharm/mcmicro": {
+   "pushed_at": "2026-10-17",
+   "archived": false
+  },
+  "laeeq80/spark-cpvs": {
+   "pushed_at": "2017-12-21",
+   "archived": false
+  },
+  "lailabcode/deepscm": {
+   "pushed_at": "2022-10-06",
+   "archived": false
+  },
+  "lammps/lammps": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "lammpstutorials/lammpstutorials.github.io": {
+   "pushed_at": "2026-09-14",
+   "archived": false
+  },
+  "lanagarmire/asgard": {
+   "pushed_at": "2024-01-11",
+   "archived": false
+  },
+  "lanl/architector": {
+   "pushed_at": "2026-02-14",
+   "archived": false
+  },
+  "larngroup/dtitr": {
+   "pushed_at": "2023-11-08",
+   "archived": false
+  },
+  "lassisg/mpthub": {
+   "pushed_at": "2026-10-28",
+   "archived": false
+  },
+  "laylagerami/maven": {
+   "pushed_at": "2023-02-11",
+   "archived": false
+  },
+  "layne-huang/coadti": {
+   "pushed_at": "2023-03-08",
+   "archived": false
+  },
+  "layne-huang/egfi": {
+   "pushed_at": "2023-03-06",
+   "archived": false
+  },
+  "lbbsoft/deepcda": {
+   "pushed_at": "2020-03-19",
+   "archived": false
+  },
+  "lbbsoft/drugr-plus": {
+   "pushed_at": "2018-11-16",
+   "archived": false
+  },
+  "lbc-lnbio/parkvfinder": {
+   "pushed_at": "2025-05-09",
+   "archived": false
+  },
+  "lbc-lnbio/pykvfinder": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "lcbc-epfl/metal-site-prediction": {
+   "pushed_at": "2024-01-10",
+   "archived": false
+  },
+  "lcmeteor/msldock": {
+   "pushed_at": "2025-10-13",
+   "archived": false
+  },
+  "lcpq/quantum_package": {
+   "pushed_at": "2020-12-19",
+   "archived": true
+  },
+  "lcy02/abt-mpnn": {
+   "pushed_at": "2023-03-08",
+   "archived": false
+  },
+  "learningmatter-mit/patentchem": {
+   "pushed_at": "2023-12-08",
+   "archived": false
+  },
+  "learningmatter-mit/uvvisml": {
+   "pushed_at": "2025-07-30",
+   "archived": false
+  },
+  "lee-jwon/bind": {
+   "pushed_at": "2025-07-24",
+   "archived": false
+  },
+  "leelasd/oplsaa-db": {
+   "pushed_at": "2026-08-19",
+   "archived": false
+  },
+  "leepei/informer": {
+   "missing": true
+  },
+  "lennylv/ihmnbs": {
+   "pushed_at": "2022-08-05",
+   "archived": false
+  },
+  "leticia-maria/quantumfoca.jl": {
+   "pushed_at": "2023-08-01",
+   "archived": true
+  },
+  "lfhase/ciga": {
+   "pushed_at": "2023-08-28",
+   "archived": false
+  },
+  "lhm30/pidginv2": {
+   "pushed_at": "2019-07-19",
+   "archived": false
+  },
+  "lhm30/pidginv3": {
+   "pushed_at": "2020-05-06",
+   "archived": false
+  },
+  "liangyu-xidian/mdags": {
+   "pushed_at": "2022-11-14",
+   "archived": false
+  },
+  "lich-uct/nonpher": {
+   "pushed_at": "2021-01-18",
+   "archived": false
+  },
+  "lich-uct/syba": {
+   "pushed_at": "2021-01-18",
+   "archived": false
+  },
+  "lieberinstitute/capture": {
+   "pushed_at": "2022-06-22",
+   "archived": false
+  },
+  "liedllab/gigist": {
+   "pushed_at": "2023-11-07",
+   "archived": false
+  },
+  "liedllab/ocd": {
+   "pushed_at": "2021-06-22",
+   "archived": false
+  },
+  "liedllab/x-entropy": {
+   "pushed_at": "2024-02-02",
+   "archived": false
+  },
+  "lifanchen-simm/transformercpi": {
+   "pushed_at": "2022-06-30",
+   "archived": false
+  },
+  "lifs-tools/goslin": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "lifuyi774/prosperousplus": {
+   "pushed_at": "2026-08-20",
+   "archived": false
+  },
+  "ligandpro/matcha": {
+   "pushed_at": "2026-11-14",
+   "archived": false
+  },
+  "lightaime/deep_gcns_torch": {
+   "pushed_at": "2022-07-31",
+   "archived": false
+  },
+  "lightning-ai/pytorch-lightning": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "lillux/morphoscanner": {
+   "pushed_at": "2023-07-30",
+   "archived": false
+  },
+  "limonadamd/limonadamd": {
+   "pushed_at": "2026-06-24",
+   "archived": false
+  },
+  "limresgrp/ddt_v1": {
+   "pushed_at": "2019-04-05",
+   "archived": false
+  },
+  "limresgrp/fmap_v1": {
+   "pushed_at": "2021-12-19",
+   "archived": false
+  },
+  "lingcon01/luminet": {
+   "pushed_at": "2025-02-04",
+   "archived": false
+  },
+  "liningtonlab/npanalyst": {
+   "pushed_at": "2025-02-26",
+   "archived": false
+  },
+  "linwang1982/drimc": {
+   "pushed_at": "2019-12-02",
+   "archived": false
+  },
+  "lipelopesoliveira/pycofbuilder": {
+   "pushed_at": "2026-08-11",
+   "archived": false
+  },
+  "lishuya17/monn": {
+   "pushed_at": "2020-10-06",
+   "archived": false
+  },
+  "littlewei-lazy/permutedds": {
+   "pushed_at": "2024-01-23",
+   "archived": false
+  },
+  "liugangcode/grea": {
+   "pushed_at": "2025-03-27",
+   "archived": false
+  },
+  "liugangcode/torch-molecule": {
+   "pushed_at": "2026-10-31",
+   "archived": false
+  },
+  "liusong299/ml-dbscan": {
+   "pushed_at": "2020-12-06",
+   "archived": false
+  },
+  "liuxuan666/hypergraphsynergy": {
+   "pushed_at": "2025-05-05",
+   "archived": false
+  },
+  "liyuesen/druggpt": {
+   "pushed_at": "2025-02-18",
+   "archived": false
+  },
+  "lizzyagibson/pcp-lod": {
+   "pushed_at": "2022-08-24",
+   "archived": false
+  },
+  "ljmartin/fp_low_ave": {
+   "pushed_at": "2020-08-14",
+   "archived": false
+  },
+  "ljmartin/missing_label_problem": {
+   "pushed_at": "2020-01-17",
+   "archived": false
+  },
+  "lkagami/geo_measures_pymol": {
+   "pushed_at": "2023-06-03",
+   "archived": false
+  },
+  "llnl/ddcmdconverter": {
+   "pushed_at": "2023-10-04",
+   "archived": false
+  },
+  "llnl/ezalign": {
+   "pushed_at": "2025-03-13",
+   "archived": false
+  },
+  "llnl/mgmol": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "llnl/qball": {
+   "pushed_at": "2024-02-16",
+   "archived": false
+  },
+  "lmboat/cysdb_app": {
+   "pushed_at": "2025-07-17",
+   "archived": false
+  },
+  "lmdu/dockey": {
+   "pushed_at": "2026-11-10",
+   "archived": false
+  },
+  "lmmentel/awesome-python-chemistry": {
+   "pushed_at": "2025-09-21",
+   "archived": false
+  },
+  "lmmpf/pyautofep": {
+   "pushed_at": "2023-06-22",
+   "archived": false
+  },
+  "lol88/meta-molnet": {
+   "missing": true
+  },
+  "lol88/mol2context-vec": {
+   "missing": true
+  },
+  "londonbiofoundry/basicsynbio": {
+   "pushed_at": "2026-05-09",
+   "archived": false
+  },
+  "londonlab/prosettac": {
+   "pushed_at": "2022-02-28",
+   "archived": false
+  },
+  "longyahui/gcnmda": {
+   "pushed_at": "2021-11-30",
+   "archived": false
+  },
+  "lopezgroup-iciq/care": {
+   "pushed_at": "2026-09-28",
+   "archived": false
+  },
+  "lotusnprod/lotus-processor": {
+   "pushed_at": "2026-10-02",
+   "archived": true
+  },
+  "lowpassfilter/tcnns-project": {
+   "pushed_at": "2018-09-11",
+   "archived": false
+  },
+  "lpdi-epfl/drugflow": {
+   "pushed_at": "2026-01-26",
+   "archived": false
+  },
+  "lpdi-epfl/masif": {
+   "pushed_at": "2024-06-19",
+   "archived": false
+  },
+  "lpdi-epfl/masif-neosurf": {
+   "pushed_at": "2026-06-25",
+   "archived": false
+  },
+  "lpdi-epfl/masif_seed": {
+   "pushed_at": "2025-09-22",
+   "archived": false
+  },
+  "lpdi-epfl/rosettasurf": {
+   "pushed_at": "2021-06-11",
+   "archived": false
+  },
+  "lqct/bitqt": {
+   "pushed_at": "2022-07-23",
+   "archived": false
+  },
+  "ls1mardyn/ls1-mardyn": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "lsi-unikonstanz/lmme": {
+   "pushed_at": "2024-06-19",
+   "archived": false
+  },
+  "lsj2408/transformer-m": {
+   "pushed_at": "2023-03-31",
+   "archived": false
+  },
+  "lubitelpospat/cfm-source": {
+   "missing": true
+  },
+  "lucamenestrina/covidrugnet": {
+   "pushed_at": "2022-10-27",
+   "archived": false
+  },
+  "lucian-ilie/delphi": {
+   "pushed_at": "2023-02-02",
+   "archived": false
+  },
+  "lucidrains/neural-plexer-pytorch": {
+   "pushed_at": "2023-11-20",
+   "archived": false
+  },
+  "lucy-forrest-lab/hdxer": {
+   "pushed_at": "2023-04-17",
+   "archived": false
+  },
+  "ludovicchaput/fasttargetpred": {
+   "pushed_at": "2020-05-08",
+   "archived": false
+  },
+  "lujiarui/esmdiff": {
+   "pushed_at": "2026-05-27",
+   "archived": false
+  },
+  "lujiarui/str2str": {
+   "pushed_at": "2026-04-21",
+   "archived": false
+  },
+  "lukasturcani/stk": {
+   "pushed_at": "2026-11-15",
+   "archived": false
+  },
+  "lukasturcani/stk-vis": {
+   "pushed_at": "2023-03-05",
+   "archived": false
+  },
+  "lumol-org/lumol": {
+   "pushed_at": "2024-02-09",
+   "archived": true
+  },
+  "lumosbio/moldata": {
+   "pushed_at": "2022-02-09",
+   "archived": false
+  },
+  "luojunwei/dgdta": {
+   "pushed_at": "2025-01-09",
+   "archived": false
+  },
+  "luojunwei/slhsd": {
+   "pushed_at": "2022-05-31",
+   "archived": false
+  },
+  "luojunwei/slr": {
+   "pushed_at": "2020-08-05",
+   "archived": false
+  },
+  "luwei0917/dynamicbind": {
+   "pushed_at": "2025-12-23",
+   "archived": false
+  },
+  "luwei0917/tankbind": {
+   "pushed_at": "2023-11-01",
+   "archived": false
+  },
+  "lxlsu/spp_cpi": {
+   "pushed_at": "2020-12-26",
+   "archived": false
+  },
+  "lxy1201/gsfm": {
+   "pushed_at": "2024-04-09",
+   "archived": false
+  },
+  "lynnlab-jnu/gcac-galaxy-tools": {
+   "pushed_at": "2018-10-31",
+   "archived": false
+  },
+  "m3g/celllistmap.jl": {
+   "pushed_at": "2026-10-23",
+   "archived": false
+  },
+  "m3g/packmol": {
+   "pushed_at": "2026-11-17",
+   "archived": true
+  },
+  "ma-gilles/recovar": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "ma921/sober": {
+   "pushed_at": "2025-12-10",
+   "archived": false
+  },
+  "maabuu/posebusters": {
+   "pushed_at": "2026-10-03",
+   "archived": false
+  },
+  "maayanlab/drugmonizome": {
+   "pushed_at": "2021-10-05",
+   "archived": false
+  },
+  "maayanlab/drugmonizome-ml": {
+   "pushed_at": "2020-11-25",
+   "archived": false
+  },
+  "maayanlab/sigcom-lincs": {
+   "pushed_at": "2026-07-07",
+   "archived": false
+  },
+  "machinegun/salsa": {
+   "pushed_at": "2024-05-17",
+   "archived": false
+  },
+  "magarveylab/lemons": {
+   "pushed_at": "2019-01-23",
+   "archived": false
+  },
+  "maginngroup/mosdef_cassandra": {
+   "pushed_at": "2024-11-12",
+   "archived": false
+  },
+  "mahshaaban/curatedadipoarray": {
+   "pushed_at": "2020-02-12",
+   "archived": false
+  },
+  "maiziex/mars": {
+   "pushed_at": "2021-11-05",
+   "archived": false
+  },
+  "makovalab-psu/discovery": {
+   "pushed_at": "2020-02-19",
+   "archived": false
+  },
+  "malekokour1/dosepredict": {
+   "missing": true
+  },
+  "malllabiisc/proteingcn": {
+   "pushed_at": "2024-07-25",
+   "archived": false
+  },
+  "mantevo/minimd": {
+   "pushed_at": "2025-03-04",
+   "archived": false
+  },
+  "manzoorelahi/organic-chemistry-reaction-prediction-using-nmt": {
+   "pushed_at": "2018-11-07",
+   "archived": false
+  },
+  "marbl/canu": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "marcello-sega/pytim": {
+   "pushed_at": "2026-11-24",
+   "archived": false
+  },
+  "marceloqla/naview": {
+   "pushed_at": "2021-12-01",
+   "archived": false
+  },
+  "marcusolivecrona/reinvent": {
+   "pushed_at": "2021-07-20",
+   "archived": false
+  },
+  "mariewelt/openchem": {
+   "pushed_at": "2023-11-26",
+   "archived": false
+  },
+  "markovmodel/deeptime": {
+   "pushed_at": "2019-05-03",
+   "archived": false
+  },
+  "markovmodel/molpx": {
+   "pushed_at": "2019-02-14",
+   "archived": false
+  },
+  "markovmodel/pyemma": {
+   "pushed_at": "2023-09-11",
+   "archived": true
+  },
+  "markovmodel/pyemma_tutorials": {
+   "pushed_at": "2019-05-29",
+   "archived": false
+  },
+  "marrink-lab/vermouth-martinize": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "martin-sicho/genui": {
+   "pushed_at": "2026-02-03",
+   "archived": false
+  },
+  "martin-sicho/genui-gui": {
+   "pushed_at": "2023-09-04",
+   "archived": false
+  },
+  "martinguehmann/preselector": {
+   "pushed_at": "2025-04-13",
+   "archived": false
+  },
+  "martini-force-field-initiative/m3-small-molecules": {
+   "pushed_at": "2026-05-13",
+   "archived": false
+  },
+  "marvinm2/aopwikirdf": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "masterluke87/psixas": {
+   "pushed_at": "2024-05-15",
+   "archived": false
+  },
+  "matchms/ms2deepscore": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "matteoferla/fragmenstein": {
+   "pushed_at": "2026-06-28",
+   "archived": false
+  },
+  "matthiaskoenig/pkdb": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "matthijshak/metaldock": {
+   "pushed_at": "2025-05-26",
+   "archived": false
+  },
+  "mattragoza/ligan": {
+   "pushed_at": "2023-03-10",
+   "archived": false
+  },
+  "maxscheurer/cppe": {
+   "pushed_at": "2026-04-27",
+   "archived": false
+  },
+  "maxscheurer/pycontact": {
+   "pushed_at": "2025-01-03",
+   "archived": false
+  },
+  "mbl-lab/mdtap": {
+   "pushed_at": "2025-04-25",
+   "archived": false
+  },
+  "mcapuccini/spark-vs": {
+   "pushed_at": "2017-01-05",
+   "archived": false
+  },
+  "mccoymd/snp2sim": {
+   "pushed_at": "2021-06-16",
+   "archived": false
+  },
+  "mcocdawc/chemcoord": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "mcodev31/libmsym": {
+   "pushed_at": "2024-08-20",
+   "archived": false
+  },
+  "mcs07/cirpy": {
+   "pushed_at": "2024-03-08",
+   "archived": false
+  },
+  "mcs07/molvs": {
+   "pushed_at": "2020-04-16",
+   "archived": false
+  },
+  "mcs07/pubchempy": {
+   "pushed_at": "2025-09-08",
+   "archived": false
+  },
+  "mcsorkun/aqsoldb": {
+   "pushed_at": "2020-04-18",
+   "archived": false
+  },
+  "mcsorkun/chemplot": {
+   "pushed_at": "2026-11-07",
+   "archived": false
+  },
+  "mdanalysis/mdanalysis": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "mdtraj/mdtraj": {
+   "pushed_at": "2026-11-03",
+   "archived": false
+  },
+  "medchemfi/sdfconf": {
+   "pushed_at": "2021-08-24",
+   "archived": false
+  },
+  "medicinebiology-ai/eeg-dti": {
+   "pushed_at": "2022-07-05",
+   "archived": false
+  },
+  "meister-paul-j/basic-cheminformatics-pipeline": {
+   "pushed_at": "2025-04-01",
+   "archived": false
+  },
+  "menchelab/bioprofilingnotebooks": {
+   "pushed_at": "2022-10-14",
+   "archived": false
+  },
+  "meng-jie/efmsdti": {
+   "pushed_at": "2022-08-29",
+   "archived": false
+  },
+  "merck/deepbgc": {
+   "pushed_at": "2023-11-11",
+   "archived": false
+  },
+  "merck/matcher": {
+   "pushed_at": "2026-10-23",
+   "archived": false
+  },
+  "merck/pepsea": {
+   "pushed_at": "2026-10-21",
+   "archived": false
+  },
+  "merzlab/quick": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "mesihk/prost": {
+   "pushed_at": "2025-01-01",
+   "archived": false
+  },
+  "metatensor/metatrain": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "metrumresearchgroup/mrgsolve": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "mhyeok1/dand": {
+   "pushed_at": "2025-03-07",
+   "archived": false
+  },
+  "miaolab20/gamd-openmm": {
+   "pushed_at": "2026-11-15",
+   "archived": false
+  },
+  "mibig-secmet/mibig-api": {
+   "pushed_at": "2021-03-19",
+   "archived": false
+  },
+  "michel-phylo/adera2.0": {
+   "pushed_at": "2024-11-01",
+   "archived": false
+  },
+  "michellab/a3fe": {
+   "pushed_at": "2026-10-05",
+   "archived": false
+  },
+  "michellab/biosimspace": {
+   "pushed_at": "2025-09-01",
+   "archived": false
+  },
+  "mickdub/gvp": {
+   "pushed_at": "2024-02-14",
+   "archived": false
+  },
+  "microsoft/bioemu2": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "microsoft/igt-intermolecular-graph-transformer": {
+   "pushed_at": "2023-08-08",
+   "archived": true
+  },
+  "microsoft/lightaimd": {
+   "pushed_at": "2024-04-05",
+   "archived": true
+  },
+  "microsoft/molskill": {
+   "pushed_at": "2026-10-21",
+   "archived": true
+  },
+  "microsoft/retrochimera": {
+   "pushed_at": "2026-11-24",
+   "archived": false
+  },
+  "microsoft/skala": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "microsoft/syntheseus": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "miladrayka/et_score": {
+   "pushed_at": "2026-06-25",
+   "archived": true
+  },
+  "miladrayka/gb_score": {
+   "pushed_at": "2023-07-14",
+   "archived": true
+  },
+  "milesilab/biorssay": {
+   "pushed_at": "2024-11-15",
+   "archived": false
+  },
+  "mims-harvard/pdgrapher": {
+   "pushed_at": "2025-10-03",
+   "archived": false
+  },
+  "mims-harvard/proton": {
+   "pushed_at": "2025-12-27",
+   "archived": false
+  },
+  "mims-harvard/tdc": {
+   "pushed_at": "2025-07-13",
+   "archived": false
+  },
+  "mims-harvard/txgnn": {
+   "pushed_at": "2024-05-06",
+   "archived": false
+  },
+  "minghuilab/prempli": {
+   "pushed_at": "2021-04-30",
+   "archived": false
+  },
+  "minkaixu/confvae-icml21": {
+   "pushed_at": "2021-08-03",
+   "archived": false
+  },
+  "minkaixu/egno": {
+   "pushed_at": "2024-03-27",
+   "archived": false
+  },
+  "minkaixu/geodiff": {
+   "pushed_at": "2023-05-17",
+   "archived": false
+  },
+  "minkaixu/geoldm": {
+   "pushed_at": "2023-06-09",
+   "archived": false
+  },
+  "minmarg/gtalign-evaluation": {
+   "pushed_at": "2024-08-05",
+   "archived": false
+  },
+  "mir-group/allegro": {
+   "pushed_at": "2026-11-17",
+   "archived": false
+  },
+  "mir-group/nequip": {
+   "pushed_at": "2026-11-24",
+   "archived": false
+  },
+  "mir-group/pair_nequip_allegro": {
+   "pushed_at": "2026-10-09",
+   "archived": false
+  },
+  "mireklzicar/rdkit-fp": {
+   "pushed_at": "2026-11-05",
+   "archived": false
+  },
+  "mishima-syk/psikit": {
+   "pushed_at": "2025-05-13",
+   "archived": false
+  },
+  "mishima-syk/py4chemoinformatics": {
+   "pushed_at": "2021-06-26",
+   "archived": false
+  },
+  "ml-evs/matador": {
+   "pushed_at": "2026-11-01",
+   "archived": false
+  },
+  "ml-jku/clamp": {
+   "pushed_at": "2026-02-26",
+   "archived": false
+  },
+  "ml-jku/hyper-dti": {
+   "pushed_at": "2024-10-01",
+   "archived": false
+  },
+  "ml4chemarg/intro-to-machine-learning-in-chemistry": {
+   "pushed_at": "2022-01-19",
+   "archived": false
+  },
+  "mlcil/scikit-fingerprints": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "mldlproject/2021-icyp-mfe": {
+   "pushed_at": "2023-06-27",
+   "archived": false
+  },
+  "mlflow/mlflow": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "mobiochem/mobiotools": {
+   "pushed_at": "2024-01-23",
+   "archived": false
+  },
+  "mobleylab/blues": {
+   "pushed_at": "2026-07-31",
+   "archived": false
+  },
+  "mobleylab/drug-computing": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "moen-hyb/graph2mda": {
+   "pushed_at": "2022-02-15",
+   "archived": false
+  },
+  "mojaie/moleculargraph.jl": {
+   "pushed_at": "2026-11-21",
+   "archived": false
+  },
+  "molcrafts/molpy": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "molecularai/aizynthfinder": {
+   "pushed_at": "2026-04-13",
+   "archived": false
+  },
+  "molecularai/aizynthmodels": {
+   "pushed_at": "2025-08-13",
+   "archived": false
+  },
+  "molecularai/atom-bond-featurizer": {
+   "pushed_at": "2026-06-29",
+   "archived": false
+  },
+  "molecularai/dockstream": {
+   "pushed_at": "2023-03-16",
+   "archived": true
+  },
+  "molecularai/dockstreamcommunity": {
+   "pushed_at": "2023-03-16",
+   "archived": true
+  },
+  "molecularai/graphinvent": {
+   "pushed_at": "2023-03-11",
+   "archived": true
+  },
+  "molecularai/icolos": {
+   "pushed_at": "2023-03-16",
+   "archived": true
+  },
+  "molecularai/lib-invent-dataset": {
+   "pushed_at": "2023-03-11",
+   "archived": true
+  },
+  "molecularai/paroutes": {
+   "pushed_at": "2024-08-05",
+   "archived": false
+  },
+  "molecularai/qsartuna": {
+   "pushed_at": "2026-06-30",
+   "archived": false
+  },
+  "molecularai/reinvent": {
+   "pushed_at": "2025-05-24",
+   "archived": true
+  },
+  "molecularai/reinvent4": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "molecularai/reinventcommunity": {
+   "pushed_at": "2022-04-22",
+   "archived": true
+  },
+  "molecularai/uq4dd": {
+   "pushed_at": "2025-08-04",
+   "archived": false
+  },
+  "molecularinformatics/roshambo": {
+   "pushed_at": "2024-08-23",
+   "archived": false
+  },
+  "molecularmodelingsection/sumd": {
+   "pushed_at": "2024-04-24",
+   "archived": false
+  },
+  "molecularsets/moses": {
+   "pushed_at": "2024-07-08",
+   "archived": false
+  },
+  "moleview/moleview": {
+   "pushed_at": "2026-04-15",
+   "archived": false
+  },
+  "molinfo-vienna/cdpkit": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "molmd/mispr": {
+   "pushed_at": "2026-08-25",
+   "archived": false
+  },
+  "molmedb/molmedb": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "molml/moleculeace": {
+   "pushed_at": "2025-02-15",
+   "archived": false
+  },
+  "molml/peptidy": {
+   "pushed_at": "2025-04-25",
+   "archived": false
+  },
+  "molml/s4-for-de-novo-drug-design": {
+   "pushed_at": "2024-08-01",
+   "archived": false
+  },
+  "molmod/famd-course": {
+   "pushed_at": "2026-10-24",
+   "archived": false
+  },
+  "molmod/psiflow": {
+   "pushed_at": "2026-11-09",
+   "archived": false
+  },
+  "molssi/cookiecutter-cms": {
+   "pushed_at": "2025-12-15",
+   "archived": false
+  },
+  "molssi/qcelemental": {
+   "pushed_at": "2026-10-21",
+   "archived": false
+  },
+  "molssi/qcengine": {
+   "pushed_at": "2026-10-16",
+   "archived": false
+  },
+  "molssi/qcfractal": {
+   "pushed_at": "2026-11-13",
+   "archived": false
+  },
+  "molstar/molstar": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "mooreneural/lacuna": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "mordred-descriptor/mordred": {
+   "pushed_at": "2024-02-07",
+   "archived": false
+  },
+  "moreiralab/drugtax": {
+   "pushed_at": "2022-10-27",
+   "archived": false
+  },
+  "moreiralab/synpred": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "morgancthomas/molscore": {
+   "pushed_at": "2026-04-21",
+   "archived": false
+  },
+  "morgancthomas/molscore_examples": {
+   "pushed_at": "2024-05-30",
+   "archived": false
+  },
+  "moritztng/tt-bio": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "mortysn/anmf": {
+   "missing": true
+  },
+  "mosaic-group/openfpm": {
+   "pushed_at": "2026-04-13",
+   "archived": false
+  },
+  "mosaics-nih/mosaics": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "mosdef-hub/foyer": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "mosdef-hub/mbuild": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "mpi-dortmund/transphire": {
+   "pushed_at": "2025-01-09",
+   "archived": false
+  },
+  "mqcomplab/bblean": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "mqcomplab/bitbirch": {
+   "pushed_at": "2025-10-21",
+   "archived": false
+  },
+  "mqcomplab/isim": {
+   "pushed_at": "2025-11-12",
+   "archived": false
+  },
+  "mqcomplab/mdance": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "mrchemsoft/mrchem": {
+   "pushed_at": "2026-11-10",
+   "archived": false
+  },
+  "mrkllntschpp/lammps-tutorials": {
+   "pushed_at": "2026-07-19",
+   "archived": false
+  },
+  "mrodobbe/rxn-insight": {
+   "pushed_at": "2026-08-10",
+   "archived": false
+  },
+  "mrphil/deeplgf": {
+   "pushed_at": "2022-07-23",
+   "archived": false
+  },
+  "mrphil/deepmpf": {
+   "pushed_at": "2022-10-28",
+   "archived": false
+  },
+  "msisakht/pyprotmodel": {
+   "pushed_at": "2026-06-26",
+   "archived": false
+  },
+  "msmbuilder/msmbuilder": {
+   "pushed_at": "2021-01-26",
+   "archived": true
+  },
+  "msmbuilder/msmbuilder2022": {
+   "pushed_at": "2025-05-08",
+   "archived": false
+  },
+  "msmbuilder/vde": {
+   "pushed_at": "2022-05-01",
+   "archived": false
+  },
+  "msorok/coconut": {
+   "pushed_at": "2023-06-14",
+   "archived": false
+  },
+  "mspieslab/kera": {
+   "pushed_at": "2021-01-05",
+   "archived": false
+  },
+  "mssm-labmmol/pypolybuilder": {
+   "pushed_at": "2022-02-25",
+   "archived": false
+  },
+  "mucommons/nistchempy": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "multiscale-genomics/vre": {
+   "pushed_at": "2020-07-07",
+   "archived": false
+  },
+  "munibafaiza/virtual-screening_files": {
+   "pushed_at": "2024-04-04",
+   "archived": false
+  },
+  "mushroomfire/mdapy": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "muzatheking12/mzdock": {
+   "pushed_at": "2026-08-25",
+   "archived": false
+  },
+  "mwdavis2/ape": {
+   "pushed_at": "2022-01-12",
+   "archived": false
+  },
+  "mwojcikowski/smina": {
+   "pushed_at": "2018-11-18",
+   "archived": false
+  },
+  "myprecioushh/zerobind": {
+   "pushed_at": "2024-04-02",
+   "archived": false
+  },
+  "mzmine/mzmine": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "nanxstats/rcpi": {
+   "pushed_at": "2024-09-18",
+   "archived": false
+  },
+  "napoles-uach/stmol": {
+   "pushed_at": "2026-09-07",
+   "archived": false
+  },
+  "nbcrrolls/workflows": {
+   "pushed_at": "2018-03-23",
+   "archived": false
+  },
+  "ncats/hcase": {
+   "pushed_at": "2026-06-12",
+   "archived": false
+  },
+  "ncats/ncats-adme": {
+   "pushed_at": "2026-09-03",
+   "archived": false
+  },
+  "ncats/neo4covid19": {
+   "pushed_at": "2026-06-12",
+   "archived": false
+  },
+  "ncats/smartgraph_backend": {
+   "pushed_at": "2026-06-12",
+   "archived": false
+  },
+  "ncfrey/litmatter": {
+   "pushed_at": "2023-10-23",
+   "archived": false
+  },
+  "ncordeirfcup/qsar-co-x": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "nextflow-io/nextflow": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "nf-core/atacseq": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "nglviewer/ngl": {
+   "pushed_at": "2026-09-03",
+   "archived": false
+  },
+  "nikolamilosevic86/tableannotator": {
+   "pushed_at": "2017-08-07",
+   "archived": false
+  },
+  "niv-lab/bitterpredict1": {
+   "pushed_at": "2020-06-12",
+   "archived": false
+  },
+  "nix-qchem/nixos-qchem": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "noahhenrikkleinschmidt/buildamol": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "noegroup/scoremd": {
+   "pushed_at": "2026-05-10",
+   "archived": false
+  },
+  "nongdaxiaofeng/ddapred": {
+   "pushed_at": "2018-09-21",
+   "archived": false
+  },
+  "novonordisk-research/pepfunn": {
+   "pushed_at": "2026-03-23",
+   "archived": false
+  },
+  "npwilliams09/docknet": {
+   "pushed_at": "2023-06-26",
+   "archived": false
+  },
+  "nqcd/nqcdynamics.jl": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "nrflynn2/ml-drug-discovery": {
+   "pushed_at": "2026-10-29",
+   "archived": false
+  },
+  "nucleosome-dynamics/nucleosome_dynamics": {
+   "pushed_at": "2023-07-13",
+   "archived": false
+  },
+  "nufeb/nufeb": {
+   "pushed_at": "2023-04-14",
+   "archived": false
+  },
+  "nurtilekgalimov/cleanmol": {
+   "pushed_at": "2026-04-15",
+   "archived": false
+  },
+  "nuwan-d/graphene_tensile_test": {
+   "pushed_at": "2020-07-18",
+   "archived": false
+  },
+  "nuwan-d/lammps_tutorials_for_short_courses": {
+   "pushed_at": "2021-11-12",
+   "archived": false
+  },
+  "nuwan-d/polymer_metal_interface": {
+   "pushed_at": "2021-11-11",
+   "archived": false
+  },
+  "nvidia-bionemo-blueprints/generative-protein-binder-design": {
+   "pushed_at": "2026-07-28",
+   "archived": false
+  },
+  "nvidia-bionemo-blueprints/generative-virtual-screening": {
+   "pushed_at": "2025-11-07",
+   "archived": false
+  },
+  "nvidia-bionemo/bionemo-inference-runtime": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "nvidia-bionemo/bionemo-recipes": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "nvidia-bionemo/kermt": {
+   "pushed_at": "2026-09-15",
+   "archived": false
+  },
+  "nvidia/deeplearningexamples": {
+   "pushed_at": "2024-08-12",
+   "archived": false
+  },
+  "nwchemgit/nwchem": {
+   "pushed_at": "2026-10-30",
+   "archived": false
+  },
+  "nwpu-903pr/dpddi": {
+   "pushed_at": "2020-06-18",
+   "archived": false
+  },
+  "ocbe-uio/bayesynergy": {
+   "pushed_at": "2025-09-19",
+   "archived": false
+  },
+  "octavian-ganea/equidock_public": {
+   "pushed_at": "2023-09-22",
+   "archived": false
+  },
+  "odae-ontology/odae": {
+   "pushed_at": "2019-01-12",
+   "archived": false
+  },
+  "oddt/oddt": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "olivierbeq/papyrus-scripts": {
+   "pushed_at": "2026-09-06",
+   "archived": false
+  },
+  "olliemcdonald/siapopr": {
+   "pushed_at": "2023-04-25",
+   "archived": false
+  },
+  "olobion/retip": {
+   "pushed_at": "2024-06-06",
+   "archived": false
+  },
+  "omer-n/cdcdb": {
+   "pushed_at": "2021-04-10",
+   "archived": false
+  },
+  "onuruner/deepside": {
+   "pushed_at": "2019-11-19",
+   "archived": false
+  },
+  "open-mtor-atlas/atlas": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "open-reaction-database/ord-schema": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "open-ss/negstacking": {
+   "pushed_at": "2020-03-22",
+   "archived": false
+  },
+  "open-systems-pharmacology/suite": {
+   "pushed_at": "2026-10-07",
+   "archived": false
+  },
+  "open2c/bioframe": {
+   "pushed_at": "2026-11-02",
+   "archived": false
+  },
+  "openanalytics/bigl": {
+   "pushed_at": "2023-06-13",
+   "archived": false
+  },
+  "openbabel/openbabel": {
+   "pushed_at": "2026-09-14",
+   "archived": false
+  },
+  "openbiosim/biosimspace": {
+   "pushed_at": "2026-11-27",
+   "archived": false
+  },
+  "openchemistry/avogadrolibs": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "openforcefield/openff-toolkit": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "openforcefield/smirnoff99frosst": {
+   "pushed_at": "2026-02-18",
+   "archived": true
+  },
+  "openfreeenergy/alchemiscale": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "openfreeenergy/konnektor": {
+   "pushed_at": "2026-10-05",
+   "archived": false
+  },
+  "openfreeenergy/openfe": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "openkim/kliff": {
+   "pushed_at": "2026-11-01",
+   "archived": false
+  },
+  "openmm/nnpops": {
+   "pushed_at": "2026-06-09",
+   "archived": false
+  },
+  "openmm/openmm": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "openmm/openmm-ml": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "openmm/openmm-setup": {
+   "pushed_at": "2025-10-30",
+   "archived": false
+  },
+  "openmm/pdbfixer": {
+   "pushed_at": "2026-11-26",
+   "archived": false
+  },
+  "openpathsampling/openpathsampling": {
+   "pushed_at": "2026-06-06",
+   "archived": false
+  },
+  "openphacts/explorer2": {
+   "pushed_at": "2018-05-15",
+   "archived": false
+  },
+  "openphacts/openphacts-vis-compoundinfo": {
+   "pushed_at": "2015-07-24",
+   "archived": false
+  },
+  "opensourcemolecularmodeling/opensourcemolecularmodeling.github.io": {
+   "pushed_at": "2026-04-08",
+   "archived": false
+  },
+  "opentargets/gentropy": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "optuna/optuna": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "opus-malab/opus_fold3": {
+   "pushed_at": "2023-09-21",
+   "archived": false
+  },
+  "orensteinlab/deepzf": {
+   "pushed_at": "2025-07-07",
+   "archived": false
+  },
+  "orest-d/p4vasp": {
+   "pushed_at": "2022-05-21",
+   "archived": false
+  },
+  "orevid-org/orevid": {
+   "pushed_at": "2026-11-13",
+   "archived": false
+  },
+  "orgs/mizzoudbl": {
+   "missing": true
+  },
+  "orgs/reversedock": {
+   "missing": true
+  },
+  "osscar-org/quantum-mechanics": {
+   "pushed_at": "2025-06-05",
+   "archived": false
+  },
+  "otori-bird/retrosynthesis": {
+   "pushed_at": "2024-05-21",
+   "archived": false
+  },
+  "owatson/quantilebootstrap": {
+   "pushed_at": "2019-03-22",
+   "archived": false
+  },
+  "oxpig/ablang2": {
+   "pushed_at": "2026-10-30",
+   "archived": false
+  },
+  "oxpig/anarci": {
+   "pushed_at": "2024-05-21",
+   "archived": false
+  },
+  "oxpig/antifold": {
+   "pushed_at": "2026-10-30",
+   "archived": false
+  },
+  "oxpig/deepcoy": {
+   "pushed_at": "2024-02-05",
+   "archived": false
+  },
+  "oxpig/delinker": {
+   "pushed_at": "2022-11-06",
+   "archived": false
+  },
+  "oxpig/dlab-public": {
+   "pushed_at": "2022-10-28",
+   "archived": false
+  },
+  "oxpig/immunebuilder": {
+   "pushed_at": "2026-10-30",
+   "archived": false
+  },
+  "oxpig/stcrpy": {
+   "pushed_at": "2026-06-11",
+   "archived": false
+  },
+  "p-j-smith/lipyphilic": {
+   "pushed_at": "2026-06-20",
+   "archived": false
+  },
+  "pablo-arantes/ermsfkit": {
+   "pushed_at": "2026-06-15",
+   "archived": false
+  },
+  "pablo-arantes/making-it-rain": {
+   "pushed_at": "2026-08-26",
+   "archived": false
+  },
+  "paccmann/chemical_representation_learning_for_toxicity_prediction": {
+   "pushed_at": "2024-05-22",
+   "archived": false
+  },
+  "paccmann/paccmann_rl": {
+   "pushed_at": "2022-02-10",
+   "archived": false
+  },
+  "paduagroup/clandp": {
+   "pushed_at": "2026-10-27",
+   "archived": false
+  },
+  "paduagroup/fftool": {
+   "pushed_at": "2026-04-01",
+   "archived": false
+  },
+  "paiardin/dockingpie": {
+   "pushed_at": "2024-06-10",
+   "archived": false
+  },
+  "paiyetan/jfuzzymachine": {
+   "pushed_at": "2021-06-21",
+   "archived": false
+  },
+  "pangeai/simms": {
+   "pushed_at": "2025-11-04",
+   "archived": false
+  },
+  "panwarp/pyl3dmd": {
+   "pushed_at": "2024-07-01",
+   "archived": false
+  },
+  "parimmune/sinaps": {
+   "pushed_at": "2021-11-10",
+   "archived": false
+  },
+  "parmed/parmed": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "parmeggiani-lab/elfin": {
+   "pushed_at": "2022-06-21",
+   "archived": false
+  },
+  "partridgejiang/kekule.js": {
+   "pushed_at": "2026-11-07",
+   "archived": false
+  },
+  "patonlab/pyqrc": {
+   "pushed_at": "2026-09-27",
+   "archived": false
+  },
+  "patonlab/wsterimol": {
+   "pushed_at": "2026-09-26",
+   "archived": true
+  },
+  "patsnap/mcp": {
+   "pushed_at": "2026-08-20",
+   "archived": false
+  },
+  "patwalters/useful_rdkit_utils": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "paulsengroup/2021-modle-paper-001-data-analysis": {
+   "pushed_at": "2022-11-30",
+   "archived": true
+  },
+  "pcko1/deep-drug-coder": {
+   "pushed_at": "2025-12-05",
+   "archived": false
+  },
+  "pckroon/pysmiles": {
+   "pushed_at": "2026-10-07",
+   "archived": false
+  },
+  "pdb-redo/dssp": {
+   "pushed_at": "2026-11-03",
+   "archived": false
+  },
+  "pdbeurope/ccdutils": {
+   "pushed_at": "2026-10-26",
+   "archived": false
+  },
+  "pemsley/coot": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "pengsl-lab/aidrug2cov": {
+   "pushed_at": "2022-06-13",
+   "archived": false
+  },
+  "pengsl-lab/deepr2cov": {
+   "pushed_at": "2022-08-06",
+   "archived": false
+  },
+  "pengxingang/pocket2mol": {
+   "pushed_at": "2023-11-16",
+   "archived": false
+  },
+  "pepkio/pepkio-dose-curve-fitter": {
+   "pushed_at": "2026-11-06",
+   "archived": false
+  },
+  "perkinslab/appfeather": {
+   "pushed_at": "2020-06-20",
+   "archived": false
+  },
+  "peter-ertl/craigplot": {
+   "pushed_at": "2020-01-29",
+   "archived": false
+  },
+  "pfizer-opensource/e3moldiffusion": {
+   "pushed_at": "2025-03-12",
+   "archived": false
+  },
+  "pfizerrd/torsionnet": {
+   "pushed_at": "2023-03-13",
+   "archived": false
+  },
+  "pfloos/quack": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "pfloos/questdb": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "pgsahrmann/mrp": {
+   "pushed_at": "2021-05-12",
+   "archived": false
+  },
+  "pharmaco-omicslab/easypubplot": {
+   "pushed_at": "2025-08-09",
+   "archived": false
+  },
+  "pharmai/plip": {
+   "pushed_at": "2026-07-03",
+   "archived": false
+  },
+  "phdymz/proteinmae": {
+   "pushed_at": "2024-05-07",
+   "archived": false
+  },
+  "phenoscape/phenoscape-owl-tools": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "phi-grib/collector": {
+   "pushed_at": "2017-10-05",
+   "archived": false
+  },
+  "phi-grib/flame_api": {
+   "pushed_at": "2024-01-31",
+   "archived": false
+  },
+  "philipmorrisintl/npamodels": {
+   "pushed_at": "2021-02-10",
+   "archived": false
+  },
+  "phiweger/faltwerk": {
+   "pushed_at": "2022-11-29",
+   "archived": false
+  },
+  "pierrehirel/atomsk": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "pierrepo/pbxplore": {
+   "pushed_at": "2021-01-27",
+   "archived": false
+  },
+  "plainerman/diffdock-pocket": {
+   "pushed_at": "2026-10-02",
+   "archived": false
+  },
+  "playmolecule/ligdream": {
+   "pushed_at": "2024-01-30",
+   "archived": false
+  },
+  "plotkinlab/prothon": {
+   "pushed_at": "2023-04-19",
+   "archived": false
+  },
+  "plumed/plumed2": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "pnnl/cactus": {
+   "pushed_at": "2026-04-07",
+   "archived": false
+  },
+  "pnnl/chespa": {
+   "pushed_at": "2020-10-21",
+   "archived": false
+  },
+  "pnnl/isicle": {
+   "pushed_at": "2025-05-02",
+   "archived": false
+  },
+  "polaris-hub/polaris": {
+   "pushed_at": "2025-08-22",
+   "archived": false
+  },
+  "poleksic/side-effects": {
+   "pushed_at": "2020-06-01",
+   "archived": false
+  },
+  "polyluxus/tools-for-g16.bash": {
+   "pushed_at": "2020-01-20",
+   "archived": false
+  },
+  "potdarswapnil/breeze": {
+   "pushed_at": "2025-10-24",
+   "archived": false
+  },
+  "ppjian19/phoregen": {
+   "pushed_at": "2026-01-26",
+   "archived": false
+  },
+  "ppke-bioinf/consensx.itk.ppke.hu": {
+   "pushed_at": "2025-01-17",
+   "archived": false
+  },
+  "ppke-bioinf/dipend": {
+   "pushed_at": "2022-01-13",
+   "archived": false
+  },
+  "prasanth-kumar87/pharmrf": {
+   "pushed_at": "2022-03-23",
+   "archived": false
+  },
+  "prcurran/hotspots": {
+   "pushed_at": "2024-05-03",
+   "archived": false
+  },
+  "pritampanda15/molecular-dynamics": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "prolint/prolint": {
+   "pushed_at": "2021-06-08",
+   "archived": false
+  },
+  "proteincraft/hper": {
+   "pushed_at": "2019-10-29",
+   "archived": false
+  },
+  "proteinphysiologylab/frustratometer": {
+   "pushed_at": "2026-03-25",
+   "archived": false
+  },
+  "proteneer/timemachine": {
+   "pushed_at": "2026-01-09",
+   "archived": false
+  },
+  "protwis/gpcrdb_data": {
+   "pushed_at": "2026-10-02",
+   "archived": false
+  },
+  "protwis/protwis": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "ps4dr/results": {
+   "pushed_at": "2020-07-15",
+   "archived": false
+  },
+  "pschwllr/moleculartransformer": {
+   "pushed_at": "2022-04-18",
+   "archived": false
+  },
+  "psi4/psi4": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "psi4/psi4numpy": {
+   "pushed_at": "2024-01-08",
+   "archived": false
+  },
+  "pxystudy/mhadti": {
+   "pushed_at": "2022-07-26",
+   "archived": false
+  },
+  "pyg-team/pytorch_geometric": {
+   "pushed_at": "2026-11-06",
+   "archived": false
+  },
+  "pyiron/pyiron": {
+   "pushed_at": "2025-10-13",
+   "archived": false
+  },
+  "pylattice/mitotnt": {
+   "pushed_at": "2026-06-24",
+   "archived": false
+  },
+  "pylelab/usalign": {
+   "pushed_at": "2026-10-19",
+   "archived": false
+  },
+  "pymodproject/altmod": {
+   "pushed_at": "2021-02-04",
+   "archived": false
+  },
+  "pymol-scripts/pymol-script-repo": {
+   "pushed_at": "2026-03-01",
+   "archived": false
+  },
+  "pyplr/cvd_pupillometry": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "pyscal/pyscal": {
+   "pushed_at": "2026-04-30",
+   "archived": false
+  },
+  "pyscf/pyscf": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "pytlab/vaspy": {
+   "pushed_at": "2026-05-15",
+   "archived": false
+  },
+  "qchasm/aarontools.py": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "qcscine/autocas": {
+   "pushed_at": "2025-09-26",
+   "archived": false
+  },
+  "qcscine/chemoton": {
+   "pushed_at": "2025-10-09",
+   "archived": false
+  },
+  "qcscine/qcmaquis": {
+   "pushed_at": "2026-04-23",
+   "archived": false
+  },
+  "qcscine/sparrow": {
+   "pushed_at": "2025-10-09",
+   "archived": false
+  },
+  "qcserenity/serenity": {
+   "pushed_at": "2026-03-27",
+   "archived": false
+  },
+  "qcxms/qcxms": {
+   "pushed_at": "2026-11-03",
+   "archived": false
+  },
+  "qiaoliuhub/drug_combination": {
+   "pushed_at": "2022-09-02",
+   "archived": false
+  },
+  "qid12/visar": {
+   "pushed_at": "2020-04-12",
+   "archived": false
+  },
+  "qingyuliaib/pla-more": {
+   "pushed_at": "2022-07-27",
+   "archived": false
+  },
+  "qinheming/bioclaw": {
+   "pushed_at": "2026-10-16",
+   "archived": false
+  },
+  "qiskit/qiskit-addon-sqd": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "qizhipei/ssm-dta": {
+   "pushed_at": "2024-05-28",
+   "archived": false
+  },
+  "qsong-github/drugclaw": {
+   "pushed_at": "2026-08-25",
+   "archived": false
+  },
+  "qtc-iqac/nemat": {
+   "pushed_at": "2026-06-04",
+   "archived": false
+  },
+  "quantacell/mitotouch": {
+   "pushed_at": "2024-02-21",
+   "archived": false
+  },
+  "quantaosun/ambertools-openmm-md": {
+   "pushed_at": "2025-04-27",
+   "archived": false
+  },
+  "quantaosun/dock-md-fep": {
+   "pushed_at": "2025-04-21",
+   "archived": false
+  },
+  "quantum-dynamics-hub/libra-code": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "quantumpackage/qp2": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "qubekit/qubekit": {
+   "pushed_at": "2024-07-05",
+   "archived": false
+  },
+  "qusers/q6": {
+   "pushed_at": "2023-11-07",
+   "archived": false
+  },
+  "qust-aibbdrc/submito-xgboost": {
+   "pushed_at": "2019-09-03",
+   "archived": false
+  },
+  "qvina/qvina.github.io": {
+   "pushed_at": "2022-11-07",
+   "archived": false
+  },
+  "qyu071/samselect": {
+   "pushed_at": "2018-01-14",
+   "archived": false
+  },
+  "radifar/pyplif-hippos": {
+   "pushed_at": "2023-08-15",
+   "archived": false
+  },
+  "radonpy/radonpy": {
+   "pushed_at": "2026-11-14",
+   "archived": false
+  },
+  "radoslav180/dingo": {
+   "pushed_at": "2025-09-30",
+   "archived": false
+  },
+  "rafalbachorz/qsprmodeler": {
+   "pushed_at": "2024-02-11",
+   "archived": false
+  },
+  "raghavagps/nagbinder": {
+   "pushed_at": "2026-05-08",
+   "archived": false
+  },
+  "raghavagps/sambinder": {
+   "pushed_at": "2026-05-08",
+   "archived": false
+  },
+  "raghavagps/toxinpred2": {
+   "pushed_at": "2026-05-08",
+   "archived": false
+  },
+  "rahulsharma-bio/nci-profiler": {
+   "pushed_at": "2026-10-15",
+   "archived": false
+  },
+  "ram-compbio/cando": {
+   "pushed_at": "2026-07-23",
+   "archived": false
+  },
+  "rareylab/fast_grow_server": {
+   "pushed_at": "2022-08-23",
+   "archived": false
+  },
+  "rashid-bioinfo/vspipe-gui": {
+   "pushed_at": "2026-05-07",
+   "archived": false
+  },
+  "rastagan-git/aromanexus": {
+   "pushed_at": "2026-07-23",
+   "archived": false
+  },
+  "raulppelaez/uammd": {
+   "pushed_at": "2026-10-27",
+   "archived": false
+  },
+  "ray-project/ray": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "raziyehmasumshah/nnps": {
+   "pushed_at": "2022-06-25",
+   "archived": false
+  },
+  "rdk/p2rank": {
+   "pushed_at": "2026-09-11",
+   "archived": false
+  },
+  "rdkit/mmpdb": {
+   "pushed_at": "2026-10-29",
+   "archived": false
+  },
+  "rdkit/rdkit": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "rdkit/rdkit-js": {
+   "pushed_at": "2026-09-19",
+   "archived": false
+  },
+  "reactionmechanismgenerator/rmg-py": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "readdy/readdy": {
+   "pushed_at": "2026-03-29",
+   "archived": false
+  },
+  "recetox/msmetaenhancer": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "recetox/riassigner": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "repotrial/nedrex": {
+   "pushed_at": "2021-10-06",
+   "archived": false
+  },
+  "reymond-group/casp-and-dataset-performance": {
+   "pushed_at": "2021-03-02",
+   "archived": false
+  },
+  "reymond-group/drfp": {
+   "pushed_at": "2025-06-01",
+   "archived": false
+  },
+  "reymond-group/gdbchembl": {
+   "pushed_at": "2019-12-20",
+   "archived": false
+  },
+  "reymond-group/map4": {
+   "pushed_at": "2023-05-01",
+   "archived": false
+  },
+  "reymond-group/map4-chemical-space-of-npatlas": {
+   "pushed_at": "2020-09-01",
+   "archived": false
+  },
+  "reymond-group/peptidedesignga": {
+   "pushed_at": "2020-12-13",
+   "archived": false
+  },
+  "reymond-group/rascore": {
+   "pushed_at": "2021-08-25",
+   "archived": false
+  },
+  "rezacsedu/drug-drug-interaction-prediction": {
+   "pushed_at": "2019-10-09",
+   "archived": false
+  },
+  "rglez/qt": {
+   "pushed_at": "2022-07-27",
+   "archived": false
+  },
+  "ribesstefano/protac-splitter": {
+   "pushed_at": "2026-11-02",
+   "archived": false
+  },
+  "rickhelmus/patroon": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "rilva/rtivity": {
+   "pushed_at": "2022-03-13",
+   "archived": false
+  },
+  "rinikerlab/ensembler": {
+   "pushed_at": "2024-05-03",
+   "archived": false
+  },
+  "rinikerlab/mdfptools": {
+   "pushed_at": "2024-06-03",
+   "archived": false
+  },
+  "rinikerlab/reeds": {
+   "pushed_at": "2025-06-03",
+   "archived": false
+  },
+  "rinikerlab/restraintmaker": {
+   "pushed_at": "2022-10-27",
+   "archived": false
+  },
+  "rise-ui/rise": {
+   "pushed_at": "2019-02-08",
+   "archived": false
+  },
+  "rizwanqureshi123/pdrp": {
+   "pushed_at": "2022-09-11",
+   "archived": false
+  },
+  "rjdkmr/do_x3dna": {
+   "pushed_at": "2025-04-15",
+   "archived": false
+  },
+  "rjdkmr/gmx_clusterbyfeatures": {
+   "pushed_at": "2026-08-01",
+   "archived": false
+  },
+  "rmeli/gnina-torch": {
+   "pushed_at": "2026-04-21",
+   "archived": false
+  },
+  "rmeli/hartree-fock": {
+   "pushed_at": "2019-04-07",
+   "archived": false
+  },
+  "rmeli/spyrmsd": {
+   "pushed_at": "2026-10-05",
+   "archived": false
+  },
+  "rna-fretools/fretraj": {
+   "pushed_at": "2025-03-17",
+   "archived": false
+  },
+  "rochoa85/dockecr": {
+   "pushed_at": "2021-10-15",
+   "archived": false
+  },
+  "rochoa85/mparce": {
+   "pushed_at": "2022-10-19",
+   "archived": false
+  },
+  "rochoa85/pepfun": {
+   "pushed_at": "2022-12-22",
+   "archived": false
+  },
+  "rockman6/cellsim": {
+   "pushed_at": "2026-11-02",
+   "archived": false
+  },
+  "rogautier/packmem": {
+   "pushed_at": "2024-05-27",
+   "archived": false
+  },
+  "rong830/umap_split_for_vs": {
+   "pushed_at": "2025-05-11",
+   "archived": false
+  },
+  "rose-stl-lab/limo": {
+   "pushed_at": "2025-10-25",
+   "archived": false
+  },
+  "rosettacommons/rfdiffusion": {
+   "pushed_at": "2026-10-28",
+   "archived": false
+  },
+  "rosettacommons/rosetta": {
+   "pushed_at": "2026-11-24",
+   "archived": false
+  },
+  "rribeiro-sci/pygomodo": {
+   "pushed_at": "2024-02-20",
+   "archived": false
+  },
+  "rsanchezgarc/bipspi": {
+   "pushed_at": "2023-03-13",
+   "archived": false
+  },
+  "rsvan/speach_af": {
+   "pushed_at": "2024-08-20",
+   "archived": false
+  },
+  "rubbs14/csp-analyzer": {
+   "pushed_at": "2026-07-27",
+   "archived": false
+  },
+  "rubi-za/md-task": {
+   "pushed_at": "2025-05-30",
+   "archived": false
+  },
+  "rubi-za/mode-task": {
+   "pushed_at": "2024-05-16",
+   "archived": false
+  },
+  "ruheng-w/pepbcl": {
+   "pushed_at": "2023-03-29",
+   "archived": false
+  },
+  "ruoqi-liu/lp-sda": {
+   "pushed_at": "2021-06-03",
+   "archived": false
+  },
+  "rupinas/lapine": {
+   "pushed_at": "2022-12-19",
+   "archived": false
+  },
+  "rwmontalvao/melodia_py": {
+   "pushed_at": "2026-10-27",
+   "archived": false
+  },
+  "rxdock/rxdock": {
+   "pushed_at": "2022-08-23",
+   "archived": false
+  },
+  "rxn4chemistry/rxnmapper": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "ryanzr/labodock": {
+   "pushed_at": "2025-02-01",
+   "archived": false
+  },
+  "rzlab/protargetminer": {
+   "pushed_at": "2019-12-16",
+   "archived": false
+  },
+  "s0mbrad/opentcm_discovery": {
+   "pushed_at": "2026-10-18",
+   "archived": false
+  },
+  "saavpedia/python": {
+   "pushed_at": "2018-05-29",
+   "archived": false
+  },
+  "saezlab/pypath": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "salzberg-lab/balrog": {
+   "pushed_at": "2026-03-26",
+   "archived": false
+  },
+  "sambitmishra0628/ar-pred_source": {
+   "pushed_at": "2021-08-05",
+   "archived": false
+  },
+  "samirelanduk/zincbinddb": {
+   "pushed_at": "2025-04-08",
+   "archived": false
+  },
+  "samlo777/rocket-mir": {
+   "pushed_at": "2023-08-07",
+   "archived": false
+  },
+  "sammargolis/drugtargetworld": {
+   "pushed_at": "2026-10-11",
+   "archived": false
+  },
+  "samoturk/mol2vec": {
+   "pushed_at": "2022-09-19",
+   "archived": true
+  },
+  "samsledje/conplex_dev": {
+   "pushed_at": "2024-02-15",
+   "archived": false
+  },
+  "samsledje/d-script": {
+   "pushed_at": "2026-02-19",
+   "archived": false
+  },
+  "sandbox-quantum/tangelo": {
+   "pushed_at": "2026-08-05",
+   "archived": true
+  },
+  "sandroizidoro/gassmetal-local": {
+   "pushed_at": "2024-02-26",
+   "archived": false
+  },
+  "santhoshgits/flapp": {
+   "pushed_at": "2022-10-12",
+   "archived": false
+  },
+  "sb-ncbr/alphacharges": {
+   "pushed_at": "2025-12-16",
+   "archived": false
+  },
+  "sb-ncbr/neemp": {
+   "pushed_at": "2023-01-31",
+   "archived": false
+  },
+  "sbcblab/confid": {
+   "pushed_at": "2020-12-20",
+   "archived": false
+  },
+  "sbolivara16/molecular-docking-notebooks": {
+   "pushed_at": "2023-05-17",
+   "archived": false
+  },
+  "scads-biochem/ligegfr": {
+   "pushed_at": "2020-12-29",
+   "archived": false
+  },
+  "scbb-lab/rbpspot": {
+   "pushed_at": "2021-11-21",
+   "archived": false
+  },
+  "schallaven/topino": {
+   "pushed_at": "2021-03-17",
+   "archived": false
+  },
+  "schallerdavid/pyrod": {
+   "pushed_at": "2025-10-31",
+   "archived": false
+  },
+  "schenc3/interactiverosetta": {
+   "pushed_at": "2018-05-23",
+   "archived": false
+  },
+  "schrodinger/gpusimilarity": {
+   "pushed_at": "2024-01-24",
+   "archived": false
+  },
+  "schrodinger/pymol-open-source": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "schrojunzhang/karmadock": {
+   "pushed_at": "2024-08-08",
+   "archived": false
+  },
+  "schwallergroup/reactionclassifier": {
+   "pushed_at": "2026-11-10",
+   "archived": false
+  },
+  "sciencealone/fpembed": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "scientificomputing/bridge": {
+   "pushed_at": "2019-11-13",
+   "archived": false
+  },
+  "scikit-learn/scikit-learn": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "sciml/nbodysimulator.jl": {
+   "pushed_at": "2026-10-19",
+   "archived": false
+  },
+  "scipion-em/scipion-em-continuousflex": {
+   "pushed_at": "2026-11-05",
+   "archived": false
+  },
+  "scipipe/scipipe": {
+   "pushed_at": "2024-08-14",
+   "archived": false
+  },
+  "scmethods/scregclust": {
+   "pushed_at": "2026-05-03",
+   "archived": false
+  },
+  "scu-sen/sch-net": {
+   "pushed_at": "2021-09-23",
+   "archived": false
+  },
+  "scverse/pertpy": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "sdeylab-iitj/prodface": {
+   "pushed_at": "2022-08-11",
+   "archived": false
+  },
+  "sdtc-cpmed/scdrugprio": {
+   "pushed_at": "2024-03-23",
+   "archived": false
+  },
+  "seanharr11/phytebyte": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "sekijima-lab/mermaid": {
+   "pushed_at": "2026-10-03",
+   "archived": false
+  },
+  "sensetime-knowledge-mining/bridgedpi": {
+   "pushed_at": "2024-12-25",
+   "archived": false
+  },
+  "seonghwanseo/bbar": {
+   "pushed_at": "2025-03-19",
+   "archived": false
+  },
+  "seonghwanseo/openpharmaco": {
+   "pushed_at": "2025-02-15",
+   "archived": false
+  },
+  "seonghwanseo/pharmaconet": {
+   "pushed_at": "2025-07-15",
+   "archived": false
+  },
+  "seonghwanseo/rxnflow": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "sepstar/pimd": {
+   "pushed_at": "2020-10-20",
+   "archived": false
+  },
+  "sera616/targetmm": {
+   "pushed_at": "2022-10-19",
+   "archived": false
+  },
+  "sergeinikolenko/burette": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "sergiobordel/pytarg": {
+   "pushed_at": "2022-12-30",
+   "archived": false
+  },
+  "servierhub/top-pharma50": {
+   "pushed_at": "2024-06-09",
+   "archived": false
+  },
+  "seyonechithrananda/bert-loves-chemistry": {
+   "pushed_at": "2024-10-27",
+   "archived": false
+  },
+  "sfernando-baen/elixir-a": {
+   "pushed_at": "2023-07-16",
+   "archived": false
+  },
+  "sfrronaldo/codnas-q": {
+   "pushed_at": "2021-11-09",
+   "archived": false
+  },
+  "sgoodswe/vacceed": {
+   "pushed_at": "2020-04-07",
+   "archived": false
+  },
+  "shahidakbarcs/cacp-deepgram": {
+   "pushed_at": "2022-05-16",
+   "archived": false
+  },
+  "shangcs/mccdti": {
+   "pushed_at": "2022-03-25",
+   "archived": false
+  },
+  "sharc-md/sharc": {
+   "pushed_at": "2025-05-23",
+   "archived": false
+  },
+  "shehzaidi/pre-training-via-denoising": {
+   "pushed_at": "2023-03-02",
+   "archived": false
+  },
+  "shen-lab/deepaffinity": {
+   "pushed_at": "2024-07-19",
+   "archived": false
+  },
+  "shenggenglin/mddi-scl": {
+   "pushed_at": "2024-01-03",
+   "archived": false
+  },
+  "shenwanxiang/bidd-molmap": {
+   "pushed_at": "2026-04-08",
+   "archived": false
+  },
+  "shikhar249/onionmhc": {
+   "pushed_at": "2023-08-10",
+   "archived": false
+  },
+  "shin-kinos/cons-capra07-wasm": {
+   "pushed_at": "2022-08-03",
+   "archived": false
+  },
+  "shirleywisiu/ligtmap": {
+   "pushed_at": "2021-02-20",
+   "archived": false
+  },
+  "shirtsgroup/physical_validation": {
+   "pushed_at": "2026-10-05",
+   "archived": false
+  },
+  "shuvam-banerji-seal/lammps-web-gui": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "siat-code/aimee": {
+   "pushed_at": "2021-08-09",
+   "archived": false
+  },
+  "siddhijani/mhc2affypred": {
+   "pushed_at": "2022-08-05",
+   "archived": false
+  },
+  "simonfqy/padme": {
+   "pushed_at": "2019-06-18",
+   "archived": false
+  },
+  "simongravelle/lammps-input-files": {
+   "pushed_at": "2024-10-09",
+   "archived": false
+  },
+  "sinaghadermarzi/xrrpred-predictor": {
+   "pushed_at": "2021-09-04",
+   "archived": false
+  },
+  "singhnitink/docking1": {
+   "pushed_at": "2026-11-22",
+   "archived": false
+  },
+  "sirimullalab/kinasepkipred": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "sirimullalab/redial-2020": {
+   "pushed_at": "2022-06-21",
+   "archived": false
+  },
+  "sirius-ms/sirius": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "sirius-ms/sirius-libs": {
+   "pushed_at": "2024-08-01",
+   "archived": true
+  },
+  "sissaschool/sportran": {
+   "pushed_at": "2025-09-04",
+   "archived": false
+  },
+  "skalyaanamoorthy/posefilter": {
+   "pushed_at": "2021-02-16",
+   "archived": false
+  },
+  "skmin-lab/unixmd": {
+   "pushed_at": "2026-03-12",
+   "archived": false
+  },
+  "smk5g5/mu-pseudeep": {
+   "pushed_at": "2019-10-16",
+   "archived": false
+  },
+  "smoren/molecular-ts": {
+   "pushed_at": "2026-09-20",
+   "archived": false
+  },
+  "smparker/molecular-blender": {
+   "pushed_at": "2026-11-22",
+   "archived": false
+  },
+  "smtg-bham/doped": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "smtg-bham/easyunfold": {
+   "pushed_at": "2026-11-02",
+   "archived": false
+  },
+  "smtg-bham/shakenbreak": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "smtg-bham/sumo": {
+   "pushed_at": "2026-09-03",
+   "archived": false
+  },
+  "smtg-bham/surfaxe": {
+   "pushed_at": "2023-09-17",
+   "archived": false
+  },
+  "smtg-bham/thermoparser": {
+   "pushed_at": "2026-08-12",
+   "archived": false
+  },
+  "smu-tao-group/admet_xgboost": {
+   "pushed_at": "2023-03-25",
+   "archived": false
+  },
+  "smutao/pyvibms": {
+   "pushed_at": "2026-07-04",
+   "archived": false
+  },
+  "smutaogroup/passercli": {
+   "missing": true
+  },
+  "snakemake/snakemake": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "snurr-group/mofid": {
+   "pushed_at": "2025-12-07",
+   "archived": false
+  },
+  "soedinglab/hh-suite": {
+   "pushed_at": "2026-10-07",
+   "archived": false
+  },
+  "soedinglab/mmseqs2": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "sokrypton/colabfold": {
+   "pushed_at": "2026-11-19",
+   "archived": false
+  },
+  "spice-protein/spice_gui": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "spiddor/spiddor": {
+   "pushed_at": "2019-04-24",
+   "archived": false
+  },
+  "spirilaurentiu/robosample": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "sportingcode/saverunner": {
+   "pushed_at": "2024-11-27",
+   "archived": false
+  },
+  "srijitseal/dili_predictor": {
+   "pushed_at": "2024-08-03",
+   "archived": false
+  },
+  "srnas/barnaba": {
+   "pushed_at": "2024-03-20",
+   "archived": false
+  },
+  "sshaghayeghs/nmf-dr": {
+   "pushed_at": "2021-12-11",
+   "archived": false
+  },
+  "ssinder/ampml": {
+   "pushed_at": "2026-10-26",
+   "archived": false
+  },
+  "ssinder/bioinformatics-agent-skills": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "starbeachlab/smootht": {
+   "pushed_at": "2023-01-13",
+   "archived": false
+  },
+  "stefan-hoeck/cyby2": {
+   "pushed_at": "2019-10-24",
+   "archived": false
+  },
+  "stefanch/sgdml": {
+   "pushed_at": "2025-06-13",
+   "archived": false
+  },
+  "steinbeck-lab/cheminformatics-microservice": {
+   "pushed_at": "2026-11-04",
+   "archived": false
+  },
+  "steinbeck-lab/coconut": {
+   "pushed_at": "2026-11-05",
+   "archived": false
+  },
+  "steineggerlab/foldseek": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "stemylonas/deepsurf": {
+   "pushed_at": "2023-04-22",
+   "archived": false
+  },
+  "steshinss/lohi_splitter": {
+   "pushed_at": "2025-07-08",
+   "archived": false
+  },
+  "stevenshave/competition-label-affinity": {
+   "pushed_at": "2022-02-09",
+   "archived": false
+  },
+  "stolllab/chilife": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "stonefonly/nmrlineguru": {
+   "pushed_at": "2023-05-05",
+   "archived": false
+  },
+  "structuralbioinformatics/spserver": {
+   "pushed_at": "2026-11-09",
+   "archived": false
+  },
+  "sulcgroup/oxdna-web": {
+   "pushed_at": "2022-01-14",
+   "archived": false
+  },
+  "sulstice/cheminformatics-teaching-material": {
+   "pushed_at": "2024-12-07",
+   "archived": false
+  },
+  "suncat-center/catkit": {
+   "pushed_at": "2025-05-20",
+   "archived": false
+  },
+  "suncat-center/catlearn": {
+   "pushed_at": "2024-06-28",
+   "archived": false
+  },
+  "suneelbvs/rdkit_tutorials": {
+   "pushed_at": "2025-10-13",
+   "archived": false
+  },
+  "superzchen/ifeatureomega-gui": {
+   "pushed_at": "2022-05-23",
+   "archived": false
+  },
+  "susanhleung/sucos": {
+   "pushed_at": "2019-05-15",
+   "archived": false
+  },
+  "sustainable-processes/summit": {
+   "pushed_at": "2024-09-03",
+   "archived": false
+  },
+  "svats73/mdml": {
+   "pushed_at": "2025-05-17",
+   "archived": false
+  },
+  "svetlanaup/a-microbiologist-wants-to-compute": {
+   "pushed_at": "2026-03-11",
+   "archived": false
+  },
+  "swansonk14/admet_ai": {
+   "pushed_at": "2026-02-22",
+   "archived": false
+  },
+  "swsoyee/r3dmol": {
+   "pushed_at": "2023-10-25",
+   "archived": false
+  },
+  "sxf296/drug_targeting": {
+   "pushed_at": "2021-10-15",
+   "archived": false
+  },
+  "syngenta/noctis": {
+   "pushed_at": "2025-05-10",
+   "archived": false
+  },
+  "sysimm/immune-scape-data": {
+   "pushed_at": "2018-06-18",
+   "archived": false
+  },
+  "sysu-yanglab/dligand2": {
+   "pushed_at": "2019-06-03",
+   "archived": false
+  },
+  "szczurek-lab/hydramp": {
+   "pushed_at": "2024-11-26",
+   "archived": false
+  },
+  "szhgege/dacpgtn": {
+   "pushed_at": "2022-08-05",
+   "archived": false
+  },
+  "sztainlab/del-iver": {
+   "pushed_at": "2026-11-09",
+   "archived": false
+  },
+  "szymonzaczek/mdms": {
+   "pushed_at": "2019-10-29",
+   "archived": false
+  },
+  "t-0hmura/pdb2reaction": {
+   "pushed_at": "2026-11-09",
+   "archived": false
+  },
+  "t03i/flatprot": {
+   "pushed_at": "2026-03-13",
+   "archived": false
+  },
+  "tan-group/cgrnasp": {
+   "pushed_at": "2024-11-01",
+   "archived": false
+  },
+  "tandemai-inc/rdkit-mcp-server": {
+   "pushed_at": "2026-05-04",
+   "archived": false
+  },
+  "tanemurakiyoto/autograph": {
+   "pushed_at": "2022-03-25",
+   "archived": false
+  },
+  "tansey-lab/batchie": {
+   "pushed_at": "2024-07-17",
+   "archived": false
+  },
+  "tanushgoel/pharmaceuticai": {
+   "pushed_at": "2024-03-02",
+   "archived": false
+  },
+  "taoshen99/automoldesigner": {
+   "pushed_at": "2026-03-14",
+   "archived": false
+  },
+  "taraak/pita": {
+   "pushed_at": "2026-09-05",
+   "archived": false
+  },
+  "targetgenenotebook/tgn": {
+   "pushed_at": "2022-09-01",
+   "archived": false
+  },
+  "targettranslator/targettranslator": {
+   "pushed_at": "2026-06-05",
+   "archived": false
+  },
+  "tata1661/par-neurips21": {
+   "pushed_at": "2022-02-22",
+   "archived": false
+  },
+  "tbwxmu/sampn": {
+   "pushed_at": "2020-01-06",
+   "archived": false
+  },
+  "tearswaiting/mimml": {
+   "pushed_at": "2021-10-19",
+   "archived": false
+  },
+  "tekpinar/correlationplus": {
+   "pushed_at": "2026-07-24",
+   "archived": false
+  },
+  "temple-compute/horus-runtime": {
+   "pushed_at": "2026-11-20",
+   "archived": false
+  },
+  "tencent-quantum-lab/tencirchem": {
+   "pushed_at": "2025-07-07",
+   "archived": false
+  },
+  "tgraphite/reax_tools": {
+   "pushed_at": "2026-11-16",
+   "archived": false
+  },
+  "thakar-lab/bonita": {
+   "pushed_at": "2022-04-06",
+   "archived": false
+  },
+  "the-ahuja-lab/deepgraphh": {
+   "pushed_at": "2022-08-02",
+   "archived": false
+  },
+  "the-ahuja-lab/machine-olf-action": {
+   "pushed_at": "2020-12-21",
+   "archived": false
+  },
+  "the-ahuja-lab/odorify": {
+   "pushed_at": "2021-09-21",
+   "archived": false
+  },
+  "the-matter-lab/xtb-gaussian": {
+   "pushed_at": "2020-08-18",
+   "archived": false
+  },
+  "thefischerlab/flexr": {
+   "pushed_at": "2026-09-22",
+   "archived": false
+  },
+  "thefischerlab/flexr-gui": {
+   "pushed_at": "2024-12-04",
+   "archived": false
+  },
+  "theislab/chemcpa": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "thejacksonlaboratory/drug-synergy": {
+   "pushed_at": "2023-04-25",
+   "archived": false
+  },
+  "theochem/b3db": {
+   "pushed_at": "2025-09-10",
+   "archived": false
+  },
+  "theochem/grid": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "theochem/iodata": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "theoretical-chemistry-group-uclouvain/std2": {
+   "pushed_at": "2026-08-14",
+   "archived": false
+  },
+  "thh32/lipase_reclassification": {
+   "pushed_at": "2021-06-16",
+   "archived": false
+  },
+  "thinklab-sjtu/awesome-molecular-docking": {
+   "pushed_at": "2023-02-23",
+   "archived": false
+  },
+  "thinnerichs/dti-voodoo": {
+   "pushed_at": "2021-11-04",
+   "archived": false
+  },
+  "thinng/graphdta": {
+   "pushed_at": "2021-04-13",
+   "archived": false
+  },
+  "thntran/deepnc": {
+   "pushed_at": "2021-10-19",
+   "archived": false
+  },
+  "thomas0809/molscribe": {
+   "pushed_at": "2025-01-09",
+   "archived": false
+  },
+  "thorben-frank/mlff": {
+   "pushed_at": "2025-06-02",
+   "archived": false
+  },
+  "thunlp-mt/dymean": {
+   "pushed_at": "2025-02-26",
+   "archived": false
+  },
+  "thunlp-mt/mean": {
+   "pushed_at": "2023-04-07",
+   "archived": false
+  },
+  "thunlp-mt/pepglad": {
+   "pushed_at": "2025-04-16",
+   "archived": false
+  },
+  "thunlp-mt/ps-vae": {
+   "pushed_at": "2024-04-24",
+   "archived": false
+  },
+  "tiejundong/flexpose": {
+   "pushed_at": "2023-12-27",
+   "archived": false
+  },
+  "tingli2016/deepcarc": {
+   "pushed_at": "2022-07-06",
+   "archived": false
+  },
+  "tingli2016/deepdili": {
+   "pushed_at": "2023-07-20",
+   "archived": false
+  },
+  "tinkertools/tinker": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "tinkertools/tinker-gpu": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "tinkertools/tinker-hp": {
+   "pushed_at": "2026-11-04",
+   "archived": false
+  },
+  "tjz21/dft_pib_code": {
+   "pushed_at": "2026-03-03",
+   "archived": false
+  },
+  "tkanx/bio-forge": {
+   "pushed_at": "2026-03-28",
+   "archived": false
+  },
+  "tlcfem/suanpan": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "tlemmin/glycosylator": {
+   "pushed_at": "2023-09-29",
+   "archived": false
+  },
+  "tlint101/pharmacophore-toolkit": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "tmcjp/toxdar": {
+   "pushed_at": "2024-08-26",
+   "archived": false
+  },
+  "tobiasheol/ablang2": {
+   "pushed_at": "2025-03-08",
+   "archived": false
+  },
+  "toepferlab/caltrack": {
+   "pushed_at": "2022-02-08",
+   "archived": false
+  },
+  "tongzhugroup/mddatasetbuilder": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "tonner-zech-group/chem-diagrams": {
+   "pushed_at": "2026-09-09",
+   "archived": false
+  },
+  "topazape/lstm_chem": {
+   "pushed_at": "2022-12-26",
+   "archived": false
+  },
+  "topazape/molecular-vae": {
+   "pushed_at": "2021-03-29",
+   "archived": false
+  },
+  "torchmd/mdgrad": {
+   "pushed_at": "2022-09-05",
+   "archived": false
+  },
+  "torchmd/torchmd": {
+   "pushed_at": "2026-04-21",
+   "archived": false
+  },
+  "torchmd/torchmd-net": {
+   "pushed_at": "2026-10-19",
+   "archived": false
+  },
+  "transilico/moldata": {
+   "pushed_at": "2022-02-09",
+   "archived": false
+  },
+  "tseemann/prokka": {
+   "pushed_at": "2026-01-06",
+   "archived": false
+  },
+  "tubiana/ttclust": {
+   "pushed_at": "2024-04-25",
+   "archived": false
+  },
+  "tuomokalliokoski/hasten": {
+   "pushed_at": "2023-10-30",
+   "archived": false
+  },
+  "twoxes/awesome-structural-bioinformatics": {
+   "pushed_at": "2023-05-05",
+   "archived": false
+  },
+  "txie-93/gdynet": {
+   "pushed_at": "2021-12-14",
+   "archived": false
+  },
+  "tylii/ddap": {
+   "pushed_at": "2019-03-26",
+   "archived": false
+  },
+  "typedb-osi/typedb-bio": {
+   "pushed_at": "2025-06-02",
+   "archived": false
+  },
+  "uamcantwerpen/leadd": {
+   "pushed_at": "2023-03-03",
+   "archived": false
+  },
+  "ucl-ccs/ties_md": {
+   "pushed_at": "2023-12-10",
+   "archived": false
+  },
+  "uclcheminformatics/scaffoldgraph": {
+   "pushed_at": "2022-01-27",
+   "archived": false
+  },
+  "uclinfectionimmunity/decombinator": {
+   "pushed_at": "2017-06-20",
+   "archived": false
+  },
+  "uf3/uf3": {
+   "pushed_at": "2026-10-23",
+   "archived": false
+  },
+  "undeadpixel/reinvent-randomized": {
+   "pushed_at": "2020-02-05",
+   "archived": false
+  },
+  "unisb-bioinf/merida": {
+   "pushed_at": "2021-06-02",
+   "archived": false
+  },
+  "unixjunkie/consent": {
+   "pushed_at": "2023-10-27",
+   "archived": false
+  },
+  "unixjunkie/fasmifra": {
+   "pushed_at": "2024-10-31",
+   "archived": false
+  },
+  "unmtransinfo/tiga-gwas-explorer": {
+   "pushed_at": "2026-11-03",
+   "archived": false
+  },
+  "unum-science/usearchmolecules": {
+   "pushed_at": "2026-11-12",
+   "archived": false
+  },
+  "uwprg/gromacs": {
+   "pushed_at": "2020-07-21",
+   "archived": false
+  },
+  "vafaeelab/drugsimdb": {
+   "pushed_at": "2020-05-29",
+   "archived": false
+  },
+  "valdes-tresanco-ms/amdock": {
+   "pushed_at": "2026-11-18",
+   "archived": false
+  },
+  "valdes-tresanco-ms/amdock-win": {
+   "pushed_at": "2026-07-07",
+   "archived": false
+  },
+  "valdes-tresanco-ms/autodocktools_py3": {
+   "pushed_at": "2024-05-31",
+   "archived": false
+  },
+  "valdes-tresanco-ms/gmx_mmpbsa": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "vandinlab/uncover": {
+   "pushed_at": "2018-07-06",
+   "archived": false
+  },
+  "vanya-antonov/universal_tts": {
+   "pushed_at": "2020-06-12",
+   "archived": false
+  },
+  "varnerlab/poets.jl": {
+   "pushed_at": "2026-04-01",
+   "archived": false
+  },
+  "vbusa1/nearbynding": {
+   "pushed_at": "2021-08-10",
+   "archived": false
+  },
+  "veeneman/pincer": {
+   "pushed_at": "2020-06-26",
+   "archived": false
+  },
+  "vfold-rna/rldock": {
+   "missing": true
+  },
+  "vibudh2209/d2": {
+   "pushed_at": "2023-03-24",
+   "archived": false
+  },
+  "vicentemarticentelles/cagecavitycalc": {
+   "pushed_at": "2026-11-14",
+   "archived": false
+  },
+  "vicfisher/diffphore": {
+   "pushed_at": "2026-09-27",
+   "archived": false
+  },
+  "vijaymasand/pychem-pro": {
+   "pushed_at": "2026-11-17",
+   "archived": false
+  },
+  "vinash85/trim": {
+   "pushed_at": "2021-10-31",
+   "archived": false
+  },
+  "vincenzo-palmacci/e-guard": {
+   "pushed_at": "2025-04-30",
+   "archived": false
+  },
+  "virtualflow/vfvs": {
+   "pushed_at": "2026-07-06",
+   "archived": false
+  },
+  "virtualramblas/awesome-deep-learning-4-life-sciences": {
+   "pushed_at": "2025-09-23",
+   "archived": false
+  },
+  "visiontao/uovos": {
+   "pushed_at": "2019-09-04",
+   "archived": false
+  },
+  "vittoriofortino84/theta": {
+   "pushed_at": "2021-05-21",
+   "archived": false
+  },
+  "vivekmodi/kincore-standalone": {
+   "pushed_at": "2021-11-21",
+   "archived": false
+  },
+  "vivien-walter/mllpa": {
+   "pushed_at": "2022-11-09",
+   "archived": false
+  },
+  "vkarhune/finimom": {
+   "pushed_at": "2026-11-23",
+   "archived": false
+  },
+  "volkamerlab/ai_in_medicine": {
+   "pushed_at": "2022-02-14",
+   "archived": false
+  },
+  "volkamerlab/kinfraglib": {
+   "pushed_at": "2026-06-03",
+   "archived": false
+  },
+  "volkamerlab/maxsmi": {
+   "pushed_at": "2024-02-22",
+   "archived": false
+  },
+  "volkamerlab/teachopencadd": {
+   "pushed_at": "2026-11-11",
+   "archived": false
+  },
+  "votca/votca": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "vrtejus/pymol-mcp": {
+   "pushed_at": "2025-03-18",
+   "archived": false
+  },
+  "vsomnath/graphretro": {
+   "pushed_at": "2023-06-29",
+   "archived": false
+  },
+  "vsomnath/holoprot": {
+   "pushed_at": "2023-06-30",
+   "archived": false
+  },
+  "vttresearch/actseek": {
+   "pushed_at": "2026-06-25",
+   "archived": false
+  },
+  "wangqi27/ihrw": {
+   "pushed_at": "2021-03-19",
+   "archived": false
+  },
+  "wangsy11/infmod3dgen": {
+   "pushed_at": "2021-03-31",
+   "archived": false
+  },
+  "wangyu-sd/retroexplainer": {
+   "pushed_at": "2023-11-22",
+   "archived": false
+  },
+  "wanwenzeng/deepdrug": {
+   "pushed_at": "2022-07-25",
+   "archived": false
+  },
+  "wanxiaozhe/cpi-igae": {
+   "pushed_at": "2021-12-03",
+   "archived": false
+  },
+  "waqarhusain/samp-pfpdeep": {
+   "pushed_at": "2024-06-17",
+   "archived": false
+  },
+  "wdee/treesist-tb": {
+   "pushed_at": "2022-01-04",
+   "archived": false
+  },
+  "webygit/cginet": {
+   "pushed_at": "2020-11-19",
+   "archived": false
+  },
+  "weilab-biology/deepprosite": {
+   "pushed_at": "2023-12-15",
+   "archived": false
+  },
+  "wells-wood-research/balas": {
+   "pushed_at": "2025-05-27",
+   "archived": false
+  },
+  "weng-lab/zing": {
+   "pushed_at": "2019-05-10",
+   "archived": false
+  },
+  "wenzelee/deepnci": {
+   "pushed_at": "2022-07-17",
+   "archived": false
+  },
+  "wereszczynskigroup/wasp": {
+   "pushed_at": "2021-01-16",
+   "archived": false
+  },
+  "westpa/westpa": {
+   "pushed_at": "2026-11-28",
+   "archived": false
+  },
+  "whitead/symd": {
+   "pushed_at": "2024-07-24",
+   "archived": false
+  },
+  "whittakerlab/aascatterplot": {
+   "pushed_at": "2017-03-14",
+   "archived": false
+  },
+  "wiederm/transformato": {
+   "pushed_at": "2026-04-21",
+   "archived": false
+  },
+  "willhackett22/ramzis": {
+   "pushed_at": "2024-06-27",
+   "archived": false
+  },
+  "williamgilpin/pypdb": {
+   "pushed_at": "2026-08-01",
+   "archived": false
+  },
+  "willsheffler/rpxdock": {
+   "pushed_at": "2026-04-02",
+   "archived": false
+  },
+  "wimnzhao/virtual-screening-workflow": {
+   "pushed_at": "2026-09-06",
+   "archived": false
+  },
+  "wind22zhu/biomedr": {
+   "pushed_at": "2019-10-19",
+   "archived": false
+  },
+  "winghare/rnce": {
+   "pushed_at": "2021-06-20",
+   "archived": false
+  },
+  "wjm41/molplotly": {
+   "pushed_at": "2026-09-18",
+   "archived": false
+  },
+  "wlsong/pylipid": {
+   "pushed_at": "2026-03-30",
+   "archived": false
+  },
+  "wlugmayr/chimerax-starmap": {
+   "pushed_at": "2024-10-09",
+   "archived": false
+  },
+  "wmd-group/elementembeddings": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "wmd-group/pdyna": {
+   "pushed_at": "2026-08-15",
+   "archived": false
+  },
+  "wmd-group/pytaser": {
+   "pushed_at": "2025-12-21",
+   "archived": false
+  },
+  "wmd-group/smact": {
+   "pushed_at": "2026-11-17",
+   "archived": false
+  },
+  "wolberlab/mdpath": {
+   "pushed_at": "2026-10-05",
+   "archived": false
+  },
+  "wolberlab/pyrod": {
+   "pushed_at": "2025-10-31",
+   "archived": false
+  },
+  "wonmor/electronvisualized": {
+   "pushed_at": "2026-03-17",
+   "archived": false
+  },
+  "woodformation1136/gatemultiplex": {
+   "pushed_at": "2021-08-27",
+   "archived": false
+  },
+  "wsjeon92/morld": {
+   "pushed_at": "2026-08-01",
+   "archived": false
+  },
+  "wwang2/coarse-graining-auto-encoders": {
+   "pushed_at": "2022-01-31",
+   "archived": false
+  },
+  "wzhy2000/funmap2": {
+   "pushed_at": "2019-02-08",
+   "archived": false
+  },
+  "x-lab-3d/gradpose": {
+   "pushed_at": "2023-06-27",
+   "archived": false
+  },
+  "x-lab-3d/pandora_database": {
+   "pushed_at": "2026-09-29",
+   "archived": true
+  },
+  "xc-nctr/tox-gan": {
+   "pushed_at": "2022-10-13",
+   "archived": false
+  },
+  "xchem/fragalysis": {
+   "pushed_at": "2026-08-25",
+   "archived": false
+  },
+  "xialab-ahu/prmftp": {
+   "pushed_at": "2022-06-29",
+   "archived": false
+  },
+  "xianglin226/benchmarking-single-cell-perturbation": {
+   "pushed_at": "2026-11-04",
+   "archived": false
+  },
+  "xieresearchgroup/deepreal": {
+   "pushed_at": "2022-04-23",
+   "archived": false
+  },
+  "xieresearchgroup/physics-aware-multiplex-gnn": {
+   "pushed_at": "2026-10-08",
+   "archived": false
+  },
+  "xinhaoli74/smilespe": {
+   "pushed_at": "2023-04-11",
+   "archived": false
+  },
+  "xiuzezhou/daei": {
+   "pushed_at": "2020-07-15",
+   "archived": false
+  },
+  "xnuohz/awesome-drug-discovery": {
+   "pushed_at": "2021-11-15",
+   "archived": false
+  },
+  "xuanliugit/accfg": {
+   "pushed_at": "2026-07-30",
+   "archived": false
+  },
+  "xuewuzhang-utsw/pyhi": {
+   "pushed_at": "2025-10-28",
+   "archived": false
+  },
+  "xuhanliu/drugex": {
+   "pushed_at": "2023-07-06",
+   "archived": false
+  },
+  "xundrug/aa-score-tool": {
+   "pushed_at": "2023-03-12",
+   "archived": false
+  },
+  "xundrug/epb": {
+   "pushed_at": "2019-12-15",
+   "archived": false
+  },
+  "xundrug/molgpka": {
+   "pushed_at": "2024-01-11",
+   "archived": false
+  },
+  "xundrug/moltaut": {
+   "pushed_at": "2023-02-01",
+   "archived": false
+  },
+  "xxy45/dsgat": {
+   "pushed_at": "2021-10-02",
+   "archived": false
+  },
+  "xyq91/celldetail-ts": {
+   "pushed_at": "2024-09-30",
+   "archived": false
+  },
+  "y4suda/bemm-gen": {
+   "pushed_at": "2024-10-16",
+   "archived": false
+  },
+  "yanliang3612/nucleusdiff": {
+   "pushed_at": "2026-07-17",
+   "archived": false
+  },
+  "yassaee/mindrug": {
+   "pushed_at": "2025-12-27",
+   "archived": false
+  },
+  "yataobian/awesome-drugai": {
+   "pushed_at": "2022-01-04",
+   "archived": false
+  },
+  "yboulaamane/awesome-drug-discovery": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "yboulaamane/qsarbiopred": {
+   "pushed_at": "2024-05-07",
+   "archived": false
+  },
+  "yegor256/prompt": {
+   "pushed_at": "2026-12-01",
+   "archived": false
+  },
+  "yekaizhou/mppi": {
+   "pushed_at": "2021-09-11",
+   "archived": false
+  },
+  "yeolab/flare": {
+   "pushed_at": "2024-03-27",
+   "archived": false
+  },
+  "yesint/encurv": {
+   "pushed_at": "2026-01-13",
+   "archived": false
+  },
+  "yesint/molar": {
+   "pushed_at": "2026-11-25",
+   "archived": false
+  },
+  "yesint/pteros": {
+   "pushed_at": "2025-04-21",
+   "archived": false
+  },
+  "yigbt/deepfplearn": {
+   "pushed_at": "2024-12-19",
+   "archived": false
+  },
+  "yorkeccak/bio": {
+   "pushed_at": "2026-11-08",
+   "archived": false
+  },
+  "yoshidomegroup-hydration/gr-predictor": {
+   "pushed_at": "2025-09-05",
+   "archived": false
+  },
+  "youzhiliu/deeprke": {
+   "pushed_at": "2020-04-22",
+   "archived": false
+  },
+  "ysycloud/cmfsm": {
+   "pushed_at": "2017-01-03",
+   "archived": false
+  },
+  "yueyu1030/sumgnn": {
+   "pushed_at": "2024-07-25",
+   "archived": false
+  },
+  "yuifu/moccs": {
+   "pushed_at": "2019-06-14",
+   "archived": false
+  },
+  "yujie-0202/pbcnet2.0": {
+   "pushed_at": "2026-09-18",
+   "archived": false
+  },
+  "yulab-smu/clusterprofiler": {
+   "pushed_at": "2026-11-29",
+   "archived": false
+  },
+  "yuyaoyang2333/syntalinker": {
+   "pushed_at": "2022-02-27",
+   "archived": false
+  },
+  "yuyuqi-design/iredfisher_src": {
+   "pushed_at": "2023-07-03",
+   "archived": false
+  },
+  "yvquanli/trimnet": {
+   "pushed_at": "2023-06-29",
+   "archived": false
+  },
+  "yxb-ottm/ottm": {
+   "pushed_at": "2023-05-24",
+   "archived": false
+  },
+  "yyingxia/ligbind": {
+   "pushed_at": "2023-04-06",
+   "archived": false
+  },
+  "zadorlab/sella": {
+   "pushed_at": "2026-09-02",
+   "archived": false
+  },
+  "zaixizhang/awesome-sbdd": {
+   "pushed_at": "2025-09-01",
+   "archived": false
+  },
+  "zaixizhang/flag": {
+   "pushed_at": "2024-04-17",
+   "archived": false
+  },
+  "zch42/bifusion": {
+   "pushed_at": "2020-11-24",
+   "archived": false
+  },
+  "zchwang/deeprmsd-vina_optimization": {
+   "pushed_at": "2024-01-22",
+   "archived": false
+  },
+  "zenanz/chemtables": {
+   "pushed_at": "2023-03-21",
+   "archived": false
+  },
+  "zetayue/mxmnet": {
+   "pushed_at": "2023-11-15",
+   "archived": false
+  },
+  "zexuansun/dtf-drug-synergy": {
+   "pushed_at": "2020-11-24",
+   "archived": false
+  },
+  "zhanggroup-mitchemistry/opennucleome": {
+   "pushed_at": "2024-03-27",
+   "archived": false
+  },
+  "zhangjing9965/kgcn_nfm": {
+   "pushed_at": "2023-01-20",
+   "archived": false
+  },
+  "zhangpl109/deepmgt-dti": {
+   "pushed_at": "2021-10-10",
+   "archived": false
+  },
+  "zhaoqichang/gifdti": {
+   "pushed_at": "2022-06-22",
+   "archived": false
+  },
+  "zhc940702/cgatcpred": {
+   "pushed_at": "2024-04-24",
+   "archived": false
+  },
+  "zhenglz/dockingml": {
+   "pushed_at": "2026-07-22",
+   "archived": false
+  },
+  "zhiruiliao/sc2mol": {
+   "pushed_at": "2024-01-10",
+   "archived": false
+  },
+  "zhonge/cryodrgn": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "zhou256/iatc-nrakel": {
+   "pushed_at": "2019-09-03",
+   "archived": false
+  },
+  "zhoulinumass/ml-wpbe": {
+   "pushed_at": "2022-06-21",
+   "archived": false
+  },
+  "zhukeyun/meta-predictor": {
+   "pushed_at": "2024-12-02",
+   "archived": false
+  },
+  "ziatdinovmax/scilink": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "zichenwang114514/chemdraw-skill": {
+   "pushed_at": "2026-11-30",
+   "archived": false
+  },
+  "zielesny/jdpd": {
+   "pushed_at": "2024-07-24",
+   "archived": false
+  },
+  "zielesny/spices": {
+   "pushed_at": "2020-02-28",
+   "archived": false
+  },
+  "zincware/mdsuite": {
+   "pushed_at": "2026-11-17",
+   "archived": false
+  },
+  "ziqiaozhang/fragat": {
+   "pushed_at": "2021-04-25",
+   "archived": false
+  },
+  "zjujdj/superatomiccharge": {
+   "pushed_at": "2024-07-07",
+   "archived": false
+  },
+  "zjunlp/molgen": {
+   "pushed_at": "2024-12-17",
+   "archived": false
+  },
+  "zmahnoor14/maw-benchmark": {
+   "pushed_at": "2023-02-22",
+   "archived": false
+  },
+  "zotko/xyz2graph": {
+   "pushed_at": "2026-05-10",
+   "archived": false
+  },
+  "zpliulab/geobind": {
+   "pushed_at": "2023-05-03",
+   "archived": false
+  },
+  "zrqiao/neuralplexer": {
+   "pushed_at": "2025-10-06",
+   "archived": false
+  },
+  "zuozhaorui/swnet": {
+   "pushed_at": "2021-09-21",
+   "archived": false
+  }
+ }
+}

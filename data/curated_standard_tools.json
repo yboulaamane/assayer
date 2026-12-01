@@ -107,7 +107,7 @@
       "cancer",
       "genomics"
     ],
-    "url_status": "403 (bot-protected, live)"
+    "url_status": 200
   },
   {
     "name": "STRING",
@@ -432,7 +432,7 @@
       "validation",
       "crystallography"
     ],
-    "url_status": 503
+    "url_status": 200
   },
   {
     "name": "AlphaFill",
@@ -1398,7 +1398,7 @@
       "reaction-database",
       "precedent"
     ],
-    "url_status": "403 (bot-protected, live)"
+    "url_status": 200
   },
   {
     "name": "eMolecules",
@@ -1790,7 +1790,7 @@
       "tcm",
       "target-prediction"
     ],
-    "url_status": "error: TimeoutError"
+    "url_status": 200
   },
   {
     "name": "NPASS",
@@ -2088,7 +2088,7 @@
       "screening-library",
       "docking"
     ],
-    "url_status": "error: TimeoutError"
+    "url_status": 200
   },
   {
     "name": "Enamine REAL Space",
@@ -2266,7 +2266,7 @@
     "tags": [
       "docking"
     ],
-    "url_status": "error: TimeoutError"
+    "url_status": 200
   },
   {
     "name": "rDock",
@@ -3686,7 +3686,7 @@
     "tags": [
       "protein-design"
     ],
-    "url_status": 403
+    "url_status": 200
   },
   {
     "name": "Protein-Sol",
@@ -3883,7 +3883,7 @@
       "benchmark",
       "virtual-screening"
     ],
-    "url_status": "error: TimeoutError"
+    "url_status": 200
   },
   {
     "name": "LIT-PCBA",
@@ -4035,7 +4035,7 @@
       "literature",
       "api"
     ],
-    "url_status": 403
+    "url_status": 200
   },
   {
     "name": "Google Patents",
@@ -4117,7 +4117,7 @@
     "tags": [
       "data-versioning"
     ],
-    "url_status": 403
+    "url_status": 200
   },
   {
     "name": "Ray",
