@@ -76,14 +76,15 @@
       "Molecular modelling"
     ],
     "functions": [],
-    "tool_type": "Web service",
+    "tool_type": "Command-line tool",
     "license": "Apache-2.0",
     "cost": "Free of charge",
     "maturity": "Emerging",
-    "language": "Python, JavaScript",
+    "language": "JavaScript, Python",
     "url": "https://github.com/3D-Beacons/3d-beacons-front-end",
     "publications": [
-      "10.1101/2022.08.01.501973"
+      "10.1101/2022.08.01.501973",
+      "10.1093/gigascience/giac118"
     ]
   },
   {
@@ -275,6 +276,31 @@
     ]
   },
   {
+    "biotools_id": "3dopt",
+    "name": "3DOpt: Benchmark for Automated Design of 3D Molecular Structures",
+    "description": "3DOpt is a benchmark resource designed to evaluate generative machine learning methods for designing optimal 3D molecular structures across the full chemical spectrum, including transition-metal complexes.",
+    "homepage": "https://github.com/marcellocostamagna/3DOpt",
+    "topics": [
+      "Medicinal chemistry",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Phasing",
+      "Small molecule design",
+      "Structure visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/marcellocostamagna/3DOpt",
+    "publications": [
+      "10.1021/ACS.JCIM.6C00259"
+    ]
+  },
+  {
     "biotools_id": "3Dscript",
     "name": "3Dscript",
     "description": "Creates high-quality 3D/4D animations using a natural-language based syntax.",
@@ -457,10 +483,36 @@
     "license": "BSD-3-Clause",
     "cost": null,
     "maturity": null,
-    "language": "Python, C++",
+    "language": "C++, Python",
     "url": "http://opig.stats.ox.ac.uk/resources",
     "publications": [
-      "10.1101/2020.03.24.004051"
+      "10.1101/2020.03.24.004051",
+      "10.1080/19420862.2021.1873478"
+    ]
+  },
+  {
+    "biotools_id": "ab-seldon",
+    "name": "Ab-SELDON",
+    "description": "Ab-SELDON is a modular, freely available computational pipeline for automated in silico antibody design that iteratively optimizes antibody-antigen interactions through CDR/framework grafting and mutagenesis, guided by diversity data from millions of publicly available human antibody sequences.",
+    "homepage": "https://github.com/SFBBGroup/Ab-SELDON",
+    "topics": [
+      "Medicinal chemistry"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Molecular dynamics",
+      "Peptide immunogenicity prediction",
+      "Side chain modelling",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/SFBBGroup/Ab-SELDON",
+    "publications": [
+      "10.1021/ACS.JCIM.5C01924"
     ]
   },
   {
@@ -1245,6 +1297,50 @@
     ]
   },
   {
+    "biotools_id": "age_effect_explorer",
+    "name": "Age Effect Explorer",
+    "description": "An interactive R Shiny application for visualizing and systematically analyzing age- and sex-related gene expression pattern changes across 54 human tissues using GTEx v10 data.",
+    "homepage": "https://menghui.shinyapps.io/ageeffectexplorer/",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Gene expression profiling",
+      "Genotyping",
+      "Scatter plot plotting"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "R",
+    "url": "https://menghui.shinyapps.io/ageeffectexplorer/",
+    "publications": [
+      "10.1093/BIOADV/VBAG026"
+    ]
+  },
+  {
+    "biotools_id": "agingresearch.news",
+    "name": "AgingResearch.News",
+    "description": "AgingResearch.News is a web application for finding and following research on aging and age-related disease. It connects biomedical papers with evidence summaries, clinical trials, research grants and related topics. Readers can search the public site, use topic RSS feeds, or connect an AI assistant through its MCP API. Paper summaries are generated and checked by AI, with links to the underlying research and its limitations. Public reading is free; personalized features and higher API allowances require an account or paid plan.",
+    "homepage": "https://agingresearch.news",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Literature search",
+      "Query and retrieval",
+      "Text mining"
+    ],
+    "tool_type": "Web API",
+    "license": "Proprietary",
+    "cost": "Free of charge (with restrictions)",
+    "maturity": "Emerging",
+    "language": null,
+    "url": "https://agingresearch.news",
+    "publications": []
+  },
+  {
     "biotools_id": "ahoj",
     "name": "AHoJ: Apo Holo Protein Search",
     "description": "Webserver & command-line tool for search and alignment of APO (unbound) protein structures from HOLO (bound) forms and vice versa. Features: customizable search of Apo-Holo pairs in the PDB, alignment to the query structure, batch mode for fast parallel dataset processing, visualization via Molstar and PyMol, public documented REST-API.",
@@ -1352,7 +1448,8 @@
     "language": "Python",
     "url": "https://sars-covid-app.herokuapp.com/",
     "publications": [
-      "10.26434/CHEMRXIV.13312661.V1"
+      "10.26434/CHEMRXIV.13312661.V1",
+      "10.1080/0952813x.2022.2058619"
     ]
   },
   {
@@ -1471,6 +1568,29 @@
     "url": "http://aladyn.escience-lab.org",
     "publications": [
       "10.1093/nar/gkq293"
+    ]
+  },
+  {
+    "biotools_id": "aldex3",
+    "name": "ALDEx3 (Scale-reliant Mixed Effects Models)",
+    "description": "ALDEx3 implements scale-reliant mixed-effects models (SR-MEM) for robust and principled differential abundance analysis of microbiome sequence count data. It addresses limitations of standard mixed-effects models by explicitly modeling unmeasured biological scale uncertainty, improving reproducibility in complex experimental designs.",
+    "homepage": "https://github.com/jsilve24/ALDEx3",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Multiple testing correction",
+      "Quantification",
+      "Standardisation and normalisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "R",
+    "url": "https://github.com/jsilve24/ALDEx3",
+    "publications": [
+      "10.1186/S40168-026-02377-X"
     ]
   },
   {
@@ -1952,6 +2072,29 @@
     ]
   },
   {
+    "biotools_id": "amia",
+    "name": "AMIA: Automated Molecular Interaction Analysis",
+    "description": "AMIA is an open-source bioinformatics pipeline designed to prioritize drug resistance variants by automating structural analysis of protein folding and interactions. It calculates polar interaction changes and analyzes protein fold energy, including automated molecular dynamics simulation.",
+    "homepage": "https://github.com/kbrown3687524/amia",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Protein structure validation",
+      "Variant prioritisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/kbrown3687524/amia",
+    "publications": [
+      "10.22541/AU.172114480.03196251/V1"
+    ]
+  },
+  {
     "biotools_id": "amigo2",
     "name": "AMIGO2",
     "description": "Multi-platform (Windows and Linux) toolbox which covers all the steps of the iterative identification procedure: local and global sensitivity analysis, local and global ranking of parameters, parameter estimation, identifiability analysis and optimal experimental design.",
@@ -2200,7 +2343,8 @@
     "language": "Python",
     "url": "https://github.com/filipspl/AnnapuRNA",
     "publications": [
-      "10.1101/2020.09.08.287136"
+      "10.1101/2020.09.08.287136",
+      "10.1371/journal.pcbi.1008309"
     ]
   },
   {
@@ -2214,13 +2358,15 @@
     "functions": [
       "Genome visualisation"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
     "language": "R",
     "url": "https://bioconductor.org/packages/annotatr",
-    "publications": []
+    "publications": [
+      "10.1093/bioinformatics/btx183"
+    ]
   },
   {
     "biotools_id": "anolea",
@@ -2404,6 +2550,31 @@
     "url": "https://amped.uri.edu/",
     "publications": [
       "10.17952/24aps.2015.105"
+    ]
+  },
+  {
+    "biotools_id": "antipan",
+    "name": "AntiPan: Genome-Informed Pipeline for Vaccine Discovery",
+    "description": "AntiPan is a comprehensive command-line pipeline designed to identify high-potential protein antigens for subunit vaccine design against multidrug-resistant pathogens, particularly Staphylococcus aureus.",
+    "homepage": "https://github.com/ComputationalBiologyLab/AntiPan",
+    "topics": [
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Epitope mapping",
+      "Essential dynamics",
+      "Molecular docking",
+      "Molecular dynamics",
+      "Peptide immunogenicity prediction"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/ComputationalBiologyLab/AntiPan",
+    "publications": [
+      "10.1038/S41598-025-33445-1"
     ]
   },
   {
@@ -2748,7 +2919,8 @@
     "language": null,
     "url": "https://research.timmons.eu/apptest",
     "publications": [
-      "10.1101/2021.03.09.434600"
+      "10.1101/2021.03.09.434600",
+      "10.1093/bib/bbab308"
     ]
   },
   {
@@ -3007,6 +3179,31 @@
     ]
   },
   {
+    "biotools_id": "arny_plotter",
+    "name": "ARNy Plotter",
+    "description": "ARNy Plotter is a comprehensive web-based platform for analyzing and visualizing RNA structural ensembles derived from molecular dynamics simulations. It allows users to examine metrics like RMSD, torsion-angle variability, and dynamic secondary structures in a real-time, interactive environment.",
+    "homepage": "https://arny-plotter.rpbs.univ-paris-diderot.fr/",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Dimensionality reduction",
+      "Essential dynamics",
+      "Molecular dynamics",
+      "Principal component visualisation",
+      "Structure visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://arny-plotter.rpbs.univ-paris-diderot.fr/",
+    "publications": [
+      "10.1371/JOURNAL.PCBI.1013873"
+    ]
+  },
+  {
     "biotools_id": "aromtool",
     "name": "AromTool",
     "description": "Predicting aromatic stacking energy using an atomic neural network model.",
@@ -3162,7 +3359,8 @@
     "language": "Python",
     "url": "https://github.com/5AGE-zhang/ASFP",
     "publications": [
-      "10.21203/RS.3.RS-96877/V1"
+      "10.21203/RS.3.RS-96877/V1",
+      "10.1186/s13321-021-00486-3"
     ]
   },
   {
@@ -3186,6 +3384,30 @@
     "url": "https://github.com/lanagarmire/ASGARD",
     "publications": [
       "10.1038/s41467-023-36637-3"
+    ]
+  },
+  {
+    "biotools_id": "ash",
+    "name": "ASH: A Multi-Scale, Multi-Theory Modeling Program",
+    "description": "ASH is a versatile computational chemistry library written in Python for performing multi-scale, multi-theory calculations (QM/MM, QM/ML, etc.). It enables advanced molecular simulations, including geometry optimizations, dynamics, and free-energy calculations, for biomolecules and solvated systems.",
+    "homepage": "https://ash.readthedocs.io",
+    "topics": [
+      "Computational chemistry",
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Molecular surface calculation",
+      "Simulation analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://ash.readthedocs.io",
+    "publications": [
+      "10.1002/JCC.70359"
     ]
   },
   {
@@ -3231,7 +3453,8 @@
     "language": "Python",
     "url": "https://anaconda.org/kosinskilab/assembline",
     "publications": [
-      "10.1101/2021.04.06.438590"
+      "10.1101/2021.04.06.438590",
+      "10.1038/s41596-021-00640-z"
     ]
   },
   {
@@ -3280,6 +3503,25 @@
       "10.1093/nar/gki395",
       "10.1093/nar/gkl1006"
     ]
+  },
+  {
+    "biotools_id": "athanor_bio_tools",
+    "name": "Athanor Bio Tools",
+    "description": "Run biology tools in the browser. Structure prediction, sequence prediction, backbone generation for protein design. (OpenFold3, OpenDDE, Boltz-2, Chai-1, MPNNs etc)  GROMACS for molecular dynamics; Psi4 and ORCA for quantum chemistry.",
+    "homepage": "https://athanortools.com/",
+    "topics": [
+      "Computational chemistry",
+      "Molecular dynamics",
+      "Molecular modelling"
+    ],
+    "functions": [],
+    "tool_type": "Web application",
+    "license": null,
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": null,
+    "url": "https://athanortools.com/",
+    "publications": []
   },
   {
     "biotools_id": "atlantic",
@@ -3530,7 +3772,8 @@
     "url": "http://autodock.scripps.edu/",
     "publications": [
       "10.1002/jcc.21256",
-      "10.26434/CHEMRXIV.9702389.V1"
+      "10.26434/CHEMRXIV.9702389.V1",
+      "10.26434/chemrxiv.9702389.v1"
     ]
   },
   {
@@ -3577,7 +3820,8 @@
     "language": "Python",
     "url": "https://github.com/TanemuraKiyoto/AutoGraph",
     "publications": [
-      "10.26434/CHEMRXIV.13491543.V1"
+      "10.26434/CHEMRXIV.13491543.V1",
+      "10.1021/acs.jcim.0c01492"
     ]
   },
   {
@@ -4011,7 +4255,8 @@
     "language": "Python",
     "url": "https://github.com/salzberg-lab/Balrog",
     "publications": [
-      "10.1101/2020.09.06.285304"
+      "10.1101/2020.09.06.285304",
+      "10.1371/journal.pcbi.1008727"
     ]
   },
   {
@@ -4151,7 +4396,8 @@
     "language": "C++, R",
     "url": "https://github.com/ocbe-uio/bayesynergy",
     "publications": [
-      "10.1101/2021.04.07.438787"
+      "10.1101/2021.04.07.438787",
+      "10.1093/bib/bbab251"
     ]
   },
   {
@@ -4352,6 +4598,31 @@
     "url": "https://github.com/y4suda/BEMM-GEN",
     "publications": [
       "10.1021/ACS.JCIM.4C01467"
+    ]
+  },
+  {
+    "biotools_id": "bentopy",
+    "name": "Bentopy",
+    "description": "Bentopy is a computational workflow designed for assembling large-scale, cellular-scale molecular models. It uses a voxel-based spatial representation to efficiently pack molecules into complex compartments, preparing them for molecular dynamics simulations.",
+    "homepage": "https://cgmartini.nl/docs/tutorials/Martini3/Bentopy/",
+    "topics": [
+      "Molecular dynamics",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Protein modelling",
+      "Sequence assembly",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://cgmartini.nl/docs/tutorials/Martini3/Bentopy/",
+    "publications": [
+      "10.1002/PRO.70480"
     ]
   },
   {
@@ -4622,6 +4893,29 @@
     ]
   },
   {
+    "biotools_id": "bindflow",
+    "name": "BindFlow",
+    "description": "BindFlow is a free, open-source Python pipeline for automated absolute binding free energy (ABFE) calculations using FEP or MM(PB/GB)SA, built on the GROMACS MD engine with built-in support for GAFF, OpenFF, Espaloma, and custom small-molecule force fields.",
+    "homepage": "https://bindflow.readthedocs.io",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Molecular surface calculation",
+      "Protein solubility prediction"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://bindflow.readthedocs.io",
+    "publications": [
+      "10.1021/ACS.JCTC.5C02026"
+    ]
+  },
+  {
     "biotools_id": "bindingsitefinder",
     "name": "BindingSiteFinder",
     "description": "Precise knowledge on the binding sites of an RNA-binding protein (RBP) is key to understand (post-) transcriptional regulatory processes. Here we present a workflow that describes how exact binding sites can be defined from iCLIP data. The package provides functions for binding site definition and result visualization. For details please see the vignette.",
@@ -4664,7 +4958,8 @@
     "language": "R",
     "url": "https://github.com/CSB-KaracaLab/BINDKIN",
     "publications": [
-      "10.1101/2020.07.02.184556"
+      "10.1101/2020.07.02.184556",
+      "10.1021/acsomega.0c04672"
     ]
   },
   {
@@ -4802,7 +5097,8 @@
     "language": null,
     "url": "https://mosaic.univ-lyon1.fr/bioacc",
     "publications": [
-      "10.1101/2021.04.15.439942"
+      "10.1101/2021.04.15.439942",
+      "10.1038/s41597-022-01248-y"
     ]
   },
   {
@@ -5038,10 +5334,11 @@
     "license": null,
     "cost": null,
     "maturity": null,
-    "language": "Python, C",
+    "language": "C, Python",
     "url": "http://github.com/bio-phys/BioEn",
     "publications": [
-      "10.26434/CHEMRXIV.7461413.V2"
+      "10.26434/CHEMRXIV.7461413.V2",
+      "10.1021/acs.jctc.8b01231"
     ]
   },
   {
@@ -5118,7 +5415,7 @@
     "biotools_id": "bioexcel_building_blocks_tutorials_automatic_ligand_parameterization",
     "name": "BioExcel Building Blocks tutorials: Automatic Ligand parameterization",
     "description": "This tutorial aims to illustrate the process of ligand parameterization for a small molecule, step by step, using the BioExcel Building Blocks library (biobb). The particular example used is the Ibuprofen small compound (3-letter code IBP, Drugbank code DB01050), a non-steroidal anti-inflammatory drug (NSAID) derived from propionic acid.",
-    "homepage": "http://mmb.irbbarcelona.org/biobb/workflows/#automatic-ligand-parameterization",
+    "homepage": "https://mmb.irbbarcelona.org/biobb/workflows/#automatic-ligand-parameterization",
     "topics": [
       "Molecular dynamics"
     ],
@@ -5184,7 +5481,7 @@
     "biotools_id": "bioexcel_building_blocks_tutorials_mutation_free_energy_calculations",
     "name": "BioExcel Building Blocks tutorials: Mutation Free Energy Calculations",
     "description": "This tutorial aims to illustrate how to compute a fast-growth mutation free energy calculation, step by step, using the BioExcel Building Blocks library (biobb). The particular example used is the Staphylococcal nuclease protein (PDB code 1STN), a small, minimal protein, appropriate for a short tutorial.",
-    "homepage": "http://mmb.irbbarcelona.org/biobb/workflows/#mutation-free-energy-calculations",
+    "homepage": "https://mmb.irbbarcelona.org/biobb/workflows/#mutation-free-energy-calculations",
     "topics": [
       "Molecular dynamics"
     ],
@@ -5198,7 +5495,7 @@
     "cost": "Free of charge",
     "maturity": "Emerging",
     "language": "Python",
-    "url": "http://mmb.irbbarcelona.org/biobb/workflows/#mutation-free-energy-calculations",
+    "url": "https://github.com/bioexcel/biobb_workflows/tree/main/biobb_wf_pmx_tutorial",
     "publications": [
       "10.1038/s41597-019-0177-4",
       "10.1371/journal.pcbi.1012173"
@@ -5231,6 +5528,29 @@
     ]
   },
   {
+    "biotools_id": "bioexcel_building_blocks_tutorials_protein_md_analysis",
+    "name": "BioExcel Building Blocks tutorials: Protein MD Analysis",
+    "description": "This BioExcel Building Blocks library (biobb) workflow computes a set of quality control analyses on a protein molecular dynamics trajectory: positional divergence (RMSd against the first and the average structure), change of shape (radius of gyration), flexible regions (atomic fluctuations, B-factors) and the different conformations visited (trajectory clustering), using AmberTools cpptraj and GROMACS.",
+    "homepage": "https://github.com/bioexcel/biobb_workflows/tree/main/biobb_wf_protein_md_analysis",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Clustering",
+      "Molecular dynamics"
+    ],
+    "tool_type": "Workflow",
+    "license": "Apache-2.0",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": "Python",
+    "url": "https://github.com/bioexcel/biobb_workflows/tree/main/biobb_wf_protein_md_analysis",
+    "publications": [
+      "10.1038/s41597-019-0177-4",
+      "10.1371/journal.pcbi.1012173"
+    ]
+  },
+  {
     "biotools_id": "bioexcel_building_blocks_tutorials_protein_md_setup_amber_version",
     "name": "BioExcel Building Blocks tutorials: Protein MD Setup (Amber Version)",
     "description": "This tutorial aims to illustrate the process of setting up a simulation system containing a protein, step by step, using the BioExcel Building Blocks library (biobb) wrapping the AmberTools utility from the AMBER package. The particular example used is the Lysozyme protein (PDB code 1AKI).",
@@ -5260,7 +5580,7 @@
     "biotools_id": "bioexcel_building_blocks_tutorials_protein_md_setup",
     "name": "BioExcel Building Blocks tutorials: Protein MD Setup (Gromacs Version)",
     "description": "This tutorial aims to illustrate the process of setting up a simulation system containing a protein, step by step, using the BioExcel Building Blocks library (biobb). The particular example used is the Lysozyme protein (PDB code 1AKI).",
-    "homepage": "http://mmb.irbbarcelona.org/biobb/workflows/#gromacs-protein-md-setup",
+    "homepage": "https://mmb.irbbarcelona.org/biobb/workflows/#gromacs-protein-md-setup",
     "topics": [
       "Molecular dynamics"
     ],
@@ -5303,6 +5623,29 @@
     ]
   },
   {
+    "biotools_id": "bioexcel_building_blocks_tutorials_protein_md_setup_with_mutations",
+    "name": "BioExcel Building Blocks tutorials: Protein MD Setup with Mutations",
+    "description": "This BioExcel Building Blocks library (biobb) workflow sets up and runs a molecular dynamics simulation of a protein for each mutation in a given list, using GROMACS. For every mutation it fixes the structure, models the mutated residue, builds the topology, solvates the system, adds ions, minimises the energy, equilibrates (NVT and NPT) and runs a short production simulation, followed by basic analyses (energy, radius of gyration, RMSd). The example used is the Lysozyme protein (PDB code 1AKI).",
+    "homepage": "https://github.com/bioexcel/biobb_workflows/tree/main/biobb_wf_md_setup_mutations",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Protein modelling"
+    ],
+    "tool_type": "Workflow",
+    "license": "Apache-2.0",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": "Python",
+    "url": "https://github.com/bioexcel/biobb_workflows/tree/main/biobb_wf_md_setup_mutations",
+    "publications": [
+      "10.1038/s41597-019-0177-4",
+      "10.1371/journal.pcbi.1012173"
+    ]
+  },
+  {
     "biotools_id": "bioexcel_building_blocks_tutorials_protein-ligand_complex_md_setup_amber_version",
     "name": "BioExcel Building Blocks tutorials: Protein-Ligand Complex MD Setup (Amber Version)",
     "description": "This tutorial aims to illustrate the process of setting up a simulation system containing a protein in complex with a ligand, step by step, using the BioExcel Building Blocks library (biobb) wrapping the AmberTools utility from the AMBER package. The particular example used is the T4 lysozyme protein (PDB code 3HTB) with two residue modifications L99A/M102Q complexed with the small ligand 2-propylphenol (3-letter code JZ4).",
@@ -5329,7 +5672,7 @@
     "biotools_id": "bioexcel_building_blocks_tutorials_protein-ligand_complex_md_setup",
     "name": "BioExcel Building Blocks tutorials: Protein-Ligand Complex MD Setup (Gromacs Version)",
     "description": "This tutorial aims to illustrate the process of setting up a simulation system containing a protein in complex with a ligand, step by step, using the BioExcel Building Blocks library (biobb). The particular example used is the T4 lysozyme L99A/M102Q protein (PDB code 3HTB), in complex with the 2-propylphenol small molecule (3-letter Code JZ4).",
-    "homepage": "http://mmb.irbbarcelona.org/biobb/workflows/#gromacs-protein-ligand-complex-md-setup",
+    "homepage": "https://mmb.irbbarcelona.org/biobb/workflows/#gromacs-protein-ligand-complex-md-setup",
     "topics": [
       "Molecular dynamics"
     ],
@@ -5535,6 +5878,28 @@
     ]
   },
   {
+    "biotools_id": "biomutation",
+    "name": "BioMutation",
+    "description": "BioMutation is a user-friendly graphical interface designed to streamline the process of biomolecular mutagenesis through an intuitive, step-by-step workflow. It iteratively utilizes the mutagenesis engines of UCSF ChimeraX, namely, swapna for nucleic acid point mutations and swapaa for amino acid point mutations, based on user-defined requirements. Built using modern web technologies (HTML, CSS, JavaScript), BioMutation is lightweight, runs locally on standard systems, and requires no installation beyond ChimeraX. With its user-friendly design and expanded capabilities, BioMutation can be a valuable GUI-based platform for high-throughput mutagenesis across biomolecular systems. The tool can be accessed as an online web server.",
+    "homepage": "https://biomutation.netlify.app/",
+    "topics": [
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Nucleic acid design",
+      "Protein design"
+    ],
+    "tool_type": "Web application",
+    "license": "CC-BY-4.0",
+    "cost": "Free of charge",
+    "maturity": "Mature",
+    "language": null,
+    "url": "https://biomutation.netlify.app/",
+    "publications": [
+      "10.3389/fgene.2026.1769896"
+    ]
+  },
+  {
     "biotools_id": "bionoinet",
     "name": "BionoiNet",
     "description": "BionoiNet is ligand-binding site classification with off-the-shelf deep neural network.",
@@ -5584,6 +5949,29 @@
     ]
   },
   {
+    "biotools_id": "biopipelines",
+    "name": "BioPipelines",
+    "description": "BioPipelines is an open-source Python framework designed for defining multi-step computational design workflows in chemical biology. It streamlines complex tasks like protein design and ligand screening by managing incompatible software environments and diverse data formats.",
+    "homepage": "https://github.com/locbp-uzh/biopipelines",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Protein design",
+      "Protein structure prediction",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": "MIT",
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/locbp-uzh/biopipelines",
+    "publications": [
+      "10.64898/2026.03.11.711024"
+    ]
+  },
+  {
     "biotools_id": "biopredyn-bench",
     "name": "BioPreDyn-Bench",
     "description": "Suite of benchmark problems for dynamic modelling in systems biology.",
@@ -5624,7 +6012,8 @@
     "language": "Julia",
     "url": "https://github.com/menchelab/BioProfilingNotebooks",
     "publications": [
-      "10.1101/2021.06.18.448961"
+      "10.1101/2021.06.18.448961",
+      "10.1093/bioinformatics/btab853"
     ]
   },
   {
@@ -5670,7 +6059,8 @@
     "language": "R",
     "url": "https://github.com/milesilab/BioRssay",
     "publications": [
-      "10.21203/RS.3.RS-910524/V1"
+      "10.21203/RS.3.RS-910524/V1",
+      "10.1186/s13071-021-05146-x"
     ]
   },
   {
@@ -6306,6 +6696,29 @@
     ]
   },
   {
+    "biotools_id": "boltz-2_demonstrated_its_effectiveness_three",
+    "name": "Boltz-2 (Distance-Restraint-Guided Diffusion Models)",
+    "description": "Boltz-2 is a distance-restraint-guided method that adapts diffusion models (like AlphaFold3) to systematically sample protein conformational changes and characterize ligand dissociation pathways. It enables the prediction of protein structures at specified conformational states without model retraining.",
+    "homepage": "https://github.com/cddlab/boltz_restr",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Pathway analysis",
+      "Protein structure prediction"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/cddlab/boltz_restr",
+    "publications": [
+      "10.64898/2026.01.30.702714"
+    ]
+  },
+  {
     "biotools_id": "BONITA",
     "name": "BONITA",
     "description": "Executable pathway analysis using ensemble discrete-state modeling for large-scale data | BONITA- Boolean Omics Network Invariant-Time Analysis is a package for the inference of Boolean rules and pathway analysis on omics data. It can be applied to help uncover underlying relationships in biological data. Please see our publication for more information: [insert eventual publication here]",
@@ -6473,7 +6886,7 @@
     "biotools_id": "bridgedb",
     "name": "BridgeDb",
     "description": "BridgeDb is a framework to map identifiers between various databases.  It includes a Java library that provides an API to work with identifier-identifier mapping databases and resources.",
-    "homepage": "http://bridgedb.github.io/",
+    "homepage": "https://www.bridgedb.org/",
     "topics": [
       "Toxicology"
     ],
@@ -7138,14 +7551,15 @@
       "Named-entity and concept recognition",
       "Visualisation"
     ],
-    "tool_type": "Workflow",
+    "tool_type": "Command-line tool",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
     "language": "MATLAB",
     "url": "https://github.com/LieberInstitute/CaPTure",
     "publications": [
-      "10.1101/2021.09.08.458611"
+      "10.1101/2021.09.08.458611",
+      "10.1186/s12868-022-00751-7"
     ]
   },
   {
@@ -7313,6 +7727,47 @@
     "maturity": "Emerging",
     "language": "SQL, TypeScript",
     "url": "https://github.com/colorcatalyst/catalyst-mcp",
+    "publications": []
+  },
+  {
+    "biotools_id": "catalystdrug",
+    "name": "CatalystDrug",
+    "description": "CatalystDrug is a desktop application for pharmaceutical and biotechnology research and development. It supports target assessment, disease reports and molecule design. Scientists can obtain structured reports on targets and diseases, compare candidate targets against public data, and compare molecular structures on properties and literature evidence. Conclusions carry sources. It is available for Windows, macOS and Linux. Prices are in US dollars and exclude tax: Pro is USD 2,500 per month for 5 users; Scale is USD 10,000 per month for 10 users; enterprise and on-premises deployment are quoted on request.",
+    "homepage": "https://catalystai.bio/drug.html",
+    "topics": [
+      "Drug discovery",
+      "Pharmacology"
+    ],
+    "functions": [
+      "Data retrieval"
+    ],
+    "tool_type": "Desktop application",
+    "license": "Proprietary",
+    "cost": "Commercial",
+    "maturity": null,
+    "language": null,
+    "url": "https://catalystai.bio/drug.html",
+    "publications": []
+  },
+  {
+    "biotools_id": "catalystscience",
+    "name": "CatalystScience",
+    "description": "CatalystScience is a desktop AI research assistant for literature review, public database lookup and data analysis in one conversation. Substantive conclusions carry a PubMed ID or DOI. Existing findings, inferences and calculated results are labelled separately. Users can search public literature databases and query public compound, target and protein records in the conversation. Sessions, files and results are stored on the user's computer, and analysis code can run locally on Windows and macOS. Users may choose a model or use their own API key, billed by that provider. Installers are available for Windows, macOS (Apple silicon, macOS 14 or later) and Linux. A Free plan includes USD 2 credit per month; paid plans are priced in USD and exclude tax.",
+    "homepage": "https://catalystai.bio/science.html",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Data retrieval",
+      "Text mining",
+      "Visualisation"
+    ],
+    "tool_type": "Desktop application",
+    "license": "Proprietary",
+    "cost": "Free of charge (with restrictions)",
+    "maturity": "Emerging",
+    "language": null,
+    "url": "https://catalystai.bio/science.html",
     "publications": []
   },
   {
@@ -8142,7 +8597,8 @@
     "language": null,
     "url": "https://webs.iiitd.edu.in/raghava/chalpred/",
     "publications": [
-      "10.1101/2021.05.21.445101"
+      "10.1101/2021.05.21.445101",
+      "10.1016/j.compbiomed.2021.104746"
     ]
   },
   {
@@ -8618,6 +9074,31 @@
     ]
   },
   {
+    "biotools_id": "chemgenxplore",
+    "name": "ChemGenXplore",
+    "description": "ChemGenXplore is a web-based Shiny application for interactive exploration and analysis of chemical genomic screens, supporting visualization of phenotypic profiles, gene-gene and condition-condition correlations, GO/KEGG enrichment analysis, and interactive heatmaps on both pre-implemented and user-uploaded datasets.",
+    "homepage": "https://chemgenxplore.kaust.edu.sa/",
+    "topics": [
+      "Compound libraries and screening"
+    ],
+    "functions": [
+      "Dendrogram visualisation",
+      "Enrichment analysis",
+      "Genotyping",
+      "Heat map generation",
+      "Scatter plot plotting"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "R",
+    "url": "https://chemgenxplore.kaust.edu.sa/",
+    "publications": [
+      "10.1093/BIOINFORMATICS/BTAG021"
+    ]
+  },
+  {
     "biotools_id": "chemgps-np",
     "name": "ChemGPS-NP",
     "description": "A tool tuned for navigation in biologically relevant chemical space.",
@@ -8813,7 +9294,7 @@
       "Generation",
       "Optimisation and refinement"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "Artistic-2.0",
     "cost": null,
     "maturity": null,
@@ -8839,7 +9320,7 @@
       "Data formatting",
       "Database search"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "Artistic-2.0",
     "cost": "Free of charge",
     "maturity": null,
@@ -9051,7 +9532,8 @@
     "language": "Python",
     "url": "https://github.com/zenanz/ChemTables",
     "publications": [
-      "10.21203/RS.3.RS-127219/V2"
+      "10.21203/RS.3.RS-127219/V2",
+      "10.1186/s13321-021-00568-2"
     ]
   },
   {
@@ -9238,10 +9720,11 @@
     "license": "Unlicense",
     "cost": "Free of charge",
     "maturity": "Mature",
-    "language": "PHP, Perl, Python",
+    "language": "Perl, PHP, Python",
     "url": "https://github.com/summitdb",
     "publications": [
-      "10.1101/652420"
+      "10.1101/652420",
+      "10.1093/database/baz141"
     ]
   },
   {
@@ -9768,6 +10251,30 @@
     ]
   },
   {
+    "biotools_id": "cmsirnadb",
+    "name": "CMsiRNAdb",
+    "description": "CMsiRNAdb is a curated web database of 43,153 chemically modified siRNA sequences with experimentally validated silencing efficiencies compiled from patented data, supporting siRNA/nucleic-acid drug design via multi-dimensional retrieval, visualization, batch download, modification-site mapping (ModMapper), and efficacy prediction (Cm-siRPred).",
+    "homepage": "https://cellknowledge.com.cn/CMsiRNAdb/",
+    "topics": [
+      "Medicinal chemistry"
+    ],
+    "functions": [
+      "Data retrieval",
+      "Nucleic acid design",
+      "Small molecule design",
+      "siRNA duplex prediction"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://cellknowledge.com.cn/CMsiRNAdb/",
+    "publications": [
+      "10.1186/S12859-025-06359-Y"
+    ]
+  },
+  {
     "biotools_id": "cnanalysis",
     "name": "CNAnalysis",
     "description": "Web server for rigidity theory-based thermal unfolding simulations of proteins so to link structure with function.",
@@ -9947,7 +10454,8 @@
     "language": null,
     "url": "https://github.com/mSorok/COCONUT",
     "publications": [
-      "10.21203/RS.3.RS-75600/V1"
+      "10.21203/RS.3.RS-75600/V1",
+      "10.1186/s13321-020-00478-9"
     ]
   },
   {
@@ -10042,6 +10550,33 @@
     "publications": [
       "10.1093/nar/gks372",
       "10.1093/nar/gkx366"
+    ]
+  },
+  {
+    "biotools_id": "coffee-presc",
+    "name": "COFFEE-PRESC",
+    "description": "COFFEE-PRESC is a fast, fragment-based prescreening method for structure-based virtual screening, designed to efficiently evaluate ultralarge compound libraries for drug discovery.",
+    "homepage": "https://github.com/akiyamalab/coffee-presc",
+    "topics": [
+      "Compound libraries and screening",
+      "Medicinal chemistry",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Data retrieval",
+      "Protein fragment weight comparison",
+      "Protein-ligand docking",
+      "Protein-protein docking",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": "MIT",
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/akiyamalab/coffee-presc",
+    "publications": [
+      "10.1021/ACS.JCIM.5C03067"
     ]
   },
   {
@@ -10242,14 +10777,15 @@
       "Standardisation and normalisation",
       "Statistical inference"
     ],
-    "tool_type": "Workbench",
+    "tool_type": "Web application",
     "license": null,
     "cost": "Free of charge",
     "maturity": null,
     "language": null,
     "url": "https://licaih.shinyapps.io/CombPDX/",
     "publications": [
-      "10.1101/2021.10.19.464994"
+      "10.1101/2021.10.19.464994",
+      "10.1038/s41598-022-16933-6"
     ]
   },
   {
@@ -10505,6 +11041,30 @@
     ]
   },
   {
+    "biotools_id": "bcondensimadapter",
+    "name": "CondenSimAdapter",
+    "description": "CondenSimAdapter is a Python package designed to facilitate multiscale molecular dynamics simulations, specifically bridging the gap between coarse-grained (CG) and all-atom (AA) simulations for studying protein condensates. It uses an SE(3)-transformer-based backmapping coupled with a physics-inspired optimization protocol to resolve structural clashes during the simulation process.",
+    "homepage": "https://github.com/hanlab-computChem/CondenSimAdapter",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Phasing",
+      "Simulation analysis",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/hanlab-computChem/CondenSimAdapter",
+    "publications": [
+      "10.1021/ACS.JCIM.6C00413"
+    ]
+  },
+  {
     "biotools_id": "conditional_molecule_generator",
     "name": "Conditional Molecule Generator",
     "description": "Multi-Objective De Novo Drug Design with Conditional Graph Generative Model.",
@@ -10597,6 +11157,28 @@
     "url": "https://conjupepdb.ttk.hu/",
     "publications": [
       "10.1093/nar/gkaa950"
+    ]
+  },
+  {
+    "biotools_id": "conmition",
+    "name": "conMItion: Conditional Mutual Information Estimation",
+    "description": "conMItion is an R package designed to estimate Conditional Mutual Information (CMI) for multi-omics data, allowing researchers to identify associations between biological factors while statistically adjusting for specified confounding variables.",
+    "homepage": "https://CRAN.R-project.org/package=conMItion",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Gene expression profiling",
+      "Standardisation and normalisation"
+    ],
+    "tool_type": null,
+    "license": "GPL-2.0",
+    "cost": null,
+    "maturity": null,
+    "language": "R",
+    "url": "https://CRAN.R-project.org/package=conMItion",
+    "publications": [
+      "10.64898/2026.05.07.723535"
     ]
   },
   {
@@ -11306,7 +11888,8 @@
     "language": "Python",
     "url": "https://github.com/LucaMenestrina/COVIDrugNet",
     "publications": [
-      "10.1101/2021.03.05.433897"
+      "10.1101/2021.03.05.433897",
+      "10.1038/s41598-021-98812-0"
     ]
   },
   {
@@ -11353,7 +11936,8 @@
     "language": null,
     "url": "https://rosie.graylab.jhu.edu/cov_pep_dock",
     "publications": [
-      "10.1101/2021.05.06.441297"
+      "10.1101/2021.05.06.441297",
+      "10.1039/d1sc02322e"
     ]
   },
   {
@@ -11811,6 +12395,29 @@
     "url": "https://github.com/zhonge/cryodrgn",
     "publications": [
       "10.1038/s41592-020-01049-4"
+    ]
+  },
+  {
+    "biotools_id": "cryptobank",
+    "name": "CryptoBank: Cryptic Site Prediction Tool",
+    "description": "CryptoBank is a large-scale resource that predicts cryptic binding sites in proteins, which are valuable targets for drug discovery. It utilizes a machine learning model fine-tuned from structural alignments to predict ligand-induced conformational changes directly from protein sequences.",
+    "homepage": "https://github.com/Gervasiolab/CryptoBank",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Binding site prediction",
+      "Molecular dynamics",
+      "Protein modelling"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/Gervasiolab/CryptoBank",
+    "publications": [
+      "10.1126/SCIADV.ADY6364"
     ]
   },
   {
@@ -12562,7 +13169,8 @@
     "language": "Python",
     "url": "https://github.com/samsledje/D-SCRIPT",
     "publications": [
-      "10.1101/2021.01.22.427866"
+      "10.1101/2021.01.22.427866",
+      "10.1016/j.cels.2021.08.010"
     ]
   },
   {
@@ -12708,7 +13316,8 @@
     "language": null,
     "url": "https://www.d3pharma.com/D3Targets-2019-nCoV/D3Similarity/index.php",
     "publications": [
-      "10.26434/CHEMRXIV.11959323.V1"
+      "10.26434/CHEMRXIV.11959323.V1",
+      "10.1093/bib/bbaa422"
     ]
   },
   {
@@ -13128,7 +13737,8 @@
     "language": "Python",
     "url": "https://github.com/tylii/ddap",
     "publications": [
-      "10.1101/637405"
+      "10.1101/637405",
+      "10.1093/bioinformatics/btz677"
     ]
   },
   {
@@ -13333,7 +13943,8 @@
     "url": "https://github.com/Kohulan/DECIMER",
     "publications": [
       "10.26434/CHEMRXIV.12464420.V2",
-      "10.26434/CHEMRXIV.13536950.V2"
+      "10.26434/CHEMRXIV.13536950.V2",
+      "10.1186/s13321-020-00469-w"
     ]
   },
   {
@@ -13667,7 +14278,8 @@
     "language": "Python",
     "url": "https://github.com/kimmo1019/DeepCDR",
     "publications": [
-      "10.1101/2020.07.08.192930"
+      "10.1101/2020.07.08.192930",
+      "10.1093/bioinformatics/btaa822"
     ]
   },
   {
@@ -13872,7 +14484,8 @@
     "language": "Python",
     "url": "https://github.com/wanwenzeng/deepdrug",
     "publications": [
-      "10.1101/2020.11.09.375626"
+      "10.1101/2020.11.09.375626",
+      "10.15302/j-qb-022-0320"
     ]
   },
   {
@@ -13912,14 +14525,15 @@
       "Network analysis",
       "Standardisation and normalisation"
     ],
-    "tool_type": "Command-line tool",
+    "tool_type": "Desktop application",
     "license": null,
     "cost": null,
     "maturity": null,
     "language": "Python",
     "url": "https://github.com/jbohnslav/deepethogram",
     "publications": [
-      "10.1101/2020.09.24.312504"
+      "10.1101/2020.09.24.312504",
+      "10.7554/elife.63377"
     ]
   },
   {
@@ -13942,7 +14556,8 @@
     "language": "Python, Shell",
     "url": "https://github.com/yigbt/deepFPlearn",
     "publications": [
-      "10.1101/2021.06.24.449697"
+      "10.1101/2021.06.24.449697",
+      "10.1093/bib/bbac257"
     ]
   },
   {
@@ -13963,7 +14578,8 @@
     "language": "Python",
     "url": "https://git.durrantlab.pitt.edu/jdurrant/deepfrag/",
     "publications": [
-      "10.1101/2021.01.07.425790"
+      "10.1101/2021.01.07.425790",
+      "10.1039/d1sc00163a"
     ]
   },
   {
@@ -14164,7 +14780,8 @@
     "language": null,
     "url": "https://deepmol.readthedocs.io/en/latest/",
     "publications": [
-      "10.1101/2024.05.27.595849"
+      "10.1101/2024.05.27.595849",
+      "10.1186/s13321-024-00937-7"
     ]
   },
   {
@@ -14237,6 +14854,31 @@
     "url": "https://github.com/wenzelee/DeepNCI",
     "publications": [
       "10.1021/ACS.JCIM.1C01305"
+    ]
+  },
+  {
+    "biotools_id": "deeppath",
+    "name": "DeepPath: Physics-Guided Deep Learning Framework",
+    "description": "DeepPath is a physics-guided deep learning framework designed to predict realistic protein transition pathways at atomistic resolution. It utilizes generative active learning to overcome data scarcity in studying protein structural dynamics.",
+    "homepage": "https://huggingface.co/andrewytp/deeppath",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Molecular docking",
+      "Pathway analysis",
+      "Protein structure prediction",
+      "Scaffolding"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://huggingface.co/andrewytp/deeppath",
+    "publications": [
+      "10.1039/D5SC08253F"
     ]
   },
   {
@@ -14710,7 +15352,8 @@
     "language": "Python",
     "url": "http://pypi.org/project/DEERPREdict",
     "publications": [
-      "10.1101/2020.08.09.243030"
+      "10.1101/2020.08.09.243030",
+      "10.1371/journal.pcbi.1008551"
     ]
   },
   {
@@ -14828,7 +15471,8 @@
     "language": "Delphi",
     "url": "https://github.com/lucian-ilie/DELPHI",
     "publications": [
-      "10.1101/2020.01.31.929570"
+      "10.1101/2020.01.31.929570",
+      "10.1093/bioinformatics/btaa750"
     ]
   },
   {
@@ -14865,7 +15509,7 @@
     "functions": [
       "Molecular dynamics"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "GPL-2.0",
     "cost": null,
     "maturity": null,
@@ -14941,7 +15585,8 @@
     "language": null,
     "url": "http://denovoprofiling.xielab.net",
     "publications": [
-      "10.1101/2021.01.04.425063"
+      "10.1101/2021.01.04.425063",
+      "10.1016/j.csbj.2022.07.045"
     ]
   },
   {
@@ -15379,10 +16024,11 @@
     "license": "MIT",
     "cost": "Free of charge",
     "maturity": null,
-    "language": "R, JavaScript",
+    "language": "JavaScript, R",
     "url": "https://github.com/fusarolimichele/DiAna",
     "publications": [
-      "10.1101/2023.06.07.23291076"
+      "10.1101/2023.06.07.23291076",
+      "10.1007/s40264-023-01391-4"
     ]
   },
   {
@@ -15689,6 +16335,28 @@
     ]
   },
   {
+    "biotools_id": "discoveravs",
+    "name": "DiscoveraVS",
+    "description": "DiscoveraVS is a proprietary, web-based computational drug discovery platform developed by Discovera S.r.l. It integrates ligand-based compound filtering, structure-based virtual screening through protein-ligand docking, and machine learning models for blood-brain barrier (BBB) permeability prediction and categorical off-target activity prediction. \n\nDiscoveraVS supports molecular library analysis, physicochemical property filtering, evaluation of predicted protein-ligand binding poses, and compound prioritisation for experimental follow-up. Predictions and docking results support hypothesis generation and do not establish experimental activity, permeability, or safety.",
+    "homepage": "https://discoverapharma.com/",
+    "topics": [
+      "Cheminformatics",
+      "Drug discovery"
+    ],
+    "functions": [
+      "Classification",
+      "Data filtering",
+      "Protein-ligand docking"
+    ],
+    "tool_type": "Workbench",
+    "license": null,
+    "cost": "Commercial",
+    "maturity": "Mature",
+    "language": null,
+    "url": "https://discoverapharma.com/",
+    "publications": []
+  },
+  {
     "biotools_id": "DiscoverY",
     "name": "DiscoverY",
     "description": "A classifier for identifying Y chromosome sequences in male assemblies | BACKGROUND:Although the Y chromosome plays an important role in male sex determination and fertility, it is currently understudied due to its haploid and repetitive nature. Methods to isolate Y-specific contigs from a whole-genome assembly broadly fall into two categories. The first involves retrieving Y-contigs using proportion sharing with a female, but such a strategy is prone to false positives in the absence of a high-quality, complete female reference. A second strategy uses the ratio of depth of coverage from male and female reads to select Y-contigs, but such a method requires high-depth sequencing of a female and cannot utilize existing female references. RESULTS:We develop a k-mer based method called DiscoverY, which combines proportion sharing with female with depth of coverage from male reads to classify contigs as Y-chromosomal",
@@ -15754,6 +16422,29 @@
     "url": "https://bio2byte.be/disomine/",
     "publications": [
       "10.1016/j.jmb.2022.167579"
+    ]
+  },
+  {
+    "biotools_id": "mdance",
+    "name": "DIVINE (Deterministic Top-Down Analysis of MD Trajectories)",
+    "description": "DIVINE is a deterministic, top-down clustering framework designed for molecular dynamics (MD) trajectories. It constructs a complete clustering hierarchy by recursively splitting clusters based on n-ary similarity principles, avoiding pairwise distance matrices.",
+    "homepage": "https://github.com/mqcomplab/MDANCE",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Clustering",
+      "Essential dynamics",
+      "Molecular dynamics"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/mqcomplab/MDANCE",
+    "publications": [
+      "10.1021/ACS.JCIM.5C02740"
     ]
   },
   {
@@ -16248,7 +16939,8 @@
     "language": "Python",
     "url": "https://wallnerlab.org/DockQ",
     "publications": [
-      "10.1101/2024.05.28.596225"
+      "10.1101/2024.05.28.596225",
+      "10.1093/bioinformatics/btae586"
     ]
   },
   {
@@ -16340,7 +17032,8 @@
     "language": null,
     "url": "http://www.dockthor.lncc.br",
     "publications": [
-      "10.21203/RS.3.RS-96789/V1"
+      "10.21203/RS.3.RS-96789/V1",
+      "10.1038/s41598-021-84700-0"
     ]
   },
   {
@@ -17174,7 +17867,8 @@
     "language": "Python",
     "url": "https://pypi.org/project/drug2ways",
     "publications": [
-      "10.1101/2020.06.07.138388"
+      "10.1101/2020.06.07.138388",
+      "10.1371/journal.pcbi.1008464"
     ]
   },
   {
@@ -17576,7 +18270,8 @@
     "language": "R",
     "url": "https://github.com/VafaeeLab/drugSimDB",
     "publications": [
-      "10.26434/CHEMRXIV.12376505.V1"
+      "10.26434/CHEMRXIV.12376505.V1",
+      "10.1093/bib/bbaa126"
     ]
   },
   {
@@ -17738,7 +18433,8 @@
     "language": "MATLAB",
     "url": "https://github.com/cansyl/DRUIDom",
     "publications": [
-      "10.1101/2021.06.14.448307"
+      "10.1101/2021.06.14.448307",
+      "10.1371/journal.pcbi.1009171"
     ]
   },
   {
@@ -18034,7 +18730,8 @@
     "language": "Python",
     "url": "https://github.com/THinnerichs/DTI-VOODOO",
     "publications": [
-      "10.1101/2021.04.28.441733"
+      "10.1101/2021.04.28.441733",
+      "10.1093/bioinformatics/btab548"
     ]
   },
   {
@@ -18125,6 +18822,29 @@
     "url": "https://www.dyedb.com/",
     "publications": [
       "10.1186/s13321-018-0272-0"
+    ]
+  },
+  {
+    "biotools_id": "dyme",
+    "name": "DyME (Dynamic Mutagenesis Engine)",
+    "description": "DyME is a distributed platform for systematically investigating protein recognition mimicry. It uses High-Throughput (HTP) mutagenesis combined with solvated Molecular Dynamics (MD) simulations for structural analysis.",
+    "homepage": "https://github.com/pisabarro-group/DYME",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Protein design",
+      "Simulation analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/pisabarro-group/DYME",
+    "publications": [
+      "10.64898/2026.04.10.717642"
     ]
   },
   {
@@ -18993,6 +19713,29 @@
     ]
   },
   {
+    "biotools_id": "emalign",
+    "name": "EMAlign",
+    "description": "EMAlign is a deep learning-based software tool designed to perform automatic global and local alignment of noisy cryo-EM density maps using predicted main-chain probabilities.",
+    "homepage": "http://huanglab.phys.hust.edu.cn/EMAlign/",
+    "topics": [
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Global alignment",
+      "Local alignment",
+      "Mapping"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "http://huanglab.phys.hust.edu.cn/EMAlign/",
+    "publications": [
+      "10.64898/2026.06.21.733642"
+    ]
+  },
+  {
     "biotools_id": "ematchsite",
     "name": "eMatchSite",
     "description": "Sequence Order-Independent Structure Alignments of Ligand Binding Pockets in Protein Models.",
@@ -19112,6 +19855,32 @@
     ]
   },
   {
+    "biotools_id": "encori",
+    "name": "ENCORI",
+    "description": "ENCORI (Encyclopedia of RNA Interactomes) is a web-accessible database portal for searching AGO CLIP- and RBP CLIP-supported RNA interactions across mRNAs, lncRNAs, circRNAs, pseudogenes, small RNAs and caRNAs, with an API tutorial for programmatic access.",
+    "homepage": "https://rnasysu.com/encori/",
+    "topics": [
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Differential gene expression profiling",
+      "Expression correlation analysis",
+      "Gene-set enrichment analysis",
+      "Molecular docking",
+      "Weighted correlation network analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://rnasysu.com/encori/",
+    "publications": [
+      "10.2174/0118715303420035251023051847",
+      "10.1186/S40001-026-03902-2"
+    ]
+  },
+  {
     "biotools_id": "encpdock",
     "name": "EnCPdock",
     "description": "Web-interface for direct conjoint comparative analyses of complementarity and binding energetics in inter-protein associations.",
@@ -19175,10 +19944,34 @@
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
-    "language": "PyMOL, Python",
+    "language": "Python, PyMOL",
     "url": "https://enlighten2.github.io",
     "publications": [
-      "10.26434/CHEMRXIV.11881542.V2"
+      "10.26434/CHEMRXIV.11881542.V2",
+      "10.1093/bioinformatics/btaa643"
+    ]
+  },
+  {
+    "biotools_id": "enmeval",
+    "name": "ENMeval",
+    "description": "ENMeval is an R package designed for automated tuning and evaluation of ecological niche models. It helps users select optimal model settings to predict habitat distribution while balancing goodness-of-fit and model complexity.",
+    "homepage": "https://cran.r-project.org/web/packages/ENMeval/",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Ecological modelling",
+      "Pathway analysis",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": "GPL-3.0",
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://cran.r-project.org/web/packages/ENMeval/",
+    "publications": [
+      "10.3390/BIOLOGY15090692"
     ]
   },
   {
@@ -19297,6 +20090,29 @@
     "url": "https://enspara.readthedocs.io/en/latest/",
     "publications": [
       "10.1063/1.5063794"
+    ]
+  },
+  {
+    "biotools_id": "module_enzyme_motif_miner",
+    "name": "Enzyme Motif Miner (Enzymm)",
+    "description": "Enzymm is a tool designed to detect catalytic features (motifs) in predicted protein structures by performing geometric matching of known enzyme catalytic sites. It provides insights into enzyme function and mechanism, especially for distantly related or convergent enzymes.",
+    "homepage": "https://github.com/rayhackett/enzymm",
+    "topics": [
+      "Binding sites"
+    ],
+    "functions": [
+      "Database search",
+      "Protein feature detection",
+      "Protein structure prediction"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/rayhackett/enzymm",
+    "publications": [
+      "10.64898/2026.02.10.705182"
     ]
   },
   {
@@ -19548,6 +20364,28 @@
     ]
   },
   {
+    "biotools_id": "equihgnn",
+    "name": "EquiHGNN: Equivariant Hypergraph Neural Networks",
+    "description": "EquiHGNN is a framework that uses equivariant hypergraph neural networks to model complex molecular systems. It enables multi-way interactions beyond traditional pairwise graphs for improved molecular representation.",
+    "homepage": "https://github.com/HySonLab/EquiHGNN/",
+    "topics": [
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Network analysis",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/HySonLab/EquiHGNN/",
+    "publications": [
+      "10.1063/5.0317966"
+    ]
+  },
+  {
     "biotools_id": "equipnas",
     "name": "EquiPNAS",
     "description": "Improved protein-nucleic acid binding site prediction using protein-language-model-informed equivariant deep graph neural networks.",
@@ -19569,7 +20407,8 @@
     "language": "Python",
     "url": "https://github.com/Bhattacharya-Lab/EquiPNAS",
     "publications": [
-      "10.1101/2023.09.14.557719"
+      "10.1101/2023.09.14.557719",
+      "10.1093/nar/gkae039"
     ]
   },
   {
@@ -19882,7 +20721,8 @@
     "language": null,
     "url": "https://cb.imsc.res.in/exhumid/",
     "publications": [
-      "10.1101/2020.11.07.372847"
+      "10.1101/2020.11.07.372847",
+      "10.1016/j.chemosphere.2021.129583"
     ]
   },
   {
@@ -19975,6 +20815,30 @@
     "url": "https://mobyle.rpbs.univ-paris-diderot.fr/cgi-bin/portal.py#forms::FAF-Drugs4",
     "publications": [
       "10.1093/nar/gkl065"
+    ]
+  },
+  {
+    "biotools_id": "fair-tps",
+    "name": "FAIR-TPs: Transformation Products Knowledge Graph",
+    "description": "FAIR-TPs is a web platform that provides a public knowledge graph and dataset for browsing and analyzing transformation products (TPs) and metabolites. It allows users to view transformation pathways, search by substructures, and analyze chemical relationships from environmental and human sources.",
+    "homepage": "https://fairtps.lcsb.uni.lu",
+    "topics": [
+      "Cheminformatics"
+    ],
+    "functions": [
+      "Data retrieval",
+      "Database search",
+      "Natural product identification",
+      "Standardisation and normalisation"
+    ],
+    "tool_type": null,
+    "license": "CC-BY-4.0",
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://gitlab.com/uniluxembourg/lcsb/eci/pubchem/-/blob/master/annotations/tps/Transformations.R",
+    "publications": [
+      "10.1021/ACSENVIRONAU.5C00314"
     ]
   },
   {
@@ -20187,6 +21051,30 @@
     "url": "https://github.com/rareylab/fast_grow_server",
     "publications": [
       "10.1007/s10822-022-00469-y"
+    ]
+  },
+  {
+    "biotools_id": "fastmdanalysis",
+    "name": "FastMDXplora (FastMDAnalysis)",
+    "description": "FastMDAnalysis is a unified, automated workflow designed for end-to-end analysis of molecular dynamics (MD) trajectories. It provides a reproducible framework for performing multiple complex biophysical calculations, making rigorous MD studies accessible.",
+    "homepage": "https://fastmdanalysis.readthedocs.io",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Dimensionality reduction",
+      "Molecular dynamics",
+      "Simulation analysis",
+      "Trajectory visualization"
+    ],
+    "tool_type": null,
+    "license": "MIT",
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://fastmdanalysis.readthedocs.io",
+    "publications": [
+      "10.1002/JCC.70350"
     ]
   },
   {
@@ -20656,14 +21544,15 @@
       "Quantification",
       "Relation extraction"
     ],
-    "tool_type": "Command-line tool",
+    "tool_type": "Workbench",
     "license": "Apache-2.0",
     "cost": null,
     "maturity": null,
     "language": "Python",
     "url": "https://github.com/bm2-lab/FL-QSAR",
     "publications": [
-      "10.1101/2020.02.27.950592"
+      "10.1101/2020.02.27.950592",
+      "10.1093/bioinformatics/btaa1006"
     ]
   },
   {
@@ -20678,14 +21567,15 @@
       "Modelling and simulation",
       "Standardisation and normalisation"
     ],
-    "tool_type": "Web application",
+    "tool_type": "Workbench",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
     "language": "Python",
     "url": "https://github.com/phi-grib/flame_API",
     "publications": [
-      "10.21203/RS.3.RS-107430/V1"
+      "10.21203/RS.3.RS-107430/V1",
+      "10.1186/s13321-021-00509-z"
     ]
   },
   {
@@ -20754,7 +21644,8 @@
     "language": null,
     "url": "https://github.com/t03i/FlatProt",
     "publications": [
-      "10.1101/2025.04.22.650077"
+      "10.1101/2025.04.22.650077",
+      "10.1186/s12859-025-06233-x"
     ]
   },
   {
@@ -21730,7 +22621,8 @@
     "language": "R, Python, Perl",
     "url": "https://github.com/proteinphysiologylab/frustratometeR",
     "publications": [
-      "10.1101/2020.11.26.400432"
+      "10.1101/2020.11.26.400432",
+      "10.1093/bioinformatics/btab176"
     ]
   },
   {
@@ -22520,9 +23412,9 @@
       "Compound libraries and screening"
     ],
     "functions": [
-      "Gene expression analysis"
+      "Expression analysis"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "Artistic-2.0",
     "cost": null,
     "maturity": null,
@@ -22647,6 +23539,29 @@
     "url": "http://www.institute.loni.org/lasigma/package/dock/",
     "publications": [
       "10.1002/jcc.24031"
+    ]
+  },
+  {
+    "biotools_id": "gemgen",
+    "name": "GEMGen: Phenotype-Guided Drug Discovery LLM",
+    "description": "GEMGen is a Large Language Model (LLM) framework for in silico phenotypic drug discovery. It generates small molecules directly from transcriptomic representations of cellular states by encoding desired phenotypic transitions as text.",
+    "homepage": "https://github.com/DLS5-Omics/GEMGen",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Differential gene expression profiling",
+      "Gene-set enrichment analysis",
+      "Virtual screening"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/DLS5-Omics/GEMGen",
+    "publications": [
+      "10.64898/2026.01.03.697483"
     ]
   },
   {
@@ -22805,7 +23720,8 @@
     "language": "Python, JavaScript, Shell",
     "url": "https://github.com/martin-sicho/genui-gui",
     "publications": [
-      "10.26434/CHEMRXIV.14685891.V2"
+      "10.26434/CHEMRXIV.14685891.V2",
+      "10.1186/s13321-021-00550-y"
     ]
   },
   {
@@ -22901,7 +23817,8 @@
     "language": "Python",
     "url": "https://git.wur.nl/durai001/geometricus",
     "publications": [
-      "10.1101/2020.09.07.285569"
+      "10.1101/2020.09.07.285569",
+      "10.1093/bioinformatics/btaa839"
     ]
   },
   {
@@ -22948,7 +23865,8 @@
     "language": "R",
     "url": "https://niehs.github.io/GeoTox/",
     "publications": [
-      "10.1101/2024.09.23.24314096"
+      "10.1101/2024.09.23.24314096",
+      "10.1186/s40246-024-00711-8"
     ]
   },
   {
@@ -23147,6 +24065,29 @@
     ]
   },
   {
+    "biotools_id": "gisttools",
+    "name": "gisttools (Grid Inhomogeneous Solvation Theory)",
+    "description": "gisttools is a Python package and set of Jupyter notebooks designed to compute the free energy of solvation of molecules on a 3D grid using Grid Inhomogeneous Solvation Theory (GIST). It allows for detailed analysis of solvation energetics (energy and entropy contributions) around proteins and small molecules.",
+    "homepage": "https://github.com/liedllab/gisttools",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Protein solubility prediction",
+      "Simulation analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/liedllab/gisttools",
+    "publications": [
+      "10.33011/LIVECOMS.6.1.3059"
+    ]
+  },
+  {
     "biotools_id": "gloryx",
     "name": "GLORYx",
     "description": "Prediction of the Metabolites Resulting from Phase 1 and Phase 2 Biotransformations of Xenobiotics.\n\nNew E-Resource for Drug Discovery.\n\nRegioselectivity prediction for phase 1 and phase 2 metabolism.",
@@ -23190,6 +24131,30 @@
     "url": "http://bioinfo.dcc.ufmg.br/glutantbase",
     "publications": [
       "10.1186/S12860-020-00293-Y"
+    ]
+  },
+  {
+    "biotools_id": "glycam-web",
+    "name": "GLYCAM-Web",
+    "description": "GLYCAM-Web is an online tool for generating experimentally consistent three-dimensional (3D) structures and models of complex carbohydrates, supporting oligosaccharides, glycans, and glycoproteins.",
+    "homepage": "http://www.glycam.org",
+    "topics": [
+      "Molecular dynamics",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Molecular dynamics",
+      "Protein structure prediction"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "http://www.glycam.org",
+    "publications": [
+      "10.1038/S41592-026-03033-W"
     ]
   },
   {
@@ -23374,6 +24339,25 @@
     ]
   },
   {
+    "biotools_id": "gnext",
+    "name": "GNExT (GWAS Network Exploration Tool)",
+    "description": "GNExT is a web-based platform for systematically exploring genetic associations from GWAS datasets. It integrates variant-level effects into broader biological context using network medicine approaches, facilitating drug repurposing and disease mechanism mining.",
+    "homepage": "https://olfaction.gnext.gm.eurac.edu",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://olfaction.gnext.gm.eurac.edu",
+    "publications": [
+      "10.64898/2026.01.30.702559"
+    ]
+  },
+  {
     "biotools_id": "gnina",
     "name": "Gnina",
     "description": "Molecular Docking with Deep Learning.\n\ngnina (pronounced NEE-na) is a molecular docking program with integrated support for scoring and optimizing ligands using convolutional neural networks. It is a fork of smina, which is a fork of AutoDock Vina.",
@@ -23394,7 +24378,8 @@
     "language": "C++",
     "url": "https://github.com/gnina/gnina",
     "publications": [
-      "10.26434/CHEMRXIV.13578140.V1"
+      "10.26434/CHEMRXIV.13578140.V1",
+      "10.1186/s13321-021-00522-2"
     ]
   },
   {
@@ -23530,6 +24515,27 @@
     ]
   },
   {
+    "biotools_id": "gosset",
+    "name": "Gosset",
+    "description": "Pharmaceutical intelligence platform that connects drugs, clinical trials, results, patents, regulatory approvals, companies and deals into one knowledge graph updated daily from public sources worldwide, including China. Used for competitive intelligence, landscapes for any target, disease or modality, asset due diligence and trial outcome forecasting (PTRS). Every answer and report links back to its sources. Available on the web and in ChatGPT and Claude through an MCP server and API.",
+    "homepage": "https://gosset.ai",
+    "topics": [
+      "Drug discovery",
+      "Pharmacology"
+    ],
+    "functions": [
+      "Database search",
+      "Text mining"
+    ],
+    "tool_type": "Web API",
+    "license": "Proprietary",
+    "cost": "Free of charge (with restrictions)",
+    "maturity": null,
+    "language": null,
+    "url": "https://gosset.ai",
+    "publications": []
+  },
+  {
     "biotools_id": "gp2s",
     "name": "gP2S",
     "description": "Information Management System for CryoEM Experiments.\n\ngP2S (for Genentech’s Protein to Structure) is a user-friendly web-based laboratory information management system (LIMS) that facilitates accurate record-keeping for cryo-EM labs and multi-user, multi-project facilities.",
@@ -23663,6 +24669,29 @@
     ]
   },
   {
+    "biotools_id": "gpcract",
+    "name": "GPCRact",
+    "description": "GPCRact is a structure-aware graph neural network framework that predicts ligand-induced GPCR activity by modeling allosteric communication from heavy-atom coordinates of binding- and allosteric-site residues, underpinned by the GPCRactDB database and benchmarks for structure-guided drug discovery.",
+    "homepage": "https://github.com/hyojin0912/HJ-GPCRact",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Sequence classification",
+      "Transmembrane protein prediction",
+      "Virtual screening"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/hyojin0912/HJ-GPCRact",
+    "publications": [
+      "10.1093/BIB/BBAF719"
+    ]
+  },
+  {
     "biotools_id": "gpcr",
     "name": "GPCRdb",
     "description": "GPCRdb is a database and suite of tools for G protein-coupled receptors, providing structural data, sequence information, and tools for homology modeling and ligand analysis. It facilitates research on GPCRs and their interactions with ligands and other proteins.",
@@ -23755,14 +24784,15 @@
       "Sequence classification",
       "Transmembrane protein prediction"
     ],
-    "tool_type": "Database portal",
+    "tool_type": "Web application",
     "license": null,
     "cost": null,
     "maturity": null,
     "language": null,
     "url": "http://gpcrmd.org/",
     "publications": [
-      "10.1101/839597"
+      "10.1101/839597",
+      "10.1038/s41592-020-0884-y"
     ]
   },
   {
@@ -24114,7 +25144,8 @@
     "language": "Python",
     "url": "https://github.com/hauldhut/GraphDRP",
     "publications": [
-      "10.1101/2020.04.07.030908"
+      "10.1101/2020.04.07.030908",
+      "10.1109/tcbb.2021.3060430"
     ]
   },
   {
@@ -24138,6 +25169,30 @@
     "url": "https://github.com/thinng/GraphDTA",
     "publications": [
       "10.1093/BIOINFORMATICS/BTAA921"
+    ]
+  },
+  {
+    "biotools_id": "graphpancake",
+    "name": "graphpancake",
+    "description": "graphpancake is an open-source Python package that generates molecular graphs for small organic molecules by translating quantum mechanical data (DFT/WFT) into graph representations. It is designed for cheminformatics pipelines, enabling advanced predictive modeling like QSAR.",
+    "homepage": "https://graphpancake.readthedocs.io",
+    "topics": [
+      "Cheminformatics"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Quantification",
+      "Regression analysis",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": "MIT",
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://graphpancake.readthedocs.io",
+    "publications": [
+      "10.1186/S13321-026-01182-W"
     ]
   },
   {
@@ -24357,7 +25412,7 @@
       "Calculation",
       "Visualisation"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
@@ -24617,7 +25672,8 @@
     "language": "R",
     "url": "https://github.com/AMSSwanglab/GuidingNet",
     "publications": [
-      "10.1101/2020.06.02.129445"
+      "10.1101/2020.06.02.129445",
+      "10.1093/bib/bbaa245"
     ]
   },
   {
@@ -24806,7 +25862,8 @@
     "language": null,
     "url": "http://www.bonvinlab.org/haddock3-user-manual",
     "publications": [
-      "10.1101/2025.04.30.651432"
+      "10.1101/2025.04.30.651432",
+      "10.1021/acs.jcim.5c00969"
     ]
   },
   {
@@ -24990,7 +26047,8 @@
     "language": "Python, Shell",
     "url": "https://github.com/ncats/hcase",
     "publications": [
-      "10.26434/CHEMRXIV.11911296.V1"
+      "10.26434/CHEMRXIV.11911296.V1",
+      "10.1186/s13321-024-00850-z"
     ]
   },
   {
@@ -25156,6 +26214,30 @@
     "url": "https://github.com/proteincraft/HPer",
     "publications": [
       "10.1016/J.CSBJ.2019.11.001"
+    ]
+  },
+  {
+    "biotools_id": "helixside",
+    "name": "HelixSide",
+    "description": "HelixSide is an open-source Python package that quantifies geometrical orientation metrics (tilt, kink, and side angles) of protein helical secondary structures at single-residue and whole-protein levels, applicable to experimental structures, theoretical models, and molecular dynamics trajectories of membrane and soluble proteins.",
+    "homepage": "https://github.com/SakariPirnes/helixside",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Protein secondary structure comparison",
+      "Protein secondary structure prediction (helices)",
+      "Simulation analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/SakariPirnes/helixside",
+    "publications": [
+      "10.1021/ACS.JCIM.5C02426"
     ]
   },
   {
@@ -25696,7 +26778,8 @@
     "language": null,
     "url": "https://team.inria.fr/nano-d/software/nolb-normal-modes",
     "publications": [
-      "10.1101/2020.12.31.424963"
+      "10.1101/2020.12.31.424963",
+      "10.1021/acs.jpcb.0c11633"
     ]
   },
   {
@@ -25770,7 +26853,8 @@
     "language": "Python",
     "url": "https://pypi.org/project/hotWater/",
     "publications": [
-      "10.1101/2020.04.20.050393"
+      "10.1101/2020.04.20.050393",
+      "10.1039/d0cc04383d"
     ]
   },
   {
@@ -25999,7 +27083,8 @@
     "language": "Python, JavaScript",
     "url": "https://github.com/CBIGR/HTSplotter",
     "publications": [
-      "10.1101/2021.09.06.459128"
+      "10.1101/2021.09.06.459128",
+      "10.1371/journal.pone.0296322"
     ]
   },
   {
@@ -27861,7 +28946,8 @@
     "language": "Python",
     "url": "https://github.com/koszullab/instaGRAAL",
     "publications": [
-      "10.1101/2019.12.22.882084"
+      "10.1101/2019.12.22.882084",
+      "10.1186/s13059-020-02041-z"
     ]
   },
   {
@@ -27955,6 +29041,30 @@
     ]
   },
   {
+    "biotools_id": "intermap",
+    "name": "InterMap",
+    "description": "InterMap is a Python package designed for accelerating the detection of interaction fingerprints (IFPs) from large-scale Molecular Dynamics (MD) trajectories, crucial for studying biomolecular interactions.",
+    "homepage": "https://rglez.github.io/intermap/",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Simulation analysis",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://rglez.github.io/intermap/",
+    "publications": [
+      "10.64898/2025.12.15.694195",
+      "10.1021/ACS.JCTC.6C00083"
+    ]
+  },
+  {
     "biotools_id": "intermap3d",
     "name": "InterMap3D",
     "description": "Prediction of interacting protein residues by identifying co-evolving pairs of aminoacids from an alignment of protein sequences.",
@@ -28044,7 +29154,8 @@
     "language": null,
     "url": "http://wallnerlab.org/InterPepRank",
     "publications": [
-      "10.1101/2020.09.07.285957"
+      "10.1101/2020.09.07.285957",
+      "10.3389/fbinf.2021.763102"
     ]
   },
   {
@@ -28378,7 +29489,8 @@
     "language": "Python",
     "url": "https://github.com/DeepRank/iScore",
     "publications": [
-      "10.1101/788166"
+      "10.1101/788166",
+      "10.1016/j.softx.2020.100462"
     ]
   },
   {
@@ -28688,6 +29800,26 @@
     ]
   },
   {
+    "biotools_id": "janook_comparative",
+    "name": "Janook Comparative",
+    "description": "Links naturally occurring animal diseases to human biology and drugs. Each disease in OMIA (Online Mendelian Inheritance in Animals) is followed through fixed, published rules to the human disease in Mondo, the human version of the animal gene in Ensembl, the target-disease evidence in Open Targets, and the drugs in ChEMBL. Every step shows its source and, where the chain stops, why. It can also start from a human gene or disease, and find the animals with a naturally occurring disease in the same gene. Free website and REST API, rebuilt each month from the latest release of each source.",
+    "homepage": "https://comparative.janook.org",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Database search",
+      "Query and retrieval"
+    ],
+    "tool_type": "Web API",
+    "license": null,
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": null,
+    "url": "https://comparative.janook.org",
+    "publications": []
+  },
+  {
     "biotools_id": "javadl",
     "name": "JavaDL",
     "description": "A Java-based Deep Learning Tool to Predict Drug Responses.\n\nIntelligent Molecular Discovery Laboratory.\n\nJavaDL is a deep learning program based on Java, freely available for download here.",
@@ -28922,7 +30054,8 @@
     "language": "Perl",
     "url": "https://github.com/huayu1111/KDDANet/",
     "publications": [
-      "10.1101/749762"
+      "10.1101/749762",
+      "10.1038/s41525-021-00216-6"
     ]
   },
   {
@@ -28947,7 +30080,8 @@
     "language": "MATLAB",
     "url": "https://github.com/MSpiesLab/KERA",
     "publications": [
-      "10.1101/2021.01.04.425319"
+      "10.1101/2021.01.04.425319",
+      "10.1093/nar/gkab087"
     ]
   },
   {
@@ -29041,7 +30175,8 @@
     "language": "Python",
     "url": "https://github.com/clinfo/kGCN",
     "publications": [
-      "10.26434/CHEMRXIV.11859684.V1"
+      "10.26434/CHEMRXIV.11859684.V1",
+      "10.1186/s13321-020-00435-6"
     ]
   },
   {
@@ -29066,6 +30201,30 @@
     "url": "https://github.com/zhangjing9965/KGCN_NFM",
     "publications": [
       "10.3390/molecules28031490"
+    ]
+  },
+  {
+    "biotools_id": "kimmdy",
+    "name": "KIMMDY: Biomolecular Reaction Emulator",
+    "description": "KIMMDY is a biomolecular reaction emulator that simulates complex biochemical reactions across conformational ensembles using kinetic Monte Carlo. It leverages graph neural networks to model dynamic, large-scale systems involving successive, competing reactions in biomolecules like proteins and DNA.",
+    "homepage": "https://github.com/graeter-group/kimmdy",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Molecular dynamics",
+      "Network analysis",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/graeter-group/kimmdy",
+    "publications": [
+      "10.1038/S41467-026-71955-2"
     ]
   },
   {
@@ -29175,14 +30334,15 @@
       "Side chain modelling",
       "Structure classification"
     ],
-    "tool_type": "Web application",
+    "tool_type": "Command-line tool",
     "license": null,
     "cost": null,
     "maturity": null,
     "language": "Python, PyMOL",
     "url": "https://github.com/vivekmodi/Kincore-standalone",
     "publications": [
-      "10.1101/2021.02.12.430923"
+      "10.1101/2021.02.12.430923",
+      "10.1093/nar/gkab920"
     ]
   },
   {
@@ -29276,7 +30436,8 @@
     "language": null,
     "url": "http://github.com/volkamerlab/kinfraglib",
     "publications": [
-      "10.26434/CHEMRXIV.12696392.V1"
+      "10.26434/CHEMRXIV.12696392.V1",
+      "10.1021/acs.jcim.0c00839"
     ]
   },
   {
@@ -30117,6 +31278,27 @@
     "url": "https://github.com/kratman/LICHEM_QMMM",
     "publications": [
       "10.1002/jcc.24295"
+    ]
+  },
+  {
+    "biotools_id": "liddia",
+    "name": "LIDDiA",
+    "description": "LIDDiA is an autonomous large language model-based agent for in silico drug discovery that generates molecules meeting pharmaceutical criteria against clinically relevant protein targets and nominates novel candidates (e.g., for AR/NR3C4 in prostate and breast cancer); code and dataset are available on GitHub.",
+    "homepage": "https://github.com/ninglab/LIDDiA",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Virtual screening"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/ninglab/LIDDiA",
+    "publications": [
+      "10.18653/V1/2025.EMNLP-MAIN.603"
     ]
   },
   {
@@ -31153,6 +32335,30 @@
     ]
   },
   {
+    "biotools_id": "m2umol",
+    "name": "M2UMol: Multi-to-uni modal knowledge transfer pre-training",
+    "description": "M2UMol is a multimodal pre-training framework designed for molecular representation learning, enabling accurate predictions even when incomplete molecular data modalities are provided.",
+    "homepage": "https://github.com/Zhankun-Xiong/M2UMol",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Data retrieval",
+      "Dimensionality reduction",
+      "Phasing",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/Zhankun-Xiong/M2UMol",
+    "publications": [
+      "10.1038/S41467-026-69302-6"
+    ]
+  },
+  {
     "biotools_id": "m4t",
     "name": "M4T",
     "description": "Comparative protein structure modeling server that uses a combination of multiple templates and iterative optimization of alternative alignments.",
@@ -31197,6 +32403,30 @@
     "url": "https://idrblab.org/m6areg/",
     "publications": [
       "10.1093/nar/gkac801"
+    ]
+  },
+  {
+    "biotools_id": "mabel",
+    "name": "MaBEL (Mapping of Biological Entities from Literature)",
+    "description": "MaBEL is a scalable text-mining platform that unifies literature retrieval, entity recognition, and data integration to identify disease-related genes and therapeutic targets.",
+    "homepage": "https://github.com/omixlab/Mabel",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Data retrieval",
+      "Literature search",
+      "Mapping",
+      "Named-entity and concept recognition"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/omixlab/Mabel",
+    "publications": [
+      "10.1016/J.COMPBIOLCHEM.2026.108958"
     ]
   },
   {
@@ -31269,7 +32499,8 @@
     "language": "R",
     "url": "https://git.bioconductor.org/packages/MACPET",
     "publications": [
-      "10.1101/272559"
+      "10.1101/272559",
+      "10.1093/biostatistics/kxy084"
     ]
   },
   {
@@ -31427,7 +32658,8 @@
     "language": "Python",
     "url": "http://github.com/dspoel/soup",
     "publications": [
-      "10.26434/CHEMRXIV.10102289.V1"
+      "10.26434/CHEMRXIV.10102289.V1",
+      "10.1021/acs.jcim.9b00971"
     ]
   },
   {
@@ -31585,7 +32817,8 @@
     "language": null,
     "url": "https://github.com/reymond-group/map4",
     "publications": [
-      "10.26434/CHEMRXIV.11994630.V1"
+      "10.26434/CHEMRXIV.11994630.V1",
+      "10.1186/s13321-020-00445-4"
     ]
   },
   {
@@ -31631,7 +32864,8 @@
     "language": null,
     "url": "https://downeslab.github.io/marigold/",
     "publications": [
-      "10.1101/2024.05.31.596910"
+      "10.1101/2024.05.31.596910",
+      "10.1186/s12859-025-06042-2"
     ]
   },
   {
@@ -31682,6 +32916,29 @@
     "publications": [
       "10.1038/S41592-021-01098-3",
       "10.1038/S41592-021-01111-9"
+    ]
+  },
+  {
+    "biotools_id": "martini_mapper",
+    "name": "Martini Mapper",
+    "description": "An automated framework that maps small organic molecules from SMILES strings into standardized Martini 3 coarse-grained force field models for molecular dynamics simulations.",
+    "homepage": "https://github.com/eliobaby/Martini_mapper",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Mapping",
+      "Molecular dynamics",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/eliobaby/Martini_mapper",
+    "publications": [
+      "10.1021/ACS.JCIM.5C02903"
     ]
   },
   {
@@ -31864,7 +33121,8 @@
     "language": "R, Perl",
     "url": "http://rsat.eu/",
     "publications": [
-      "10.1101/065565"
+      "10.1101/065565",
+      "10.1093/nar/gkx314"
     ]
   },
   {
@@ -31876,9 +33134,9 @@
       "Binding sites"
     ],
     "functions": [
-      "Protein binding site prediction"
+      "Binding site prediction"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
@@ -32409,6 +33667,29 @@
     ]
   },
   {
+    "biotools_id": "mdcompress",
+    "name": "MDCompress",
+    "description": "MDCompress is a software implementation providing efficient compression for large molecular dynamics (MD) simulation trajectories. It aims to reduce storage and transfer challenges by producing files significantly smaller than standard formats like XTC, while maintaining rapid random-access decompression.",
+    "homepage": "https://github.com/refresh-bio/mdcompress",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Molecular dynamics",
+      "Protein-protein interaction analysis"
+    ],
+    "tool_type": null,
+    "license": "BSD-3-Clause",
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/refresh-bio/mdcompress",
+    "publications": [
+      "10.1093/BIOINFORMATICS/BTAG176"
+    ]
+  },
+  {
     "biotools_id": "mdcontactcom",
     "name": "MDContactCom",
     "description": "A tool to identify differences of protein molecular dynamics from two MD simulation trajectories in terms of interresidue contacts.",
@@ -32615,7 +33896,8 @@
     "language": "Python, SQL",
     "url": "https://mdmtaskweb.rubi.ru.ac.za/",
     "publications": [
-      "10.1101/2021.01.29.428734"
+      "10.1101/2021.01.29.428734",
+      "10.1016/j.csbj.2021.08.043"
     ]
   },
   {
@@ -32907,6 +34189,29 @@
     ]
   },
   {
+    "biotools_id": "mdxplain",
+    "name": "mdxplain",
+    "description": "mdxplain is a high-level Python API designed for analyzing large molecular dynamics (MD) simulation datasets. It provides unified workflows for calculating structural features, performing dimensionality reduction, and identifying key structural patterns and conformational states.",
+    "homepage": "http://mdxplain.de",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Dimensionality reduction",
+      "Molecular dynamics",
+      "Simulation analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "http://mdxplain.de",
+    "publications": [
+      "10.1016/J.JMB.2026.169809"
+    ]
+  },
+  {
     "biotools_id": "MechSpy",
     "name": "MechSpy",
     "description": "Applying knowledge-driven mechanistic inference to toxicogenomics | Mechanistic inference of toxicity from gene expression time series and knowledge graphs | Mechanistic inference for toxicology | This repository provide the code for the publication \"Applying knowledge-driven mechanistic inference to toxicogenomics\" (DOI: xxxxxxxxxxxx) and contains the collection of scripts to reproduce the results obtained. Besides the code, this repository provides: | $ git clone git@github.com:ignaciot/MechSpy.git | You can add new mechanisms of your own to MechSpy by editing mechanisms.py. A mock, commented-out \"M12\" mechanism was added to illustrate where would new mechanisms need to go",
@@ -33015,7 +34320,8 @@
     "language": "R",
     "url": "https://cran.r-project.org/web/packages/medExtractR/index.html",
     "publications": [
-      "10.1101/19007286"
+      "10.1101/19007286",
+      "10.1093/jamia/ocz207"
     ]
   },
   {
@@ -33268,7 +34574,8 @@
     "language": null,
     "url": "https://lzerd.kiharalab.org",
     "publications": [
-      "10.1101/2023.10.20.563303"
+      "10.1101/2023.10.20.563303",
+      "10.1016/j.jmb.2024.168486"
     ]
   },
   {
@@ -33633,6 +34940,30 @@
     "url": "https://github.com/baranwa2/MetabolicPathwayPrediction",
     "publications": [
       "10.1093/BIOINFORMATICS/BTZ954"
+    ]
+  },
+  {
+    "biotools_id": "metaconvert",
+    "name": "metaConvert: Automated Effect Size Calculation and Conversion",
+    "description": "metaConvert is an open-source R package and web tool suite designed for meta-analysis, automating the calculation and flexible conversion of multiple effect size measures and detecting data extraction errors.",
+    "homepage": "https://metaconvert.org/",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Aggregation",
+      "Data retrieval",
+      "Imputation",
+      "Standardisation and normalisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "R",
+    "url": "https://metaconvert.org/",
+    "publications": [
+      "10.1017/RSM.2025.11"
     ]
   },
   {
@@ -34342,6 +35673,30 @@
     "url": "https://pypi.org/project/mimicpy/",
     "publications": [
       "10.1021/acs.jcim.2c01620"
+    ]
+  },
+  {
+    "biotools_id": "mimicpy-fm",
+    "name": "MiMiCPy-FM",
+    "description": "MiMiCPy-FM is a user-friendly tool that automates the parametrization of biomolecular force fields using force matching (FM) algorithms. It extends the time scale of QM/MM Molecular Dynamics (MD) simulations, enabling a seamless transition to classical MD.",
+    "homepage": "https://mimic-project.org/en/latest/installation/mimicpy.html",
+    "topics": [
+      "Molecular dynamics",
+      "Pharmacology"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Forcefield parameterisation",
+      "Molecular dynamics"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://mimic-project.org/en/latest/installation/mimicpy.html",
+    "publications": [
+      "10.1021/ACS.JCIM.5C03185"
     ]
   },
   {
@@ -35160,6 +36515,28 @@
     ]
   },
   {
+    "biotools_id": "modcrelib",
+    "name": "ModCRElib",
+    "description": "ModCRElib is a standalone package for analyzing and modeling regulatory elements, specializing in transcription factor (TF)-DNA and regulatory complex interactions. It predicts TF binding motifs and sites, and models higher-order regulatory complexes based on structural information.",
+    "homepage": "https://github.com/structuralbioinformatics/ModCRElib",
+    "topics": [
+      "Binding sites"
+    ],
+    "functions": [
+      "Aggregation",
+      "DNA binding site prediction"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/structuralbioinformatics/ModCRElib",
+    "publications": [
+      "10.64898/2026.02.18.701901"
+    ]
+  },
+  {
     "biotools_id": "mode-task",
     "name": "MODE-TASK",
     "description": "PCA and normal mode analysis of protein.",
@@ -35477,20 +36854,20 @@
   {
     "biotools_id": "mol_biology_tools",
     "name": "Mol Biology Tools",
-    "description": "Molecular Biology Tools is a free browser-based collection of molecular biology utilities for routine sequence analysis, primer design, Sanger sequencing primer planning, cloning setup, and wet-lab calculations. The site includes tools for PCR primer design, Sanger primer design and primer walking, primer binding checks, restriction site analysis, reverse complement generation, ORF and protein translation, codon optimization, ligation calculations, molarity calculations, dilution calculations, and multi-solute solution recipe preparation. The tools run in the browser and are intended for quick experimental planning, without requiring logins or uploading sequences to the server.",
+    "description": "Mol Biology Tools is a free browser-based suite for sequence analysis, primer design, plasmid editing and wet-lab calculations. Its sequence tools cover PCR and Sanger primer design, primer walking plans, binding checks, screening primers against a selected DNA reference, restriction site analysis, reverse complements, ORF finding, DNA-to-protein translation and codon optimisation. Assembly PCR, Gibson assembly and site-directed mutagenesis designers support cloning design, while Plasmid Editor lets users inspect and edit supplied DNA and annotations. Calculators cover ligation, molarity, dilution, buffer preparation and multi-solute solution recipes. The tools process input sequences locally in the browser, without requiring an account or uploading those sequences to a server.",
     "homepage": "https://molbiologytools.com/",
     "topics": [
       "Binding sites"
     ],
     "functions": [
       "Coding region prediction",
-      "Genetic code prediction",
       "PCR primer design",
       "Primer and probe design",
       "Protein molecular weight calculation",
-      "Restriction site recognition"
+      "Restriction site recognition",
+      "Reverse complement"
     ],
-    "tool_type": "Web service",
+    "tool_type": "Suite",
     "license": "Proprietary",
     "cost": "Free of charge",
     "maturity": "Emerging",
@@ -35568,6 +36945,24 @@
     ]
   },
   {
+    "biotools_id": "molchanica",
+    "name": "Molchanica",
+    "description": "Molchanica is a molecule visualization, editing, and computation tool.  It operates with the focus on visualizing molecules over time and space. Any molecule you open or build can move using molecular dynamics. It integrates with machine-learning tools for protein engineering, including RFDiffusion3, OpenFold3, Boltz-2, OpenDDE, ProteinMPNN, and Chai-1. It integrates quantum chemistry tools to compute energy, geometry, electron density, and more.",
+    "homepage": "https://www.athanorlab.com/molchanica",
+    "topics": [
+      "Cheminformatics",
+      "Computational chemistry"
+    ],
+    "functions": [],
+    "tool_type": "Desktop application",
+    "license": "MIT",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": "Rust",
+    "url": "https://github.com/David-OConnor/molchanica",
+    "publications": []
+  },
+  {
     "biotools_id": "molcontroller",
     "name": "Molcontroller",
     "description": "A VMD Graphical User Interface Featuring Molecule Manipulation.\n\nVisual Molecular Dynamics (VMD) is one of the most widely used molecular graphics software in the community of theoretical simulations. So far, however, it still lacks a graphical user interface (GUI) for molecular manipulations when doing some modeling tasks. For instance, translation or rotation of a selected molecule(s) or part(s) of a molecule, which are currently only can be achieved using tcl scripts. Here, we use tcl script develop a user-friendly GUI for VMD, named Molcontroller, which is featured by allowing users to quickly and conveniently perform various molecular manipulations. This GUI might be helpful for improving the modeling efficiency of VMD users.",
@@ -35588,6 +36983,32 @@
     "url": "https://github.com/ChenchenWu-hub/Molcontroller",
     "publications": [
       "10.1021/ACS.JCIM.0C00754"
+    ]
+  },
+  {
+    "biotools_id": "molcraftdiffusion",
+    "name": "MolCraftDiffusion",
+    "description": "MolCraftDiffusion is an open-source, modular framework designed for building, training, and applying 3D molecular generative models in computational chemistry. It supports diverse molecular design workflows, including property-directed, structure-guided, and pocket-conditioned generation.",
+    "homepage": "https://preghosh.github.io/MolCraftDiffusion/",
+    "topics": [
+      "Cheminformatics",
+      "Computational chemistry",
+      "Drug discovery",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Backbone modelling",
+      "Scaffolding",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://preghosh.github.io/MolCraftDiffusion/",
+    "publications": [
+      "10.1021/JACS.5C19960"
     ]
   },
   {
@@ -35612,6 +37033,29 @@
     "url": "https://github.com/Transilico/MolData",
     "publications": [
       "10.21203/RS.3.RS-968557/V2"
+    ]
+  },
+  {
+    "biotools_id": "moldeberta",
+    "name": "MolDeBERTa: Foundational Model for Molecular Representation Learning",
+    "description": "MolDeBERTa is a chemistry-informed self-supervised foundational model built on DeBERTaV2 for learning molecular representations. It accelerates material and drug discovery by encoding molecules based on physico-chemical and substructure information.",
+    "homepage": "https://huggingface.co/collections/SaeedLab/moldeberta",
+    "topics": [
+      "Drug discovery",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Feature extraction",
+      "Regression analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://huggingface.co/collections/SaeedLab/moldeberta",
+    "publications": [
+      "10.64898/2026.02.15.706011"
     ]
   },
   {
@@ -35778,6 +37222,31 @@
     ]
   },
   {
+    "biotools_id": "molfoundry",
+    "name": "MolFoundry: Structure-Aware De Novo Molecular Design",
+    "description": "MolFoundry is a Python-based, structure-aware generative framework designed for de novo molecular design. It generates synthetically tractable small molecule candidates specifically targeting protein pockets, demonstrated here for the PRRSV N-protein.",
+    "homepage": "https://github.com/hjd20030114-blip/MolFoundry.git",
+    "topics": [
+      "Medicinal chemistry",
+      "Molecular modelling",
+      "Pharmacology"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Protein design",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": "MIT",
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/hjd20030114-blip/MolFoundry.git",
+    "publications": [
+      "10.1021/ACSOMEGA.6C00951"
+    ]
+  },
+  {
     "biotools_id": "molgpka",
     "name": "MolGpKa",
     "description": "Fast and accurate prediction of the pKa values of small molecules is important in the drug discovery process since the ionization state of a drug has significant influence on its activity and ADME-Tox properties. MolGpKa is a web server for pKa prediction using graph-convolutional neural network model. The model works by learning pKa related chemical patterns automatically and building reliable predictors with learned features.",
@@ -35797,6 +37266,30 @@
     "url": "https://github.com/xundrug/molgpka",
     "publications": [
       "10.1021/ACS.JCIM.1C00075"
+    ]
+  },
+  {
+    "biotools_id": "molgramtreenet",
+    "name": "MolGramTreeNet",
+    "description": "MolGramTreeNet is a multimodal framework that predicts molecular properties for drug discovery by fusing hierarchical grammar tree representations with 2D graph features.",
+    "homepage": "https://github.com/NTU-MedAI/MolGramTreeNet",
+    "topics": [
+      "Computational chemistry",
+      "Drug discovery"
+    ],
+    "functions": [
+      "Phasing",
+      "Small molecule design",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/NTU-MedAI/MolGramTreeNet",
+    "publications": [
+      "10.1016/J.ISCI.2026.114928"
     ]
   },
   {
@@ -36641,7 +38134,8 @@
     "language": "Python",
     "url": "https://github.com/EleutherAI/mp_nerf",
     "publications": [
-      "10.1101/2021.06.08.446214"
+      "10.1101/2021.06.08.446214",
+      "10.1002/jcc.26768"
     ]
   },
   {
@@ -36760,7 +38254,8 @@
     "language": null,
     "url": "https://mps.csb.pitt.edu",
     "publications": [
-      "10.1101/776500"
+      "10.1101/776500",
+      "10.1039/c9lc01047e"
     ]
   },
   {
@@ -36783,7 +38278,8 @@
     "language": null,
     "url": "http://www.manchesterproteome.manchester.ac.uk/#/MPSC",
     "publications": [
-      "10.1101/2020.11.29.402446"
+      "10.1101/2020.11.29.402446",
+      "10.3390/ijms22063071"
     ]
   },
   {
@@ -36804,7 +38300,8 @@
     "language": "Python",
     "url": "https://github.com/lassisg/mpthub",
     "publications": [
-      "10.1101/2021.09.15.460434"
+      "10.1101/2021.09.15.460434",
+      "10.3390/nano12111899"
     ]
   },
   {
@@ -37813,6 +39310,28 @@
     ]
   },
   {
+    "biotools_id": "nanoverse",
+    "name": "Nanoverse",
+    "description": "Free web workbench for reading protein structures from the PDB and AlphaFold DB in 3D, rendered with Mol*. For any entry it marks the regions not to trust (pLDDT, PAE, likely disorder, geometry outliers), runs two independent pocket detectors (P2Rank via PrankWeb and DoGSite via ProteinsPlus) and shows where they agree, places AlphaMissense variant scores in their structural context (buried core, pocket, active site), and plays real multi-conformer ensembles such as NMR models. Every result states its source and what it cannot claim. Includes a page for each of 5,300+ disease-linked human proteins and a continuous zoom from the whole body through organ and cell down to the protein, a pocket and its atoms. For research and education, not for clinical use.",
+    "homepage": "https://nanoverse.cc",
+    "topics": [
+      "Binding sites"
+    ],
+    "functions": [
+      "Binding site prediction",
+      "Protein structure validation",
+      "Structure visualisation",
+      "Variant effect prediction"
+    ],
+    "tool_type": "Web application",
+    "license": null,
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": null,
+    "url": "https://nanoverse.cc",
+    "publications": []
+  },
+  {
     "biotools_id": "NaPLeS",
     "name": "NaPLeS",
     "description": "A natural products likeness scorer-web application and database | NaPLeS - Natural Product Likeness Score calculator | NaPLeS is an open source web application based fully on open data. Source and installation instructions are available at GitHub. Please submit bug reports, feature requests and general issues through the issues tracker at GitHub. NaPLeS is developed and maintained by the Steinbeck group at the University Friedrich-Schiller in Jena, Germany",
@@ -37861,6 +39380,30 @@
     ]
   },
   {
+    "biotools_id": "navidiv",
+    "name": "NaviDiv: Chemical Diversity Monitoring Web App",
+    "description": "NaviDiv is a web application designed to monitor and manage chemical diversity in the generative design of molecules. It provides multi-metric analysis, real-time visualization, and adaptive constraint generation to guide molecular optimization while preserving chemical diversity.",
+    "homepage": "https://github.com/LCMD-epfl/NaviDiv",
+    "topics": [
+      "Cheminformatics",
+      "Compound libraries and screening"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Molecular dynamics",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/LCMD-epfl/NaviDiv",
+    "publications": [
+      "10.1039/D5DD00487J"
+    ]
+  },
+  {
     "biotools_id": "naview",
     "name": "Naview",
     "description": "A d3.js Based JavaScript Library for Drawing and Annotating Voltage-Gated Sodium Channels Membrane Diagrams.",
@@ -37886,7 +39429,7 @@
   {
     "biotools_id": "nayancode",
     "name": "Nayancode Workbench",
-    "description": "Free, open-source bioinformatics and cheminformatics in the web browser. Eleven studios: Docking (AutoDock Vina 1.2.7 in WebAssembly, receptor and ligand preparation, virtual screens); Genome (FASTQ QC, minimap2 mapping, samtools, bcftools SNV and indel calling, genome viewer, bundled genomes, CRISPR off-targets); Variant (VCF filtering, signatures, ClinVar/gnomAD/VEP evidence); Expression (RNA-seq differential expression for any design, enrichment); Single-Cell (clustering, UMAP); Microbiome (diversity, UniFrac, PERMANOVA); Chemistry (RDKit descriptors, QSAR); Structure (Mol* viewer, interactions); Phylogenetics (alignment, maximum-likelihood trees); Sequence (primers, cloning, restriction digests, CRISPR guides); Lab (qPCR, IC50, power). Files stay on the user's computer; every result records provenance and methods text.",
+    "description": "Free bioinformatics and cheminformatics in the web browser. Eleven studios: Docking (AutoDock Vina 1.2.7 in WebAssembly, receptor and ligand preparation, virtual screens); Genome (FASTQ QC, minimap2 mapping, samtools, bcftools SNV and indel calling, genome viewer, bundled genomes, CRISPR off-targets); Variant (VCF filtering, signatures, ClinVar/gnomAD/VEP evidence); Expression (RNA-seq differential expression for any design, enrichment); Single-Cell (clustering, UMAP); Microbiome (diversity, UniFrac, PERMANOVA); Chemistry (RDKit descriptors, QSAR); Structure (Mol* viewer, interactions); Phylogenetics (alignment, maximum-likelihood trees); Sequence (primers, cloning, restriction digests, CRISPR guides); Lab (qPCR, IC50, power). Files stay on the user's computer; every result records provenance and methods text.",
     "homepage": "https://solagene.com/nayancode/",
     "topics": [
       "Cheminformatics",
@@ -37901,7 +39444,7 @@
       "Multiple sequence alignment"
     ],
     "tool_type": "Web application",
-    "license": "Apache-2.0",
+    "license": "Proprietary",
     "cost": "Free of charge",
     "maturity": "Emerging",
     "language": "JavaScript, C++",
@@ -38288,7 +39831,8 @@
     "language": "Python",
     "url": "https://github.com/ncats/neo4covid19",
     "publications": [
-      "10.1101/2020.11.04.369041"
+      "10.1101/2020.11.04.369041",
+      "10.1021/acs.jcim.1c00431"
     ]
   },
   {
@@ -38426,6 +39970,30 @@
     "publications": [
       "10.1021/ACS.JCIM.0C00291",
       "10.1021/ACS.JCIM.1C00009"
+    ]
+  },
+  {
+    "biotools_id": "netmd",
+    "name": "NetMD",
+    "description": "NetMD is a computational tool that synchronizes and compares molecular dynamics (MD) trajectories by converting trajectory frames into residue-contact graphs, embedding them in low-dimensional space, and aligning them via dynamic time warping to reveal conserved patterns in biomolecular dynamics.",
+    "homepage": "https://mazzalab.github.io/NetMD",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Molecular dynamics",
+      "Simulation analysis",
+      "Trajectory visualization"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://mazzalab.github.io/NetMD",
+    "publications": [
+      "10.1093/BIOINFORMATICS/BTAG017"
     ]
   },
   {
@@ -38629,7 +40197,8 @@
     "language": null,
     "url": "https://cb.imsc.res.in/neurotoxkb/",
     "publications": [
-      "10.1101/2021.01.12.426435"
+      "10.1101/2021.01.12.426435",
+      "10.1016/j.chemosphere.2021.130387"
     ]
   },
   {
@@ -38771,7 +40340,8 @@
     "language": null,
     "url": "http://cospi.iiserpune.ac.in/Nipah",
     "publications": [
-      "10.1101/623603"
+      "10.1101/623603",
+      "10.1371/journal.pntd.0007419"
     ]
   },
   {
@@ -38798,6 +40368,28 @@
     "url": "https://ftp.ncbi.nlm.nih.gov/pub/lu/NLM-Chem-BC7-corpus/",
     "publications": [
       "10.1093/DATABASE/BAAC102"
+    ]
+  },
+  {
+    "biotools_id": "nlmixr2",
+    "name": "nlmixr2",
+    "description": "nlmixr2 is an open-source R package designed for nonlinear mixed-effects modeling in population PK/PD. It allows users to fit and compare models implemented via differential equations, offering a powerful, open-source alternative to commercial pharmacometric tools.",
+    "homepage": "https://nlmixr2.org/",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Gene regulatory network analysis",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://nlmixr2.org/",
+    "publications": [
+      "10.1002/CPT.70249"
     ]
   },
   {
@@ -39112,7 +40704,7 @@
       "Peak calling",
       "Standardisation and normalisation"
     ],
-    "tool_type": "Command-line tool",
+    "tool_type": "Library",
     "license": "GPL-2.0",
     "cost": null,
     "maturity": null,
@@ -39261,7 +40853,8 @@
     "language": null,
     "url": "https://github.com/reymond-group/MAP4-Chemical-Space-of-NPAtlas",
     "publications": [
-      "10.26434/CHEMRXIV.12902288.V1"
+      "10.26434/CHEMRXIV.12902288.V1",
+      "10.3390/biom10101385"
     ]
   },
   {
@@ -39583,7 +41176,8 @@
     "language": null,
     "url": "https://ndb.rice.edu",
     "publications": [
-      "10.1101/2019.12.20.885145"
+      "10.1101/2019.12.20.885145",
+      "10.1093/nar/gkaa818"
     ]
   },
   {
@@ -40468,6 +42062,27 @@
     ]
   },
   {
+    "biotools_id": "openfe",
+    "name": "OpenFreeEnergy (OpenFE)",
+    "description": "OpenFE is an open-source, MIT-licensed protocol for accurately estimating relative binding free energies (RBFE) critical for drug discovery. It evaluates the performance of alchemical free energy methods using large-scale benchmarks.",
+    "homepage": "https://github.com/OpenFreeEnergy/openfe",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Virtual screening"
+    ],
+    "tool_type": null,
+    "license": "MIT",
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/OpenFreeEnergy/openfe",
+    "publications": [
+      "10.1021/ACS.JCIM.6C00089"
+    ]
+  },
+  {
     "biotools_id": "opengrowth",
     "name": "OpenGrowth",
     "description": "Research program which grows new ligands in proteins by connecting small organic fragments.",
@@ -40559,6 +42174,30 @@
     "url": "https://github.com/ZhangGroup-MITChemistry/OpenNucleome",
     "publications": [
       "10.7554/ELIFE.93223"
+    ]
+  },
+  {
+    "biotools_id": "openoncology",
+    "name": "OpenOncology: Drug Matching and Custom Drug Discovery Platform",
+    "description": "OpenOncology is an open-source platform for precision oncology, designed to match tumor variants to approved therapies and perform de novo custom drug discovery when no existing option is available.",
+    "homepage": "http://github.com/immortal71/openoncology",
+    "topics": [
+      "Drug discovery",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Small molecule design",
+      "Variant calling"
+    ],
+    "tool_type": null,
+    "license": "MIT",
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "http://github.com/immortal71/openoncology",
+    "publications": [
+      "10.21203/RS.3.RS-9707913/V1"
     ]
   },
   {
@@ -41252,7 +42891,8 @@
     "language": null,
     "url": "https://gitlab.com/shraddha.surana/antiviral-peptide-predictions-using-gan",
     "publications": [
-      "10.1101/2021.02.15.431193"
+      "10.1101/2021.02.15.431193",
+      "10.1007/s42979-023-02203-3"
     ]
   },
   {
@@ -41575,7 +43215,8 @@
     "language": null,
     "url": "http://pathdnn.denglab.org",
     "publications": [
-      "10.1101/2020.02.06.930503"
+      "10.1101/2020.02.06.930503",
+      "10.1021/acs.jcim.0c00331"
     ]
   },
   {
@@ -42314,7 +43955,8 @@
     "language": null,
     "url": "https://github.com/reymond-group/PeptideDesignGA",
     "publications": [
-      "10.26434/CHEMRXIV.10247567.V1"
+      "10.26434/CHEMRXIV.10247567.V1",
+      "10.1021/acs.jcim.9b01014"
     ]
   },
   {
@@ -42336,6 +43978,27 @@
     "url": "http://melolab.org/mbl/pdiviz",
     "publications": [
       "10.1093/bioinformatics/btv203"
+    ]
+  },
+  {
+    "biotools_id": "pdmd",
+    "name": "PDMD",
+    "description": "PDMD is a manually curated web database of medicinal plants and their phytocompounds experimentally reported to benefit muscle-wasting conditions (e.g., sarcopenia, cachexia, muscle atrophy), providing taxonomic, phytochemical-class, and SMILES annotations cross-referenced with PubChem and PubMed.",
+    "homepage": "https://www.jiit.ac.in/biotechhighlightes/Research-Databases/PDMD/index.html",
+    "topics": [
+      "Cheminformatics"
+    ],
+    "functions": [
+      "Data retrieval"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "PHP, SQL",
+    "url": "https://www.jiit.ac.in/biotechhighlightes/Research-Databases/PDMD/index.html",
+    "publications": [
+      "10.2174/0113894501435270251129220150"
     ]
   },
   {
@@ -42613,6 +44276,27 @@
     ]
   },
   {
+    "biotools_id": "pepadmet",
+    "name": "pepADMET",
+    "description": "pepADMET is a web application that uses AI models (graph neural networks and the MLR-GAT framework) to predict 19 ADMET and toxicity endpoints for linear, cyclic, modified, and natural peptides, supporting peptide drug design and development.",
+    "homepage": "https://pepadmet.ddai.tech",
+    "topics": [
+      "Medicinal chemistry"
+    ],
+    "functions": [
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://pepadmet.ddai.tech",
+    "publications": [
+      "10.1021/ACS.JCIM.5C02518"
+    ]
+  },
+  {
     "biotools_id": "pepbcl",
     "name": "PepBCL",
     "description": "Predicting protein-peptide binding residues via interpretable deep learning.",
@@ -42676,6 +44360,50 @@
     "url": "http://bioware.ucd.ie/~compass/biowareweb/Server_pages/pepbindpred.php",
     "publications": [
       "10.1371/journal.pone.0072838"
+    ]
+  },
+  {
+    "biotools_id": "pepforge",
+    "name": "PepForge: Deep Learning Platform for Peptide Generation",
+    "description": "PepForge is a deep learning platform that uses Hierarchical Editing Language for Macromolecules (HELM) notation to computationally generate and modify peptide therapeutics. It employs a Layout-Content-Connection (LCC) cascade to explore the chemical space of macrocyclized and modified peptides.",
+    "homepage": "https://github.com/wqx1999/PepForge",
+    "topics": [
+      "Compound libraries and screening"
+    ],
+    "functions": [
+      "Scaffolding"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/wqx1999/PepForge",
+    "publications": [
+      "10.64898/2026.05.29.728379"
+    ]
+  },
+  {
+    "biotools_id": "pepfoundry",
+    "name": "PepFoundry",
+    "description": "PepFoundry is a Python package that converts peptide sequences with noncanonical amino acids, cycles, backbone modifications, and polymer units into machine-learning-ready atom-level representations (CHUCKLES-format SMILES, atom-mapped RDKit molecules, Morgan fingerprints, graph features) to accelerate ML-driven peptide drug discovery and optimization.",
+    "homepage": "https://github.com/BilodeauGroup/PepFoundry",
+    "topics": [
+      "Cheminformatics"
+    ],
+    "functions": [
+      "Dimensionality reduction",
+      "Small molecule design",
+      "de Novo sequencing"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/BilodeauGroup/PepFoundry",
+    "publications": [
+      "10.1021/ACS.JCIM.5C02629"
     ]
   },
   {
@@ -43218,7 +44946,7 @@
     "functions": [
       "Sequence analysis"
     ],
-    "tool_type": "Command-line tool",
+    "tool_type": "Library",
     "license": "GPL-3.0-or-later",
     "cost": null,
     "maturity": null,
@@ -43640,7 +45368,8 @@
     "language": "MATLAB",
     "url": "https://github.com/abelavit/PhoglyStruct",
     "publications": [
-      "10.21203/RS.2.1673/V1"
+      "10.21203/RS.2.1673/V1",
+      "10.1038/s41598-018-36203-8"
     ]
   },
   {
@@ -43734,7 +45463,8 @@
     "language": "Python",
     "url": "https://physical-validation.readthedocs.io",
     "publications": [
-      "10.26434/CHEMRXIV.6005279.V2"
+      "10.26434/CHEMRXIV.6005279.V2",
+      "10.1371/journal.pone.0202764"
     ]
   },
   {
@@ -43758,7 +45488,8 @@
     "language": "Python",
     "url": "https://github.com/seanharr11/phytebyte",
     "publications": [
-      "10.1101/2020.01.10.902197"
+      "10.1101/2020.01.10.902197",
+      "10.1186/s12859-020-03582-7"
     ]
   },
   {
@@ -44167,7 +45898,8 @@
     "language": "Python",
     "url": "https://github.com/matthiaskoenig/pkdb",
     "publications": [
-      "10.1101/760884"
+      "10.1101/760884",
+      "10.1093/nar/gkaa990"
     ]
   },
   {
@@ -44422,6 +46154,29 @@
     "url": "https://www.plumed-nest.org",
     "publications": [
       "10.1038/S41592-019-0506-8"
+    ]
+  },
+  {
+    "biotools_id": "plxfpred",
+    "name": "PLXFPred",
+    "description": "PLXFPred is a deep learning tool that predicts protein-ligand interactions and binding affinities using interpretable cross-attention networks with hierarchical fusion of protein-sequence, SMILES, and graph features. Its code is hosted on GitHub with a conda environment file and example materials, and the method is published in Bioinformatics.",
+    "homepage": "https://github.com/xiyuyangtuo/PLXFPred/",
+    "topics": [
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Molecular docking",
+      "Protein feature detection"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/xiyuyangtuo/PLXFPred/",
+    "publications": [
+      "10.1093/BIOINFORMATICS/BTAF662"
     ]
   },
   {
@@ -44924,6 +46679,30 @@
     ]
   },
   {
+    "biotools_id": "pp-maps",
+    "name": "PP-MAPS: Dynamic Pharmacophore Signatures",
+    "description": "PP-MAPS is an open-source workflow designed to extract and aggregate dynamic pharmacophore signatures from molecular dynamics (MD) trajectories of protein-peptide complexes. It helps characterize protein-peptide interactions critical for drug discovery by producing per-residue interaction frequencies and pharmacophore heatmaps.",
+    "homepage": "https://github.com/camilledepenveiller/PP-MAPS",
+    "topics": [
+      "Drug discovery",
+      "Molecular dynamics"
+    ],
+    "functions": [
+      "Aggregation",
+      "Molecular dynamics",
+      "Simulation analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/camilledepenveiller/PP-MAPS",
+    "publications": [
+      "10.64898/2026.04.22.720140"
+    ]
+  },
+  {
     "biotools_id": "ppaedti",
     "name": "PPAEDTI",
     "description": "Personalized Propagation Auto-Encoder Model For Predicting Drug-Target Interactions.",
@@ -45403,7 +47182,8 @@
     "language": "Python",
     "url": "https://github.com/minghuilab/PremPLI",
     "publications": [
-      "10.21203/RS.3.RS-417047/V1"
+      "10.21203/RS.3.RS-417047/V1",
+      "10.1038/s42003-021-02826-3"
     ]
   },
   {
@@ -45478,7 +47258,8 @@
     "language": null,
     "url": "http://www.hpppi.iicb.res.in/presrat",
     "publications": [
-      "10.1101/2020.04.03.024935"
+      "10.1101/2020.04.03.024935",
+      "10.1080/15476286.2020.1836455"
     ]
   },
   {
@@ -45504,6 +47285,27 @@
     "url": "https://huggingface.co/datasets/javicorvi/pretoxtm-dataset",
     "publications": [
       "10.1186/S13321-024-00925-X"
+    ]
+  },
+  {
+    "biotools_id": "ppf-hgnn",
+    "name": "Pretraining-Prompt-Finetuning Heterogeneous Graph Neural Network (PPF-HGNN)",
+    "description": "A machine learning framework using heterogeneous graph neural networks (HGNNs) and pretraining-prompt-finetuning to predict associations between Chemicals, Diseases, and Genes (CDG). It is designed to enhance drug discovery by capturing cross-task biomedical semantics.",
+    "homepage": "https://github.com/ike-zengxi/PPF-HGNN",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [
+      "Network analysis"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/ike-zengxi/PPF-HGNN",
+    "publications": [
+      "10.1109/JBHI.2026.3679534"
     ]
   },
   {
@@ -45724,7 +47526,8 @@
     "language": null,
     "url": "https://bianca.science.uu.nl/proabc2/",
     "publications": [
-      "10.1101/2020.03.18.967828"
+      "10.1101/2020.03.18.967828",
+      "10.1093/bioinformatics/btaa644"
     ]
   },
   {
@@ -46251,7 +48054,8 @@
     "language": null,
     "url": "https://cosmos.iitkgp.ac.in/ProMoCell",
     "publications": [
-      "10.1101/2021.06.03.446966"
+      "10.1101/2021.06.03.446966",
+      "10.1007/s00894-022-05133-8"
     ]
   },
   {
@@ -46298,7 +48102,8 @@
     "language": null,
     "url": "https://cosmos.iitkgp.ac.in/ProModb/index.php",
     "publications": [
-      "10.1101/2021.06.03.446966"
+      "10.1101/2021.06.03.446966",
+      "10.1007/s00894-022-05133-8"
     ]
   },
   {
@@ -46323,6 +48128,30 @@
     "url": "http://proteomics.mcw.edu/promost.html",
     "publications": [
       "10.1093/nar/gkh356"
+    ]
+  },
+  {
+    "biotools_id": "prompt-to-pill",
+    "name": "Prompt-to-Pill",
+    "description": "Prompt-to-Pill is a proof-of-concept multi-agent LLM framework for AI-driven drug discovery and clinical trial simulation, chaining target identification, generative molecule design, ADMET screening, structure-based docking, and virtual patient recruitment, demonstrated on the DPP4 target.",
+    "homepage": "https://github.com/ChatMED/Prompt-to-Pill",
+    "topics": [
+      "Drug discovery",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Phasing",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/ChatMED/Prompt-to-Pill",
+    "publications": [
+      "10.1093/BIOADV/VBAF323"
     ]
   },
   {
@@ -46461,6 +48290,31 @@
     "url": "http://proq3.bioinfo.se/",
     "publications": [
       "10.1107/S2059798320000972"
+    ]
+  },
+  {
+    "biotools_id": "proqsar",
+    "name": "ProQSAR: QSAR Modeling Workbench",
+    "description": "ProQSAR is a modular and reproducible workbench designed for end-to-end Quantitative Structure-Activity Relationship (QSAR) modeling. It formalizes the process from feature generation and data splitting to model training, uncertainty quantification, and applicability domain assessment.",
+    "homepage": "https://github.com/Medicine-Artificial-Intelligence/ProQSAR",
+    "topics": [
+      "Cheminformatics",
+      "Drug discovery",
+      "Toxicology"
+    ],
+    "functions": [
+      "Backbone modelling",
+      "Scaffolding",
+      "Splitting"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/Medicine-Artificial-Intelligence/ProQSAR",
+    "publications": [
+      "10.1186/S13321-026-01175-9"
     ]
   },
   {
@@ -46711,7 +48565,8 @@
     "language": null,
     "url": "http://shape.rcsb.org",
     "publications": [
-      "10.1101/845123"
+      "10.1101/845123",
+      "10.1371/journal.pcbi.1007970"
     ]
   },
   {
@@ -46805,6 +48660,29 @@
     "url": "https://www.proteinlens.io",
     "publications": [
       "10.1093/nar/gkab350"
+    ]
+  },
+  {
+    "biotools_id": "proteinmcp",
+    "name": "ProteinMCP: Agentic AI Framework for Protein Engineering",
+    "description": "ProteinMCP is an agentic AI framework designed to automate and accelerate the entire workflow of computational protein engineering. It orchestrates a unified ecosystem of specialized tools via a Model-Context-Protocol (MCP) to deliver high-efficiency, end-to-end protein design.",
+    "homepage": "https://github.com/charlesxu90/proteinmcp",
+    "topics": [
+      "Binding sites"
+    ],
+    "functions": [
+      "Backbone modelling",
+      "Protein design",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/charlesxu90/proteinmcp",
+    "publications": [
+      "10.64898/2026.03.11.711149"
     ]
   },
   {
@@ -47814,7 +49692,8 @@
     "language": "Python",
     "url": "https://pypi.org/project/pybindingcurve/",
     "publications": [
-      "10.1101/2020.11.06.371344"
+      "10.1101/2020.11.06.371344",
+      "10.1021/acs.jcim.1c00216"
     ]
   },
   {
@@ -47941,14 +49820,15 @@
       "Protein-protein docking",
       "Residue contact prediction"
     ],
-    "tool_type": "Command-line tool",
+    "tool_type": "Library",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
     "language": "Python",
     "url": "https://github.com/johnlamb/pyconsfold",
     "publications": [
-      "10.1101/2021.02.08.430195"
+      "10.1101/2021.02.08.430195",
+      "10.1093/bioinformatics/btab353"
     ]
   },
   {
@@ -48125,7 +50005,8 @@
     "language": null,
     "url": "https://github.com/Jhsmit/PyHDX",
     "publications": [
-      "10.1101/2020.09.30.320887"
+      "10.1101/2020.09.30.320887",
+      "10.1021/acs.analchem.1c02155"
     ]
   },
   {
@@ -48536,7 +50417,8 @@
     "language": "Python",
     "url": "https://github.com/PyPlr/cvd_pupillometry",
     "publications": [
-      "10.1101/2021.06.02.446731"
+      "10.1101/2021.06.02.446731",
+      "10.3758/s13428-021-01759-3"
     ]
   },
   {
@@ -48677,7 +50559,8 @@
     "language": "Python",
     "url": "https://moritzb90.github.io/PyRID_doc/",
     "publications": [
-      "10.1101/2024.11.26.625395"
+      "10.1101/2024.11.26.625395",
+      "10.1016/j.crmeth.2025.101182"
     ]
   },
   {
@@ -48819,7 +50702,8 @@
     "language": "Python",
     "url": "https://pypi.org/project/pyshs/",
     "publications": [
-      "10.26434/CHEMRXIV.12620072.V1"
+      "10.26434/CHEMRXIV.12620072.V1",
+      "10.1021/acs.jcim.0c00789"
     ]
   },
   {
@@ -49117,7 +51001,48 @@
     "language": "Python",
     "url": "https://github.com/ExcitedStates/qfit-3.0.git",
     "publications": [
-      "10.1101/2020.09.03.280222"
+      "10.1101/2020.09.03.280222",
+      "10.1002/pro.4001"
+    ]
+  },
+  {
+    "biotools_id": "qfold",
+    "name": "QFold",
+    "description": "QFold provides molecular similarity analysis using molecular fingerprints and machine-learning-based electronic-property predictions. The current web-server implementation also supports electronic-property estimation for molecules beyond the original QM9 molecular-size domain. Predictions outside the validated applicability domain should be treated as exploratory.",
+    "homepage": "https://qfold.biochemoinfo.com",
+    "topics": [
+      "Drug discovery"
+    ],
+    "functions": [],
+    "tool_type": "Web application",
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://qfold.biochemoinfo.com",
+    "publications": []
+  },
+  {
+    "biotools_id": "qligfep",
+    "name": "QligFEP v2.1.0 Workflow",
+    "description": "QligFEP is an open-source workflow that performs accurate and scalable relative binding free energy (RBFE) calculations. It reduces computational demands by confining simulations to a focused region around the binding site, accelerating drug discovery and compound optimization.",
+    "homepage": "https://github.com/qusers/qligfepv2-BenchmarkExperiments",
+    "topics": [
+      "Medicinal chemistry"
+    ],
+    "functions": [
+      "Molecular dynamics",
+      "Regression analysis",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/qusers/qligfepv2-BenchmarkExperiments",
+    "publications": [
+      "10.1021/ACS.JCIM.5C02932"
     ]
   },
   {
@@ -49299,7 +51224,8 @@
     "language": "Python",
     "url": "https://github.com/ncordeirfcup/QSAR-Co-X",
     "publications": [
-      "10.21203/RS.3.RS-125264/V1"
+      "10.21203/RS.3.RS-125264/V1",
+      "10.1186/s13321-021-00508-0"
     ]
   },
   {
@@ -49461,7 +51387,8 @@
     "url": "https://quantumpackage.github.io/qp2/",
     "publications": [
       "10.26434/CHEMRXIV.7749485.V2",
-      "10.26434/CHEMRXIV.7749485.V3"
+      "10.26434/CHEMRXIV.7749485.V3",
+      "10.1021/acs.jctc.9b00176"
     ]
   },
   {
@@ -49554,7 +51481,8 @@
     "language": "Python",
     "url": "https://github.com/cole-group/QuBeKit",
     "publications": [
-      "10.26434/CHEMRXIV.7247045.V2"
+      "10.26434/CHEMRXIV.7247045.V2",
+      "10.1021/acs.jcim.8b00767"
     ]
   },
   {
@@ -49703,7 +51631,7 @@
       "Protein-protein binding site prediction",
       "Statistical inference"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "GPL-2.0",
     "cost": null,
     "maturity": null,
@@ -49799,6 +51727,23 @@
     "publications": [
       "10.1093/bioadv/vbae012"
     ]
+  },
+  {
+    "biotools_id": "rapidmetalff-ai",
+    "name": "RapidMetalFF-ai",
+    "description": "RapidMetalFF-AI is a freely accessible, AI-assisted web server for automated bonded force-field parameterization and structural validation of metal-containing molecular systems.\n\n  It integrates machine-learning-based geometry optimization, Hessian-based parameter generation, charge assignment, force-field assembly, and structural validation.\n\n  The server generates AMBER topology and coordinate files, ParmEd-converted GROMACS/CHARMM representations, optimized structures, and validation metrics.\n\n  In a benchmark of 90 heterogeneous CSD-derived structures, 82 completed the workflow, with a median processing time of 48.9 seconds per molecule.\n\n  The tool is intended for finite metal-containing molecular systems and requires application-specific validation before production simulations.",
+    "homepage": "https://rapidmetalff-ai.biochemoinfo.com",
+    "topics": [
+      "Computational chemistry"
+    ],
+    "functions": [],
+    "tool_type": "Web application",
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://rapidmetalff-ai.biochemoinfo.com",
+    "publications": []
   },
   {
     "biotools_id": "rapidrmsd",
@@ -49912,7 +51857,8 @@
     "language": "Python",
     "url": "https://github.com/reymond-group/RAscore",
     "publications": [
-      "10.26434/CHEMRXIV.13019993.V1"
+      "10.26434/CHEMRXIV.13019993.V1",
+      "10.1039/d0sc05401a"
     ]
   },
   {
@@ -50051,10 +51997,11 @@
     "license": "Not licensed",
     "cost": "Free of charge",
     "maturity": null,
-    "language": "C, Perl, Python, Shell",
+    "language": "Shell, Perl, Python, C",
     "url": "https://github.com/SCBB-LAB/RBPSpot",
     "publications": [
-      "10.1101/2021.06.07.447370"
+      "10.1101/2021.06.07.447370",
+      "10.1016/j.isci.2021.103381"
     ]
   },
   {
@@ -50203,7 +52150,7 @@
     "functions": [
       "Protein-ligand docking"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "Artistic-2.0",
     "cost": null,
     "maturity": null,
@@ -50302,7 +52249,8 @@
     "language": null,
     "url": "http://www.rdkit.org",
     "publications": [
-      "10.26434/CHEMRXIV.7791947.V2"
+      "10.26434/CHEMRXIV.7791947.V2",
+      "10.1186/s13321-019-0372-5"
     ]
   },
   {
@@ -50998,7 +52946,8 @@
     "language": null,
     "url": "http://retrobiocat.com",
     "publications": [
-      "10.26434/CHEMRXIV.12571235.V1"
+      "10.26434/CHEMRXIV.12571235.V1",
+      "10.1038/s41929-020-00556-z"
     ]
   },
   {
@@ -51156,6 +53105,29 @@
     ]
   },
   {
+    "biotools_id": "rgreco",
+    "name": "RGReco: Unified Framework for Automated R-group Recognition",
+    "description": "RGReco is a deep learning framework designed to automatically recognize and parse R-group information from complex chemical publications, combining image and textual data for medicinal chemistry research.",
+    "homepage": "https://huggingface.co/yuanjier/RGreco_Det",
+    "topics": [
+      "Medicinal chemistry"
+    ],
+    "functions": [
+      "Format detection",
+      "Information extraction",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://huggingface.co/yuanjier/RGreco_Det",
+    "publications": [
+      "10.1186/S13321-026-01179-5"
+    ]
+  },
+  {
     "biotools_id": "rhinella",
     "name": "Rhinella arenarum transcriptome",
     "description": "The common toad Rhinella arenarum is widely distributed in Argentina, where it is utilised as an autochthonous model in ecotoxicological research and environmental toxicology. However, the lack of a reference genome makes molecular assays and gene expression studies difficult to carry out on this non-model species. To address this issue, we performed a genome-wide transcriptome analysis on R. arenarum larvae through massive RNA sequencing, followed by de novo assembly, annotation, and gene prediction. We obtained 57,407 well-annotated transcripts representing 99.4% of transcriptome completeness (available at http: rhinella.uncoma.edu.ar). We also defined a set of 52,800 high-confidence lncRNA transcripts and demonstrated the reliability of the transcriptome data to perform phylogenetic analysis",
@@ -51290,6 +53262,31 @@
     "url": "http://bl831.als.lbl.gov/ringer/",
     "publications": [
       "10.1002/pro.423"
+    ]
+  },
+  {
+    "biotools_id": "rinpy",
+    "name": "RinPy: Python Package for Residue Interaction Network Modeling",
+    "description": "RinPy is a Python package and GUI designed to analyze the residue interaction network (RIN) of protein structures and molecular dynamics trajectories. It calculates centrality measures (degree, closeness, betweenness) to predict putative allosteric sites and identify hinge regions.",
+    "homepage": "https://github.com/kurkcuoglulevitaslab/rinpy",
+    "topics": [
+      "Binding sites"
+    ],
+    "functions": [
+      "Ligand-binding site prediction",
+      "Molecular dynamics",
+      "Protein interaction network prediction",
+      "Residue contact prediction",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://github.com/kurkcuoglulevitaslab/rinpy",
+    "publications": [
+      "10.1021/ACS.JCIM.6C00004"
     ]
   },
   {
@@ -51493,7 +53490,8 @@
     "language": null,
     "url": "http://rna-seq-browser.herokuapp.com/",
     "publications": [
-      "10.1101/813980"
+      "10.1101/813980",
+      "10.1097/j.pain.0000000000001914"
     ]
   },
   {
@@ -51589,7 +53587,8 @@
     "language": "Python, Perl",
     "url": "https://github.com/hongli-ma/RNANetMotif",
     "publications": [
-      "10.1101/2021.09.15.460452"
+      "10.1101/2021.09.15.460452",
+      "10.1371/journal.pcbi.1010293"
     ]
   },
   {
@@ -51799,7 +53798,8 @@
     "language": "Python",
     "url": "https://github.com/DS3Lab/RosENet",
     "publications": [
-      "10.1101/2020.05.12.090191"
+      "10.1101/2020.05.12.090191",
+      "10.1021/acs.jcim.0c00075"
     ]
   },
   {
@@ -52063,6 +54063,30 @@
     ]
   },
   {
+    "biotools_id": "rs-waterquality_mapper",
+    "name": "RS-WaterQualityMapper",
+    "description": "RS-WaterQuality Mapper is an open-source QGIS plugin and scientific workflow designed for water quality analysis using satellite remote sensing data. It applies advanced machine learning techniques, such as multi-predictor ensemble models, to enhance predictive accuracy in aquatic environments.",
+    "homepage": "https://plugins.qgis.org/plugins/RSWaterQualityMapper/",
+    "topics": [
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Mapping",
+      "Named-entity and concept recognition",
+      "Principal component visualisation",
+      "Validation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "Python",
+    "url": "https://plugins.qgis.org/plugins/RSWaterQualityMapper/",
+    "publications": [
+      "10.1007/S12145-026-02090-1"
+    ]
+  },
+  {
     "biotools_id": "rsat",
     "name": "RSAT suite",
     "description": "Regulatory Sequence Analysis Tools (RSAT) is a software suite combining specialised tools for the detection of regulatory signals in non-coding sequences. It includes tools for sequence retrieval, pattern discovery, pattern matching, genome-scale pattern matching, feature-map drawing, random sequence generation and other utilities. Tools may be accessed separately or connected to other tools. As well, the tools are available as web services for integration into programmatic work flows.",
@@ -52245,7 +54269,8 @@
     "language": null,
     "url": "https://rxn.res.ibm.com",
     "publications": [
-      "10.26434/CHEMRXIV.9992489.V1"
+      "10.26434/CHEMRXIV.9992489.V1",
+      "10.1039/c9sc05704h"
     ]
   },
   {
@@ -52496,7 +54521,8 @@
     "language": "Python",
     "url": "https://github.com/raghavagps/sambinder/",
     "publications": [
-      "10.1101/625806"
+      "10.1101/625806",
+      "10.3389/fphar.2019.01690"
     ]
   },
   {
@@ -53077,7 +55103,8 @@
     "language": null,
     "url": "http://bioinfo3d.cs.tau.ac.il/ScanNet/",
     "publications": [
-      "10.1101/2021.09.05.459013"
+      "10.1101/2021.09.05.459013",
+      "10.1038/s41592-022-01490-7"
     ]
   },
   {
@@ -53147,10 +55174,11 @@
     "license": null,
     "cost": null,
     "maturity": null,
-    "language": "Shell, R, Python",
+    "language": "R, Python, Shell",
     "url": "https://github.com/Andrewneteye4343/scDock",
     "publications": [
-      "10.1101/2025.11.20.689638"
+      "10.1101/2025.11.20.689638",
+      "10.1093/bioinformatics/btag103"
     ]
   },
   {
@@ -53375,7 +55403,8 @@
     "language": "R",
     "url": "https://github.com/CinziaK/ScreenGarden",
     "publications": [
-      "10.1101/2021.05.10.443457"
+      "10.1101/2021.05.10.443457",
+      "10.1186/s12859-022-04586-1"
     ]
   },
   {
@@ -53743,7 +55772,8 @@
     "language": "Python",
     "url": "https://selector.qcdevs.org/",
     "publications": [
-      "10.1101/2025.11.21.689756"
+      "10.1101/2025.11.21.689756",
+      "10.1021/acs.jcim.5c01499"
     ]
   },
   {
@@ -54023,6 +56053,32 @@
     "publications": [
       "10.3791/63970",
       "10.1002/etc.5591"
+    ]
+  },
+  {
+    "biotools_id": "seqchem",
+    "name": "SeqChem",
+    "description": "Free web application and JSON API for chemistry and bioinformatics. Converts 190+ chemical formats (SMILES, InChI, MOL, SDF, PDB, MOL2, XYZ, CML), calculates molecular properties, draws 2D structures, generates 3D conformers, runs SMARTS substructure and Tanimoto similarity searches, resolves IUPAC names, and processes FASTA/FASTQ sequences. No account, no API key, open source.",
+    "homepage": "https://seqandchem.com",
+    "topics": [
+      "Cheminformatics"
+    ],
+    "functions": [
+      "Calculation",
+      "DNA translation",
+      "Data formatting",
+      "Nucleic acid property calculation",
+      "Sequence analysis",
+      "Structural similarity search"
+    ],
+    "tool_type": "Web application",
+    "license": "Apache-2.0",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": "JavaScript, Python",
+    "url": "https://github.com/MR820/seqandchem",
+    "publications": [
+      "10.5281/zenodo.24310592"
     ]
   },
   {
@@ -54508,7 +56564,7 @@
       "Statistical calculation",
       "Visualisation"
     ],
-    "tool_type": "Command-line tool",
+    "tool_type": "Library",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
@@ -54676,9 +56732,9 @@
       "Binding sites"
     ],
     "functions": [
-      "Protein-nucleic acid binding prediction"
+      "Nucleic acids-binding site prediction"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "Artistic-2.0",
     "cost": null,
     "maturity": null,
@@ -55264,7 +57320,8 @@
     "language": "Python",
     "url": "https://github.com/XinhaoLi74/SmilesPE",
     "publications": [
-      "10.26434/CHEMRXIV.12339368.V1"
+      "10.26434/CHEMRXIV.12339368.V1",
+      "10.1021/acs.jcim.0c01127"
     ]
   },
   {
@@ -55837,6 +57894,29 @@
     ]
   },
   {
+    "biotools_id": "spatula",
+    "name": "SPATULA (Symmetry Pattern Analysis Toolkit)",
+    "description": "SPATULA is a Python package designed to compute the continuous symmetry ordering (PGOP) of neighboring particles. It analyzes local particle arrangements, which is crucial for understanding the development of order in crystalline or condensed phase systems.",
+    "homepage": "http://spatula.readthedocs.io",
+    "topics": [
+      "Computational chemistry"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Phasing",
+      "Visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": "C++, Python",
+    "url": "http://spatula.readthedocs.io",
+    "publications": [
+      "10.1063/5.0312579"
+    ]
+  },
+  {
     "biotools_id": "SPDRank",
     "name": "SPDRank",
     "description": "Learning-to-rank technique based on ignoring meaningless ranking orders between compounds | SPDRank is stochastic pairwise descent RankSVM method with ignoring meaningless ranking orders that used on Learning-to-Rank Technique based on Ignoring Meaningless Ranking Orders between Compounds",
@@ -56032,6 +58112,29 @@
     "url": "https://github.com/SPIDDOR/SPIDDOR",
     "publications": [
       "10.1093/bioinformatics/btw747"
+    ]
+  },
+  {
+    "biotools_id": "spikelab",
+    "name": "SpikeLab: Agentic tools for spike data analysis",
+    "description": "SpikeLab is a text-to-analysis framework designed for neural spike data that uses an agentic system to guide large language models (LLMs) for robust, reproducible, and expert-vetted electrophysiology analysis. It allows complex analyses (e.g., dose-response studies, network structure) to be executed via natural language prompts without requiring the user to write code.",
+    "homepage": "https://github.com/braingeneers/SpikeLab",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Essential dynamics",
+      "Principal component analysis",
+      "Principal component visualisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/braingeneers/SpikeLab",
+    "publications": [
+      "10.64898/2026.04.25.720833"
     ]
   },
   {
@@ -56307,7 +58410,8 @@
     "language": null,
     "url": "https://github.com/ekraka/SSnet",
     "publications": [
-      "10.1101/2019.12.20.884841"
+      "10.1101/2019.12.20.884841",
+      "10.3390/ijms22031392"
     ]
   },
   {
@@ -56451,6 +58555,26 @@
     "publications": [
       "10.1007/bf02900361"
     ]
+  },
+  {
+    "biotools_id": "stanpumpr",
+    "name": "stanpumpR",
+    "description": "Open-source pharmacokinetic/pharmacodynamic simulator, the successor to STANPUMP. From any dosing regimen it predicts and plots plasma and effect-site concentrations for more than 200 drugs in 20 classes: anaesthetics, opioids, sedatives, neuromuscular blockers, inhaled agents, antibiotics, anticoagulants, antiseizure, antidiabetic, antihypertensive, vasoactive, Parkinson disease and psychiatric drugs, and others. It supports intravenous, oral, sublingual, intramuscular, intranasal, subcutaneous, regional and inhaled routes. Every linear model is solved in closed form, with numerical engines for saturable elimination and the inhaled anaesthetics. Covariates include age, weight, height, sex, renal function, pregnancy and CYP genotypes. It simulates target-controlled infusion and recovery times. It runs as a Shiny web application, an R package and an HTTP simulation API, for perioperative care, teaching and research.",
+    "homepage": "https://stanpumpr.io",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Modelling and simulation",
+      "Plotting"
+    ],
+    "tool_type": "Library",
+    "license": "MIT",
+    "cost": "Free of charge",
+    "maturity": null,
+    "language": "R, JavaScript",
+    "url": "https://github.com/StevenLShafer/stanpumpR",
+    "publications": []
   },
   {
     "biotools_id": "stargazer_py",
@@ -56657,7 +58781,8 @@
     "language": null,
     "url": "https://stoptox.mml.unc.edu/",
     "publications": [
-      "10.26434/CHEMRXIV.13283930.V1"
+      "10.26434/CHEMRXIV.13283930.V1",
+      "10.1289/ehp9341"
     ]
   },
   {
@@ -57610,6 +59735,30 @@
     ]
   },
   {
+    "biotools_id": "synergie",
+    "name": "SYNERGIE: Mechanism-based prediction of drug synergy",
+    "description": "SYNERGIE is a network-based method that predicts drug combinations and synergy types ('boost' or 'complement') for intractable diseases by integrating multiomics data and network controllability analysis.",
+    "homepage": "https://github.com/YamanishiLab/SYNERGIE",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Differential gene expression profiling",
+      "Pathway analysis",
+      "Protein interaction network prediction",
+      "Small molecule design"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/YamanishiLab/SYNERGIE",
+    "publications": [
+      "10.1016/J.ISCI.2026.115339"
+    ]
+  },
+  {
     "biotools_id": "synergxdb",
     "name": "SYNERGxDB",
     "description": "an integrative pharmacogenomic portal to identify synergistic drug combinations for precision oncology.",
@@ -57700,6 +59849,48 @@
     "publications": [
       "10.1101/2021.06.01.446564"
     ]
+  },
+  {
+    "biotools_id": "synfit",
+    "name": "synfit",
+    "description": "synfit fits 4- and 5-parameter Hill curves to dose-response data and reports IC50/EC50 with 95% confidence intervals. For two-drug combination matrices it fits both drugs jointly and reports Bliss independence, Loewe additivity, HSA and ZIP synergy side by side. Free, runs in the browser, no install. Single-drug fits use explicit noise models (lognormal, heteroscedastic Gaussian) and give 95% confidence intervals on every parameter; inverse prediction returns a concentration with its confidence interval from a given response. Plots can be exported as PNG/SVG, outliers excluded, and read-only share links created. The numerical core is the open-source Python package synfit (MIT).",
+    "homepage": "https://synfit.app",
+    "topics": [
+      "Drug discovery",
+      "Pharmacology"
+    ],
+    "functions": [
+      "Regression analysis",
+      "Statistical calculation"
+    ],
+    "tool_type": "Web application",
+    "license": "Proprietary",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": null,
+    "url": "https://github.com/szarma/synfit",
+    "publications": []
+  },
+  {
+    "biotools_id": "synfit_python",
+    "name": "synfit (Python library)",
+    "description": "synfit is the open-source Python numerical core behind the synfit.app web application. It fits 4- and 5-parameter Hill curves to dose-response data with explicit noise models (lognormal, heteroscedastic Gaussian) and reports IC50/EC50, Hill slope and asymptotes with 95% confidence intervals. For two-drug combination matrices it fits both drugs jointly and computes Bliss independence, Loewe additivity, HSA and ZIP synergy. Installable with pip install synfit; results are reproducible offline.",
+    "homepage": "https://github.com/szarma/synfit",
+    "topics": [
+      "Drug discovery",
+      "Pharmacology"
+    ],
+    "functions": [
+      "Regression analysis",
+      "Statistical calculation"
+    ],
+    "tool_type": "Library",
+    "license": "MIT",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": "Python",
+    "url": "https://github.com/szarma/synfit",
+    "publications": []
   },
   {
     "biotools_id": "synkit",
@@ -57927,14 +60118,15 @@
       "Simulation analysis",
       "Small molecule design"
     ],
-    "tool_type": "Command-line tool",
+    "tool_type": "Library",
     "license": "GPL-3.0",
     "cost": null,
     "maturity": null,
     "language": "Python",
     "url": "https://github.com/Albert-Lau-Lab/tactics_protein_analysis",
     "publications": [
-      "10.1101/2021.02.21.432120"
+      "10.1101/2021.02.21.432120",
+      "10.1021/acs.jcim.1c00204"
     ]
   },
   {
@@ -58186,7 +60378,8 @@
     "language": null,
     "url": "https://github.com/bengeof/Target2DeNovoDrug",
     "publications": [
-      "10.1101/2020.12.11.421768"
+      "10.1101/2020.12.11.421768",
+      "10.1080/07391102.2021.1898474"
     ]
   },
   {
@@ -58340,7 +60533,8 @@
     "language": null,
     "url": "https://cactus.nci.nih.gov/tautomerizer",
     "publications": [
-      "10.26434/CHEMRXIV.10794962.V1"
+      "10.26434/CHEMRXIV.10794962.V1",
+      "10.1021/acs.jcim.9b01080"
     ]
   },
   {
@@ -59022,7 +61216,8 @@
     "language": null,
     "url": "http://tifosi.thesimbiosys.com",
     "publications": [
-      "10.1101/2020.02.12.933903"
+      "10.1101/2020.02.12.933903",
+      "10.1093/bioinformatics/btaa592"
     ]
   },
   {
@@ -59045,7 +61240,8 @@
     "language": "R, Python, Shell",
     "url": "https://github.com/unmtransinfo/tiga-gwas-explorer",
     "publications": [
-      "10.1101/2020.11.11.378596"
+      "10.1101/2020.11.11.378596",
+      "10.1093/bioinformatics/btab427"
     ]
   },
   {
@@ -59156,7 +61352,8 @@
     "language": "Python",
     "url": "http://tmap.gdb.tools",
     "publications": [
-      "10.26434/CHEMRXIV.9698861.V1"
+      "10.26434/CHEMRXIV.9698861.V1",
+      "10.1186/s13321-020-0416-x"
     ]
   },
   {
@@ -59249,6 +61446,46 @@
     ]
   },
   {
+    "biotools_id": "tti",
+    "name": "Tonoplast Topology Index (TTI)",
+    "description": "Tonoplast Topology Index (TTI) is a two-stage, semi-automated image-analysis tool (an ImageJ macro plus a Jupyter notebook) that quantifies vacuole/tonoplast organization from confocal microscopy images of plant roots, offering a high-throughput alternative to the Vacuolar Morphology Index.",
+    "homepage": "https://github.com/GeorgeCaldarescu/TTI-Tonoplast-Topology-Index",
+    "topics": [
+      "Pharmacology"
+    ],
+    "functions": [
+      "Image analysis",
+      "Quantification",
+      "Standardisation and normalisation"
+    ],
+    "tool_type": null,
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://github.com/GeorgeCaldarescu/TTI-Tonoplast-Topology-Index",
+    "publications": [
+      "10.1186/S13007-025-01493-3"
+    ]
+  },
+  {
+    "biotools_id": "toolardo_cheminformatics",
+    "name": "Toolardo Cheminformatics",
+    "description": "Toolardo Cheminformatics is a free, browser-based collection of tools for chemical structure drawing, visualization, molecular file conversion, and exploratory analysis.\n\n  It includes an interactive 2D molecule sketcher, SMILES viewing and validation, 3D conformer generation, molecular structure visualization, and conversions between SMILES, SDF, MOL2, PDB, and XYZ formats.\n\n  Additional utilities support exact SMILES deduplication, salt and fragment extraction, and approximate FTIR, UV-Vis, and NMR spectrum prediction.\n\n  Supported calculations and file operations run locally in the browser without requiring registration or uploading molecular structures to the Toolardo server.\n\n  Generated structures and predicted properties should be independently validated before scientific use.",
+    "homepage": "https://toolardo.com/tools?category=cheminformatics",
+    "topics": [
+      "Computational chemistry"
+    ],
+    "functions": [],
+    "tool_type": "Web service",
+    "license": null,
+    "cost": null,
+    "maturity": null,
+    "language": null,
+    "url": "https://toolardo.com/tools?category=cheminformatics",
+    "publications": []
+  },
+  {
     "biotools_id": "topenzyme",
     "name": "TopEnzyme",
     "description": "Framework and database for structural coverage of the functional enzyme space. Created with TopModel and linked to the SWISS-MODEL repository and AlphaFold Protein Structure Database.",
@@ -59316,7 +61553,8 @@
     "language": "C++",
     "url": "https://github.com/Schallaven/topino",
     "publications": [
-      "10.26434/CHEMRXIV.13515086.V2"
+      "10.26434/CHEMRXIV.13515086.V2",
+      "10.1021/acs.analchem.1c01229"
     ]
   },
   {
@@ -59363,7 +61601,8 @@
     "language": "Python, C++",
     "url": "https://github.com/aiqm/torchani",
     "publications": [
-      "10.26434/CHEMRXIV.12218294.V1"
+      "10.26434/CHEMRXIV.12218294.V1",
+      "10.1021/acs.jcim.0c00451"
     ]
   },
   {
@@ -59412,7 +61651,8 @@
     "language": null,
     "url": "https://github.com/PfizerRD/TorsionNet",
     "publications": [
-      "10.26434/CHEMRXIV.13483185.V1"
+      "10.26434/CHEMRXIV.13483185.V1",
+      "10.1021/acs.jcim.1c01346"
     ]
   },
   {
@@ -59706,7 +61946,8 @@
     "language": "Python",
     "url": "https://toxpi.org",
     "publications": [
-      "10.1101/2021.10.08.21264756"
+      "10.1101/2021.10.08.21264756",
+      "10.1038/s41370-022-00433-w"
     ]
   },
   {
@@ -59798,6 +62039,25 @@
     "url": "https://toxstar.kitox.re.kr/",
     "publications": [
       "10.1093/bioinformatics/btac490"
+    ]
+  },
+  {
+    "biotools_id": "toxtempassistant",
+    "name": "ToxTempAssistant",
+    "description": "ToxTempAssistant helps scientists document cell-based toxicological test methods more efficiently. Based on the ToxTemp template from OECD Guidance Document 211, the tool guides users through 77 structured questions to create clear, standardised test method descriptions.\n\nUsing large language models, ToxTempAssistant extracts and organises information from uploaded documents, turning manual data entry into an expert-review process. Its goal is to reduce the documentation burden and support the wider acceptance of New Approach Methodologies.",
+    "homepage": "https://toxtempassistant.vhp4safety.nl/",
+    "topics": [
+      "Toxicology"
+    ],
+    "functions": [],
+    "tool_type": "Web API",
+    "license": "AGPL-3.0",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": "Python",
+    "url": "https://toxtempassistant.vhp4safety.nl/",
+    "publications": [
+      "10.1080/2833373X.2026.2638036"
     ]
   },
   {
@@ -59999,10 +62259,11 @@
     "license": null,
     "cost": null,
     "maturity": null,
-    "language": "Shell, Python",
+    "language": "Python, Shell",
     "url": "https://github.com/bigchem/transformer-cnn",
     "publications": [
-      "10.26434/CHEMRXIV.9961787.V1"
+      "10.26434/CHEMRXIV.9961787.V1",
+      "10.1186/s13321-020-00423-w"
     ]
   },
   {
@@ -60048,7 +62309,8 @@
     "language": "Python",
     "url": "https://github.com/MPI-Dortmund/transphire",
     "publications": [
-      "10.1101/2020.06.16.155275"
+      "10.1101/2020.06.16.155275",
+      "10.1038/s41467-020-19513-2"
     ]
   },
   {
@@ -60067,10 +62329,11 @@
     "license": "GPL-3.0",
     "cost": "Free of charge",
     "maturity": null,
-    "language": "Python, Other",
+    "language": "Other, Python",
     "url": "https://github.com/labbit-eu/transport_tools",
     "publications": [
-      "10.1101/2021.06.01.445451"
+      "10.1101/2021.06.01.445451",
+      "10.1093/bioinformatics/btab872"
     ]
   },
   {
@@ -60094,7 +62357,8 @@
     "language": null,
     "url": "https://github.com/qiaoliuhub/drug_combination",
     "publications": [
-      "10.1101/2020.07.08.193904"
+      "10.1101/2020.07.08.193904",
+      "10.1371/journal.pcbi.1008653"
     ]
   },
   {
@@ -60237,6 +62501,33 @@
     ]
   },
   {
+    "biotools_id": "trion_cloud",
+    "name": "TRION Cloud",
+    "description": "Browser-based platform for computer-aided drug discovery that runs structure-based and AI workflows without local installation. AI cofolding predicts the 3D structure of a protein complex with a ligand, DNA or RNA using Boltz-2, together with small-molecule binding affinity. Molecular docking with GNINA screens a compound library against a protein pocket and ranks hits by score, drug-likeness and chemical family. Target-specific activity prediction fine-tunes the Boltz-2 affinity predictor on the user's measurements or builds a docking-based QSAR model with interpretable interaction and shape features, and pre-built models are available for targets such as EGFR, MDM2 and LRRK2. Compound generation proposes new molecules with REINVENT4, compound combination enumerates R-group combinations of two compound series, compound alignment places compounds onto a reference core, and compound design builds analogs from a reference ligand. Results can be viewed in 3D and downloaded.",
+    "homepage": "https://trion.cloud/en",
+    "topics": [
+      "Cheminformatics",
+      "Compound libraries and screening",
+      "Drug discovery",
+      "Medicinal chemistry",
+      "Molecular modelling"
+    ],
+    "functions": [
+      "Molecular docking",
+      "Protein structure prediction",
+      "Protein-ligand docking",
+      "Small molecule design",
+      "Virtual screening"
+    ],
+    "tool_type": "Bioinformatics portal",
+    "license": "Proprietary",
+    "cost": "Free of charge (with restrictions)",
+    "maturity": null,
+    "language": null,
+    "url": "https://trion.cloud/en",
+    "publications": []
+  },
+  {
     "biotools_id": "triplex",
     "name": "triplex",
     "description": "This package provides functions for identification and visualization of potential intramolecular triplex patterns in DNA sequence. The main functionality is to detect the positions of subsequences capable of folding into an intramolecular triplex (H-DNA) in a much larger sequence. The potential H-DNA (triplexes) should be made of as many cannonical nucleotide triplets as possible. The package includes visualization showing the exact base-pairing in 1D, 2D or 3D.",
@@ -60249,7 +62540,7 @@
       "Nucleic acid structure analysis",
       "Structure visualisation"
     ],
-    "tool_type": "Library",
+    "tool_type": "Command-line tool",
     "license": "BSD-2-Clause",
     "cost": null,
     "maturity": null,
@@ -61443,6 +63734,23 @@
     ]
   },
   {
+    "biotools_id": "visualmd",
+    "name": "visualmd",
+    "description": "visualmd is a local-first workspace for exploring molecular dynamics simulations. It links an interactive 3D protein viewer (Mol*) to trajectory analyses (RMSD, RMSF, radius of gyration, residue contacts, DCCM, PCA, free-energy landscapes, secondary structure and more), so that features in a plot can be related to the corresponding conformations. Figures, data and portable sessions can be exported, including PNG and MP4. Runs on the user’s own machine, with no data uploaded. Linux x86_64 preview release, free to use but not open source.",
+    "homepage": "https://visualmd.pages.dev/",
+    "topics": [
+      "Molecular dynamics"
+    ],
+    "functions": [],
+    "tool_type": "Desktop application",
+    "license": "Proprietary",
+    "cost": "Free of charge",
+    "maturity": "Emerging",
+    "language": "JavaScript, Python",
+    "url": "https://github.com/Eswar-mse/visualmd",
+    "publications": []
+  },
+  {
     "biotools_id": "vivaldi",
     "name": "Vivaldi",
     "description": "Web-based service for the analysis, visualization, and validation of NMR structures in the Protein Data Bank (PDB). It provides access to model coordinates and several types of experimental NMR data using interactive visualization tools, augmented with structural annotations and model-validation information.",
@@ -61901,7 +64209,8 @@
     "language": "C++, Python",
     "url": "https://github.com/WereszczynskiGroup/WASP",
     "publications": [
-      "10.1101/2020.09.17.301309"
+      "10.1101/2020.09.17.301309",
+      "10.1038/s41598-020-80851-8"
     ]
   },
   {
@@ -62065,7 +64374,8 @@
     "language": "JavaScript",
     "url": "http://durrantlab.com/webina",
     "publications": [
-      "10.1101/2019.12.18.881789"
+      "10.1101/2019.12.18.881789",
+      "10.1093/bioinformatics/btaa579"
     ]
   },
   {
@@ -62292,7 +64602,8 @@
     "language": "Python",
     "url": "https://github.com/ADicksonLab/wepy",
     "publications": [
-      "10.26434/CHEMRXIV.12801125.V1"
+      "10.26434/CHEMRXIV.12801125.V1",
+      "10.1021/acsomega.0c03892"
     ]
   },
   {
@@ -62925,7 +65236,8 @@
     "language": "C",
     "url": "https://github.com/c-zhou/yahs",
     "publications": [
-      "10.1101/2022.06.09.495093"
+      "10.1101/2022.06.09.495093",
+      "10.1093/bioinformatics/btac808"
     ]
   },
   {

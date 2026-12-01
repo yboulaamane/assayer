@@ -31,6 +31,10 @@
     "code": "import safe\n\nibuprofen = \"CC(Cc1ccc(cc1)C(C(=O)O)C)C\"\n\n# SMILES -> SAFE -> SMILES translation\ntry:\n    ibuprofen_sf = safe.encode(ibuprofen)  # c12ccc3cc1.C3(C)C(=O)O.CC(C)C2\n    ibuprofen_smi = safe.decode(ibuprofen_sf, canonical=True)  # CC(C)Cc1ccc(C(C)C(=O)O)cc1\nexcept safe.SAFEEncodeError:\n    pass\nexcept safe.SAFEDecodeError:\n    pass\n\nibuprofen_tokens = list(safe.split(ibuprofen_sf))",
     "source": "https://raw.githubusercontent.com/datamol-io/safe/HEAD/README.md"
   },
+  "deeptime-ml/deeptime": {
+    "code": "from deeptime.data import ellipsoids\nfrom deeptime.decomposition import TICA\nfrom deeptime.clustering import KMeans\nfrom deeptime.markov import TransitionCountEstimator\nfrom deeptime.markov.msm import MaximumLikelihoodMSM\n\ntraj = ellipsoids(seed=17).observations(n_steps=20000)  # ndarray of shape (20000, 2)\n\ntica = TICA(lagtime=10, dim=1).fit_fetch(traj)  # fit_fetch() fits and returns the model\nproj = tica.transform(traj)  # slow coordinate, shape (20000, 1)\ndtraj = KMeans(n_clusters=20).fit_transform(proj)  # discrete trajectory of cluster indices\n\ncounts = TransitionCountEstimator(lagtime=10, count_mode='sliding').fit_fetch(dtraj)\nmsm = MaximumLikelihoodMSM(reversible=True).fit_fetch(counts)\n\nprint(msm.timescales(k=2))  # \u2248 [16.5  3.1] steps; the process generating the data has 16.2",
+    "source": "https://raw.githubusercontent.com/deeptime-ml/deeptime/HEAD/README.md"
+  },
   "drrdom/crem": {
     "code": "from rdkit import Chem\nfrom crem.crem import mutate_mol, grow_mol, link_mols, make_cycle\n\nm = Chem.MolFromSmiles('c1cc(OC)ccc1C')          # methoxytoluene\n\n# replace an existing fragment\nmutants = list(mutate_mol(m, db_name='fragments.db', max_size=1))\n\n# decorate by replacing a hydrogen\ngrown = list(grow_mol(m, db_name='fragments.db'))\n\n# link two molecules with a linker\nm2 = Chem.MolFromSmiles('NCC(=O)O')              # glycine\nlinked = list(link_mols(m, m2, db_name='fragments.db'))\n\n# form a new ring\ncyclic = list(make_cycle(m, db_name='fragments.db', ring_size=(5, 7)))",
     "source": "https://raw.githubusercontent.com/drrdom/crem/HEAD/README.md"
@@ -76,7 +80,7 @@
     "source": "https://raw.githubusercontent.com/microsoft/molskill/HEAD/README.md"
   },
   "microsoft/retrochimera": {
-    "code": "from retrochimera import RetroChimeraModel\nfrom syntheseus import Molecule\n\nmodel = RetroChimeraModel(model_dir=\"/model/checkpoint/dir/\")\nmol = Molecule(\"Oc1ccc(OCc2ccccc2)c(Br)c1\")\n\npredictions = model([mol], num_results=3)\n\nfor p in predictions[0]:\n    print(p, f\"({100. * p.metadata['probability']:.2f}%)\")",
+    "code": "from retrochimera import RetroChimeraModel\nfrom syntheseus import Molecule\n\nmodel = RetroChimeraModel(model_dir=\"/model/checkpoint/dir/\")\nmol = Molecule(\"Oc1ccc(OCc2ccccc2)c(Br)c1\")\n\npredictions = model([mol], num_results=3)\n\nfor p in predictions[0]:\n    print(p, f\"({100.0 * p.metadata['probability']:.2f}%)\")",
     "source": "https://raw.githubusercontent.com/microsoft/retrochimera/HEAD/README.md"
   },
   "mims-harvard/tdc": {
@@ -98,6 +102,10 @@
   "molml/moleculeace": {
     "code": "from MoleculeACE import MPNN, Data, Descriptors, calc_rmse, calc_cliff_rmse, get_benchmark_config\n\ndataset = 'CHEMBL2034_Ki'\ndescriptor = Descriptors.GRAPH\nalgorithm = MPNN\n\n# Load data\ndata = Data(dataset)\n\n# Get the already optimized hyperparameters\nhyperparameters = get_benchmark_config(dataset, algorithm, descriptor)\n\n# Featurize SMILES strings with a specific method\ndata(descriptor)\n\n# Train and a model\nmodel = algorithm(**hyperparameters)\nmodel.train(data.x_train, data.y_train)\ny_hat = model.predict(data.x_test)\n\n# Evaluate your model on activity cliff compounds\nrmse = calc_rmse(data.y_test, y_hat)\nrmse_cliff = calc_cliff_rmse(y_test_pred=y_hat, y_test=data.y_test, cliff_mols_test=data.cliff_mols_test)\n\nprint(f\"rmse: {rmse}\")\nprint(f\"rmse_cliff: {rmse_cliff}\")",
     "source": "https://raw.githubusercontent.com/molml/moleculeace/HEAD/README.md"
+  },
+  "oddt/oddt": {
+    "code": "import oddt\nfrom oddt.fingerprints import InteractionFingerprint\nfrom oddt.interactions import hbonds\n\nprotein = next(oddt.toolkit.readfile(\"pdb\", \"protein.pdb\"))\nprotein.protein = True\nprotein.addh(only_polar=True)\n\nligand = next(oddt.toolkit.readfile(\"sdf\", \"ligand.sdf\"))\nligand.addh(only_polar=True)\n\nprotein_atoms, ligand_atoms, strict = hbonds(protein, ligand)\nfingerprint = InteractionFingerprint(ligand, protein)\n\nprint(\"Strict hydrogen bonds:\", strict.sum())\nprint(\"Fingerprint features:\", fingerprint.size)",
+    "source": "https://raw.githubusercontent.com/oddt/oddt/HEAD/README.md"
   },
   "olivierbeq/papyrus-scripts": {
     "code": "from papyrus_scripts import PapyrusDataset\n\ndataset = PapyrusDataset(version='2024.09.2', plusplus=True)\n\nfiltered = (dataset\n            .keep_source(['chembl', 'sharma'])\n            .keep_quality('high'))\n\ndf = filtered.to_dataframe()\nproteins = filtered.proteins().to_dataframe()",
