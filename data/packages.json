@@ -58,7 +58,7 @@
   },
   "pharmai/plip": {
     "pypi": "plip",
-    "python": ">=3.6",
+    "python": ">=3.10",
     "conda": "plip"
   },
   "forlilab/ringtail": {
@@ -78,9 +78,17 @@
     "python": ">=3.6",
     "conda": "pmapper"
   },
+  "bimsbbioinfo/pocketvina": {
+    "pypi": "pocketvina",
+    "python": ">=3.12"
+  },
   "bioinfomachinelearning/posebench": {
     "pypi": "posebench",
     "python": ">=3.7"
+  },
+  "rockman6/cellsim": {
+    "pypi": "cellsim",
+    "python": ">=3.11"
   },
   "rmeli/spyrmsd": {
     "conda": "spyrmsd"
@@ -127,7 +135,7 @@
   },
   "aiqm/torchani": {
     "pypi": "torchani",
-    "python": ">=3.10",
+    "python": ">=3.11",
     "conda": "torchani"
   },
   "openmm/openmm": {
@@ -135,7 +143,7 @@
   },
   "openforcefield/openff-toolkit": {
     "pypi": "openff-toolkit",
-    "python": ">=3.11",
+    "python": ">=3.12",
     "conda": "openff-toolkit"
   },
   "openfreeenergy/openfe": {
@@ -157,7 +165,7 @@
   },
   "deeptime-ml/deeptime": {
     "pypi": "deeptime",
-    "python": ">=3.8",
+    "python": ">=3.10",
     "conda": "deeptime"
   },
   "openpathsampling/openpathsampling": {
@@ -226,7 +234,8 @@
   },
   "m3g/packmol": {
     "pypi": "packmol",
-    "python": ">=3.10"
+    "python": ">=3.9",
+    "conda": "packmol"
   },
   "glotzerlab/freud": {
     "conda": "freud"
@@ -273,7 +282,7 @@
   },
   "mqcomplab/mdance": {
     "pypi": "MDANCE",
-    "python": ">=3.8"
+    "python": ">=3.10"
   },
   "abelcarreras/dynaphopy": {
     "pypi": "dynaphopy",
@@ -288,7 +297,7 @@
   },
   "mushroomfire/mdapy": {
     "pypi": "mdapy",
-    "python": ">=3.9"
+    "python": ">=3.11"
   },
   "openmm/nnpops": {
     "conda": "nnpops"
@@ -315,7 +324,7 @@
   },
   "pyscf/pyscf": {
     "pypi": "pyscf",
-    "python": ">=3.7",
+    "python": ">=3.9",
     "conda": "pyscf"
   },
   "eljost/pysisyphus": {
@@ -347,14 +356,14 @@
   "pytlab/vaspy": {
     "pypi": "vaspy"
   },
+  "smtg-bham/doped": {
+    "pypi": "doped",
+    "python": ">=3.10"
+  },
   "lukasturcani/stk": {
     "pypi": "stk",
     "python": ">=3.11",
     "conda": "stk"
-  },
-  "smtg-bham/doped": {
-    "pypi": "doped",
-    "python": ">=3.10"
   },
   "microsoft/skala": {
     "pypi": "skala",
@@ -389,14 +398,14 @@
     "python": ">=3.10",
     "conda": "qcelemental"
   },
-  "hachmannlab/chemml": {
-    "pypi": "chemml",
-    "conda": "chemml"
-  },
   "zadorlab/sella": {
     "pypi": "sella",
     "python": ">=3.9",
     "conda": "sella"
+  },
+  "hachmannlab/chemml": {
+    "pypi": "chemml",
+    "conda": "chemml"
   },
   "molssi/qcfractal": {
     "pypi": "qcfractal",
@@ -414,8 +423,6 @@
     "conda": "smact"
   },
   "jvalegre/aqme": {
-    "pypi": "aqme",
-    "python": ">=3.11",
     "conda": "aqme"
   },
   "doyle-lab-ucla/auto-qchem": {
@@ -511,14 +518,14 @@
   "wjm41/molplotly": {
     "pypi": "molplotly"
   },
-  "patwalters/useful_rdkit_utils": {
-    "pypi": "useful-rdkit-utils",
-    "python": ">=3.11"
-  },
   "datamol-io/molfeat": {
     "pypi": "molfeat",
     "python": ">=3.11",
     "conda": "molfeat"
+  },
+  "patwalters/useful_rdkit_utils": {
+    "pypi": "useful-rdkit-utils",
+    "python": ">=3.11"
   },
   "pckroon/pysmiles": {
     "pypi": "pysmiles",
@@ -560,7 +567,7 @@
   },
   "ale94mleon/bindflow": {
     "pypi": "bindflow",
-    "python": "<3.11,>=3.8"
+    "python": "<3.13,>=3.11"
   },
   "mqcomplab/isim": {
     "conda": "isim"
@@ -577,17 +584,17 @@
   },
   "ebjerrum/scikit-mol": {
     "pypi": "scikit-mol",
-    "python": "<3.14,>=3.9",
+    "python": "<3.15,>=3.11",
     "conda": "scikit-mol"
   },
   "optuna/optuna": {
     "pypi": "optuna",
-    "python": ">=3.9",
+    "python": ">=3.10",
     "conda": "optuna"
   },
   "scikit-learn/scikit-learn": {
     "pypi": "scikit-learn",
-    "python": ">=3.11",
+    "python": ">=3.12",
     "conda": "scikit-learn"
   },
   "dmlc/xgboost": {
@@ -599,13 +606,13 @@
     "pypi": "graphein",
     "python": ">=3.7"
   },
-  "astrazeneca/chemicalx": {
-    "pypi": "chemicalx"
-  },
   "calebbell/thermo": {
     "pypi": "thermo",
     "python": ">=3.9",
     "conda": "thermo"
+  },
+  "astrazeneca/chemicalx": {
+    "pypi": "chemicalx"
   },
   "mcs07/pubchempy": {
     "pypi": "PubChemPy",
@@ -628,14 +635,14 @@
     "pypi": "molecode",
     "python": ">=3.9"
   },
-  "mcs07/molvs": {
-    "pypi": "MolVS",
-    "conda": "molvs"
-  },
   "chembl/fpsim2": {
     "pypi": "FPSim2",
     "python": ">=3.11",
     "conda": "fpsim2"
+  },
+  "mcs07/molvs": {
+    "pypi": "MolVS",
+    "conda": "molvs"
   },
   "sustainable-processes/summit": {
     "pypi": "summit",
@@ -698,7 +705,7 @@
   },
   "rxn4chemistry/rxnmapper": {
     "pypi": "rxnmapper",
-    "python": ">=3.6",
+    "python": ">=3.10",
     "conda": "rxnmapper"
   },
   "microsoft/syntheseus": {
@@ -730,7 +737,7 @@
   },
   "schrodinger/pymol-open-source": {
     "pypi": "pymol-open-source",
-    "python": ">=3.9",
+    "python": ">=3.11",
     "conda": "pymol-open-source"
   },
   "mcsorkun/chemplot": {
@@ -757,7 +764,7 @@
   },
   "mlflow/mlflow": {
     "pypi": "mlflow",
-    "python": ">=3.10",
+    "python": ">=3.11",
     "conda": "mlflow"
   },
   "lightning-ai/pytorch-lightning": {
@@ -777,8 +784,6 @@
     "conda": "molpipeline"
   },
   "jvalegre/robert": {
-    "pypi": "robert",
-    "python": ">=3.11",
     "conda": "robert"
   }
 }

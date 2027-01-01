@@ -1,5 +1,5 @@
 {
- "count": 1150,
+ "count": 1183,
  "entries": [
   {
    "name": "AlphaFold-MCP-Server",
@@ -506,6 +506,13 @@
    "description": ""
   },
   {
+   "name": "ddigpt",
+   "stage": "clinical",
+   "reason": "no description",
+   "url": "https://github.com/Mew233/ddigpt",
+   "description": ""
+  },
+  {
    "name": "docking1",
    "stage": "docking",
    "reason": "no description",
@@ -572,7 +579,7 @@
    "name": "SlowQuant",
    "stage": "qm",
    "reason": "no description",
-   "url": "https://github.com/erikkjellgren/SlowQuant",
+   "url": "https://github.com/slowquant-dev/SlowQuant",
    "description": ""
   },
   {
@@ -636,6 +643,13 @@
    "stage": "other",
    "reason": "nothing here could say what it is for",
    "url": "https://github.com/srijitseal/DILI_Predictor",
+   "description": ""
+  },
+  {
+   "name": "DrugJEPA",
+   "stage": "other",
+   "reason": "nothing here could say what it is for",
+   "url": "https://github.com/Saoge123/DrugJEPA",
    "description": ""
   },
   {
@@ -709,6 +723,13 @@
    "description": "Program for integrating single crystal diffraction data from area detectors. It is assumed that the experiment was condu"
   },
   {
+   "name": "pairwise",
+   "stage": "other",
+   "reason": "nothing here could say what it is for",
+   "url": "https://github.com/Mew233/pairwise",
+   "description": ""
+  },
+  {
    "name": "PBCNet2.0",
    "stage": "other",
    "reason": "nothing here could say what it is for",
@@ -756,6 +777,13 @@
    "reason": "nothing here could say what it is for",
    "url": "https://github.com/Rong830/UMAP_split_for_VS",
    "description": ""
+  },
+  {
+   "name": "uMLIP-Interactive",
+   "stage": "other",
+   "reason": "nothing here could say what it is for",
+   "url": "https://github.com/bracerino/uMLIP-Interactive",
+   "description": "uMLIP-Interactive: GUI & Python script generator for calculations with universal machine-learning interatomic potentials"
   },
   {
    "name": "14-3-3-Pred",
@@ -1269,6 +1297,13 @@
    "description": "E1DS is a web server for enzyme catalytic site prediction. Annotation of enzymes is made using a novel pattern mining al"
   },
   {
+   "name": "Enzyme Motif Miner (Enzymm)",
+   "stage": "binding-site",
+   "reason": "real science, different field (binding-site)",
+   "url": "https://github.com/rayhackett/enzymm",
+   "description": "Enzymm is a tool designed to detect catalytic features (motifs) in predicted protein structures by performing geometric "
+  },
+  {
    "name": "EPDRNA",
    "stage": "binding-site",
    "reason": "real science, different field (binding-site)",
@@ -1309,6 +1344,13 @@
    "reason": "real science, different field (binding-site)",
    "url": "http://github.com/phiweger/faltwerk",
    "description": "Library for spatial exploratory data analysis of protein structures."
+  },
+  {
+   "name": "FastaToPDB",
+   "stage": "binding-site",
+   "reason": "real science, different field (binding-site)",
+   "url": "https://fastatopdb.com",
+   "description": "Web tools for protein structure prediction and analysis. Predicts structure from a FASTA sequence (the AlphaFold DB mode"
   },
   {
    "name": "FLARE",
@@ -1829,6 +1871,13 @@
    "description": "Method for for clarifying DNA-binding motif ambiguity."
   },
   {
+   "name": "ModCRElib",
+   "stage": "binding-site",
+   "reason": "real science, different field (binding-site)",
+   "url": "https://github.com/structuralbioinformatics/ModCRElib",
+   "description": "ModCRElib is a standalone package for analyzing and modeling regulatory elements, specializing in transcription factor ("
+  },
+  {
    "name": "MODEST",
    "stage": "binding-site",
    "reason": "real science, different field (binding-site)",
@@ -1840,7 +1889,7 @@
    "stage": "binding-site",
    "reason": "real science, different field (binding-site)",
    "url": "https://molbiologytools.com/",
-   "description": "Molecular Biology Tools is a free browser-based collection of molecular biology utilities for routine sequence analysis,"
+   "description": "Mol Biology Tools is a free browser-based suite for sequence analysis, primer design, plasmid editing and wet-lab calcul"
   },
   {
    "name": "MolLoc",
@@ -1911,6 +1960,13 @@
    "reason": "real science, different field (binding-site)",
    "url": "https://github.com/raghavagps/nagbinder/",
    "description": "An approach for identifying N-acetylglucosamine interacting residues of a protein from its primary sequence. This is for"
+  },
+  {
+   "name": "Nanoverse",
+   "stage": "binding-site",
+   "reason": "real science, different field (binding-site)",
+   "url": "https://nanoverse.cc",
+   "description": "Free web workbench for reading protein structures from the PDB and AlphaFold DB in 3D, rendered with Mol*. For any entry"
   },
   {
    "name": "NAPS",
@@ -2021,7 +2077,7 @@
    "name": "nucleoSim",
    "stage": "binding-site",
    "reason": "real science, different field (binding-site)",
-   "url": "https://bioconductor.org/packages/RJMCMCNucleosomes",
+   "url": "https://bioconductor.org/packages/consensusSeekeR",
    "description": "This package compares genomic positions and genomic ranges from multiple experiments to extract common regions. The size"
   },
   {
@@ -2970,13 +3026,6 @@
    "description": "AlloViz is a Python package for computing, analyzing, and visualizing protein allosteric communication networks. It inte"
   },
   {
-   "name": "AlphaPPImd",
-   "stage": "md",
-   "reason": "real science, different field (md)",
-   "url": "https://github.com/AspirinCode/AlphaPPImd",
-   "description": "Exploring the conformational ensembles of protein-protein complexes with transformer-based generative neural networks"
-  },
-  {
    "name": "AMBER",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -3003,6 +3052,13 @@
    "reason": "real science, different field (md)",
    "url": "https://github.com/quantaosun/Ambertools-OpenMM-MD",
    "description": "Open Source, Mostly just clicking mouse to finish a simulation with Ambertools and OpenMM. It was designed to use locall"
+  },
+  {
+   "name": "AMDAT",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/dssimmons-codes/AMDAT",
+   "description": "C++ toolkit for post-processing molecular dynamics trajectories, with a focus on high-performance static and dynamic ana"
   },
   {
    "name": "AMIGO2",
@@ -3068,6 +3124,27 @@
    "description": "ARIAweb is a a server for that implements the ARIA software (Ambiguous Restraints for Iterative Assignment) for automate"
   },
   {
+   "name": "ARNy Plotter",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://arny-plotter.rpbs.univ-paris-diderot.fr/",
+   "description": "ARNy Plotter is a comprehensive web-based platform for analyzing and visualizing RNA structural ensembles derived from m"
+  },
+  {
+   "name": "ASH: A Multi-Scale, Multi-Theory Modeling Program",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://ash.readthedocs.io",
+   "description": "ASH is a versatile computational chemistry library written in Python for performing multi-scale, multi-theory calculatio"
+  },
+  {
+   "name": "Athanor Bio Tools",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://athanortools.com/",
+   "description": "Run biology tools in the browser. Structure prediction, sequence prediction, backbone generation for protein design. (Op"
+  },
+  {
    "name": "atomify",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -3124,6 +3201,13 @@
    "description": "BEMM-GEN is a toolkit for generating biomolecular environment-mimicking models for molecular dynamics simulations. It al"
   },
   {
+   "name": "Bentopy",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://cgmartini.nl/docs/tutorials/Martini3/Bentopy/",
+   "description": "Bentopy is a computational workflow designed for assembling large-scale, cellular-scale molecular models. It uses a voxe"
+  },
+  {
    "name": "BFEE2",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -3157,13 +3241,6 @@
    "reason": "real science, different field (md)",
    "url": "http://biofvm.mathcancer.org/",
    "description": "Open source diffusive transport solver for biological problems. It can solve for the diffusion of tens or hundreds of su"
-  },
-  {
-   "name": "bioinformatics-agent-skills",
-   "stage": "md",
-   "reason": "real science, different field (md)",
-   "url": "https://github.com/ssinder/bioinformatics-agent-skills",
-   "description": "Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics, peptide design, li"
   },
   {
    "name": "BioNSi",
@@ -3311,6 +3388,13 @@
    "reason": "real science, different field (md)",
    "url": "https://github.com/HITS-MBM/conan",
    "description": "Using molecular dynamics trajectories, analyzes inter-residue contacts, creates videos of time-resolved contact maps, an"
+  },
+  {
+   "name": "CondenSimAdapter",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/hanlab-computChem/CondenSimAdapter",
+   "description": "CondenSimAdapter is a Python package designed to facilitate multiscale molecular dynamics simulations, specifically brid"
   },
   {
    "name": "CoNSEnsX+",
@@ -3481,6 +3565,20 @@
    "description": "DSSR (Dissecting the Spatial Structure of RNA) is an integrated and automated tool for analyzing and annotating RNA tert"
   },
   {
+   "name": "DuIvyTools",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/CharlesHahn/DuIvyTools",
+   "description": "A validated, reproducible execution layer for MD analysis (GROMACS, cpptraj, Grace), callable by both humans and agents."
+  },
+  {
+   "name": "DyME (Dynamic Mutagenesis Engine)",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/pisabarro-group/DYME",
+   "description": "DyME is a distributed platform for systematically investigating protein recognition mimicry. It uses High-Throughput (HT"
+  },
+  {
    "name": "DynamicProteomics DB",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -3607,13 +3705,6 @@
    "description": "Codebase of paper \"Structure Language Models for Protein Conformation Generation\" (ICLR'25)"
   },
   {
-   "name": "ExaMiniMD",
-   "stage": "md",
-   "reason": "real science, different field (md)",
-   "url": "https://github.com/ECP-copa/ExaMiniMD",
-   "description": "Molecular dynamics proxy application based on Kokkos"
-  },
-  {
    "name": "ezAlign",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -3621,18 +3712,18 @@
    "description": "ezAlign is an open-source software package that converts coarse-grained molecular dynamics structures to atomistic resol"
   },
   {
-   "name": "fahbench",
-   "stage": "md",
-   "reason": "real science, different field (md)",
-   "url": "https://github.com/fahbench/fahbench",
-   "description": "Folding@home GPU benchmark"
-  },
-  {
    "name": "FAME",
    "stage": "md",
    "reason": "real science, different field (md)",
    "url": "http://f-a-m-e.fame-vu.surf-hosted.nl/ajax/page1.php",
    "description": "Flux Analysis and Modeling Environment."
+  },
+  {
+   "name": "FastMDXplora (FastMDAnalysis)",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://fastmdanalysis.readthedocs.io",
+   "description": "FastMDAnalysis is a unified, automated workflow designed for end-to-end analysis of molecular dynamics (MD) trajectories"
   },
   {
    "name": "FEATHER",
@@ -3775,6 +3866,13 @@
    "description": "Python toolkit for molecular dynamics analysis"
   },
   {
+   "name": "genesis-releases",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/Lightminedust/genesis-releases",
+   "description": "Genesis: a free quantum physics & chemistry simulator for Windows, macOS and Linux — atoms, molecules, reaction mechanis"
+  },
+  {
    "name": "Geo-Measures",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -3794,6 +3892,13 @@
    "reason": "real science, different field (md)",
    "url": "https://getcontacts.github.io/atlas/",
    "description": "Uncovering patterns of atomic interactions in static and dynamic structures of proteins. Interaction analysis for protei"
+  },
+  {
+   "name": "gisttools (Grid Inhomogeneous Solvation Theory)",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/liedllab/gisttools",
+   "description": "gisttools is a Python package and set of Jupyter notebooks designed to compute the free energy of solvation of molecules"
   },
   {
    "name": "Glycosylator",
@@ -3901,6 +4006,13 @@
    "description": "HDXer is a Python package that can be used to: compute Hydrogen-Deuterium exchange (HDX) data from an atomistic ensemble"
   },
   {
+   "name": "HelixSide",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/SakariPirnes/helixside",
+   "description": "HelixSide is an open-source Python package that quantifies geometrical orientation metrics (tilt, kink, and side angles)"
+  },
+  {
    "name": "hip",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -3927,13 +4039,6 @@
    "reason": "real science, different field (md)",
    "url": "https://team.inria.fr/nano-d/software/nolb-normal-modes",
    "description": "Boosting protein functional dynamics with colored contact maps. A tool to boost protein functonal dynamics with colored "
-  },
-  {
-   "name": "horus-runtime",
-   "stage": "md",
-   "reason": "real science, different field (md)",
-   "url": "https://github.com/temple-compute/horus-runtime",
-   "description": "Run reproducible scientific workflows anywhere (laptop, remote, or HPC cluster) from a single YAML file. The open-source"
   },
   {
    "name": "HybTrack",
@@ -3999,6 +4104,13 @@
    "description": "Large scale simulations made simple."
   },
   {
+   "name": "InterMap",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://rglez.github.io/intermap/",
+   "description": "InterMap is a Python package designed for accelerating the detection of interaction fingerprints (IFPs) from large-scale"
+  },
+  {
    "name": "isicle",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -4041,11 +4153,11 @@
    "description": "JEDi (Java Essential Dynamics Inspector) is a powerful tool for inspecting the dynamics of proteins from trajectories de"
   },
   {
-   "name": "KIF",
+   "name": "KIMMDY: Biomolecular Reaction Emulator",
    "stage": "md",
    "reason": "real science, different field (md)",
-   "url": "https://github.com/kamerlinlab/KIF",
-   "description": "KIF - Key Interactions Finder. A python package to identify the key molecular interactions that regulate any conformatio"
+   "url": "https://github.com/graeter-group/kimmdy",
+   "description": "KIMMDY is a biomolecular reaction emulator that simulates complex biochemical reactions across conformational ensembles "
   },
   {
    "name": "kinisi",
@@ -4123,13 +4235,6 @@
    "reason": "real science, different field (md)",
    "url": "http://bioinformatics.bc.edu/clotelab/localmove/",
    "description": "Monte-Carlo approach to the problem of finding best-fitting lattice models for biopolymers. Through a sequence of local "
-  },
-  {
-   "name": "ls1-mardyn",
-   "stage": "md",
-   "reason": "real science, different field (md)",
-   "url": "https://github.com/ls1mardyn/ls1-mardyn",
-   "description": "ls1-MarDyn is a massively parallel Molecular Dynamics (MD) code for large systems. Its main target is the simulation of "
   },
   {
    "name": "MACV",
@@ -4214,6 +4319,13 @@
    "reason": "real science, different field (md)",
    "url": "https://pypi.org/project/mdciao/",
    "description": "mdciao is an open-source command-line tool and Python API for analyzing and visualizing molecular dynamics (MD) simulati"
+  },
+  {
+   "name": "MDCompress",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/refresh-bio/mdcompress",
+   "description": "MDCompress is a software implementation providing efficient compression for large molecular dynamics (MD) simulation tra"
   },
   {
    "name": "MDContactCom",
@@ -4305,6 +4417,13 @@
    "reason": "real science, different field (md)",
    "url": "http://mmb.irbbarcelona.org/MDWeb2",
    "description": "Web-based platform to help access to molecular dynamics (MD). The platform provides tools to prepare systems from PDB st"
+  },
+  {
+   "name": "mdxplain",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "http://mdxplain.de",
+   "description": "mdxplain is a high-level Python API designed for analyzing large molecular dynamics (MD) simulation datasets. It provide"
   },
   {
    "name": "MEDUSA",
@@ -4699,6 +4818,13 @@
    "description": "A molecular dynamics simulation engine for virtual-system coupled sampling. myPresto/omegagene is a Molecular Dynamics p"
   },
   {
+   "name": "OpenComplex2",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/ocx-lab/OpenComplex2",
+   "description": "OpenComplex2 (OC2) is a generative foundation model that bridges static structure prediction and dynamic ensemble modeli"
+  },
+  {
    "name": "OpenMDlr",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -4739,6 +4865,13 @@
    "reason": "real science, different field (md)",
    "url": "https://github.com/rogautier/packmem",
    "description": "A bioinformatic tool that performs a topographic analysis of lipid bilayer surfaces from various molecular dynamics simu"
+  },
+  {
+   "name": "Packmol.jl",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/m3g/Packmol.jl",
+   "description": "Packing optimization for initial configurations for molecular dynamics"
   },
   {
    "name": "PACSAB server",
@@ -5214,7 +5347,7 @@
    "stage": "md",
    "reason": "real science, different field (md)",
    "url": "https://github.com/d-SEAMS/seams-core",
-   "description": "The d-SEAMS C++ core engine"
+   "description": "C++ engine for d-SEAMS. Reads molecular dynamics trajectories and identifies ice and clathrates with CHILL+, topological"
   },
   {
    "name": "sharc",
@@ -5437,7 +5570,7 @@
    "name": "trajcast",
    "stage": "md",
    "reason": "real science, different field (md)",
-   "url": "https://github.com/IBM/trajcast",
+   "url": "https://github.com/IBM-Labs/trajcast",
    "description": "TrajCast: Force-Free MD Through Autoregressive Equivariant Networks"
   },
   {
@@ -5467,13 +5600,6 @@
    "reason": "real science, different field (md)",
    "url": "https://ulamdyn.com",
    "description": "ULaMDyn is a Python-based, open-source package designed to automate the unsupervised analysis of large datasets generate"
-  },
-  {
-   "name": "uMLIP-Interactive",
-   "stage": "md",
-   "reason": "real science, different field (md)",
-   "url": "https://github.com/bracerino/uMLIP-Interactive",
-   "description": "Interface for simulations and standalone Python script generation with universal machine-learning interatomic potentials"
   },
   {
    "name": "UnityMol-APBS",
@@ -5511,6 +5637,13 @@
    "description": "Vienna-PTM web server is a platform for automated introduction of post-translational modifications (PTMs) of choice to p"
   },
   {
+   "name": "visualmd",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/Eswar-mse/visualmd",
+   "description": "visualmd is a local-first workspace for exploring molecular dynamics simulations. It links an interactive 3D protein vie"
+  },
+  {
    "name": "Volarea",
    "stage": "md",
    "reason": "real science, different field (md)",
@@ -5537,6 +5670,13 @@
    "reason": "real science, different field (md)",
    "url": "https://github.com/WereszczynskiGroup/WASP",
    "description": "A software package for correctly characterizing the topological development of ribbon structures. Writhe Analysis Softwa"
+  },
+  {
+   "name": "waves-v-eq-4",
+   "stage": "md",
+   "reason": "real science, different field (md)",
+   "url": "https://github.com/Jisheikh/waves-v-eq-4",
+   "description": "For mix engineers, Waves V EQ 4 is the Windows plugin that models classic analog equalizer curves for tone shaping."
   },
   {
    "name": "Web-ARM",
@@ -5609,11 +5749,11 @@
    "description": "Web server for the prediction of antibody epitopes."
   },
   {
-   "name": "ampml",
+   "name": "BioMutation",
    "stage": "protein-design",
    "reason": "real science, different field (protein-design)",
-   "url": "https://github.com/ssinder/ampml",
-   "description": "Reproducible, auditable benchmark for antimicrobial peptide classification: 4921 features, 6 models, a 30-check verifica"
+   "url": "https://biomutation.netlify.app/",
+   "description": "BioMutation is a user-friendly graphical interface designed to streamline the process of biomolecular mutagenesis throug"
   },
   {
    "name": "cycpeptmp",
@@ -5642,6 +5782,13 @@
    "reason": "real science, different field (protein-design)",
    "url": "https://github.com/cytokineking/esmfold2-pipeline",
    "description": "Miniprotein and antibody design pipeline for ESMFold2"
+  },
+  {
+   "name": "FastaToPDB Construct Designer",
+   "stage": "protein-design",
+   "reason": "real science, different field (protein-design)",
+   "url": "https://fastatopdb.com/construct",
+   "description": "Put a His, Strep or FLAG tag on a protein sequence with a TEV, 3C, thrombin, factor Xa or enterokinase site, and see the"
   },
   {
    "name": "iUP-BERT",
@@ -5833,13 +5980,6 @@
    "description": "Quantum Chemistry Web Platform"
   },
   {
-   "name": "care",
-   "stage": "qm",
-   "reason": "real science, different field (qm)",
-   "url": "https://github.com/LopezGroup-ICIQ/care",
-   "description": "Automated creation and manipulation of chemical reaction networks (CRNs) in heterogeneous catalysis, powered by state-of"
-  },
-  {
    "name": "Catalysis Hub",
    "stage": "qm",
    "reason": "real science, different field (qm)",
@@ -5896,6 +6036,13 @@
    "description": "Open Source electronic lab notebook for chemists in academia."
   },
   {
+   "name": "compchem",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "https://github.com/rangsimanketkaew/compchem",
+   "description": "Computational Chemistry"
+  },
+  {
    "name": "Computational-chemistry-skill",
    "stage": "qm",
    "reason": "real science, different field (qm)",
@@ -5950,6 +6097,13 @@
    "reason": "real science, different field (qm)",
    "url": "https://biosig.lab.uq.edu.au/ddmut_ppi/",
    "description": "A deep learning model that efficiently and accurately predicts the changes in PPI binding free energy upon single and mu"
+  },
+  {
+   "name": "Deep-Matter-Chem-Skills",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "https://github.com/SFETNI/Deep-Matter-Chem-Skills",
+   "description": "Reference-audited AI coding-agent skill library for computational chemistry, materials modeling, atomistic simulation, s"
   },
   {
    "name": "DeepNCI",
@@ -6078,11 +6232,25 @@
    "description": "Nontargeted homologue series extraction from hyphenated high resolution mass spectrometry data."
   },
   {
+   "name": "Huntianling",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "https://github.com/golab-ai/Huntianling",
+   "description": "An AI-powered multi-agent toolkit for scientific research."
+  },
+  {
    "name": "icsg3d",
    "stage": "qm",
    "reason": "real science, different field (qm)",
    "url": "https://github.com/by256/icsg3d",
    "description": "3-D Inorganic Crystal Structure Generation and Property Prediction via Representation Learning (JCIM 2020)"
+  },
+  {
+   "name": "Interaction-Map-Explorer",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "https://github.com/1JELC1/Interaction-Map-Explorer",
+   "description": "A Python tool for automated identification and topological analysis (QTAIM) of Critical Points at the interface between "
   },
   {
    "name": "Interactive_Data_Editor",
@@ -6216,6 +6384,13 @@
    "reason": "real science, different field (qm)",
    "url": "http://norine.univ-lille.fr/norine/",
    "description": "NORINE is a platform that includes a database of nonribosomal peptides together with tools for their analysis."
+  },
+  {
+   "name": "OrcaView",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "https://github.com/supereigen/OrcaView",
+   "description": "An open-source GUI for ORCA quantum chemistry. Visualize output files, molecular orbitals and spectra, build molecules, "
   },
   {
    "name": "overreact",
@@ -6365,6 +6540,13 @@
    "description": "QUESTDB: A Database of Highly-Accurate Excitation Energies"
   },
   {
+   "name": "RapidMetalFF-ai",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "https://rapidmetalff-ai.biochemoinfo.com",
+   "description": "RapidMetalFF-AI is a freely accessible, AI-assisted web server for automated bonded force-field parameterization and str"
+  },
+  {
    "name": "ReX",
    "stage": "qm",
    "reason": "real science, different field (qm)",
@@ -6428,6 +6610,13 @@
    "description": "The tool provides an implementation and graphical user interface for: Superparamagnetic Clustering and Sequential Superp"
   },
   {
+   "name": "SPATULA (Symmetry Pattern Analysis Toolkit)",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "http://spatula.readthedocs.io",
+   "description": "SPATULA is a Python package designed to compute the continuous symmetry ordering (PGOP) of neighboring particles. It ana"
+  },
+  {
    "name": "SPICE GUI",
    "stage": "qm",
    "reason": "real science, different field (qm)",
@@ -6461,6 +6650,13 @@
    "reason": "real science, different field (qm)",
    "url": "https://github.com/SMTG-Bham/ThermoParser",
    "description": "A tool for streamlining data analysis and visualisation for thermoelectrics and charge carrier transport in computationa"
+  },
+  {
+   "name": "Toolardo Cheminformatics",
+   "stage": "qm",
+   "reason": "real science, different field (qm)",
+   "url": "https://toolardo.com/tools?category=cheminformatics",
+   "description": "Toolardo Cheminformatics is a free, browser-based collection of tools for chemical structure drawing, visualization, mol"
   },
   {
    "name": "triplex",
@@ -6631,6 +6827,13 @@
    "description": "Efficient procedure for the simulation of structure flexibility of folded globular proteins."
   },
   {
+   "name": "CABS-flex web server",
+   "stage": "structure",
+   "reason": "real science, different field (structure)",
+   "url": "https://lcbio.pl/cabsflex3/",
+   "description": "CABS-flex 3.0 is a web server for simulating protein flexibility and predicting the structures of linear and cyclic pept"
+  },
+  {
    "name": "Caretta",
    "stage": "structure",
    "reason": "real science, different field (structure)",
@@ -6771,6 +6974,13 @@
    "description": "Tool for predicting the possible movements (ie. conformational changes and other structural changes) of macromolecules. "
   },
   {
+   "name": "EMAlign",
+   "stage": "structure",
+   "reason": "real science, different field (structure)",
+   "url": "http://huanglab.phys.hust.edu.cn/EMAlign/",
+   "description": "EMAlign is a deep learning-based software tool designed to perform automatic global and local alignment of noisy cryo-EM"
+  },
+  {
    "name": "emerald",
    "stage": "structure",
    "reason": "real science, different field (structure)",
@@ -6790,6 +7000,20 @@
    "reason": "real science, different field (structure)",
    "url": "http://galaxy.seoklab.org/softwares/falc.html",
    "description": "Web server allows for protein loop modeling by employing the fragment assembly and analytical loop closure (FALC) loop m"
+  },
+  {
+   "name": "FastaToPDB Add Hydrogens",
+   "stage": "structure",
+   "reason": "real science, different field (structure)",
+   "url": "https://fastatopdb.com/hydrogens",
+   "description": "Most crystal structures have no hydrogens. This puts the polar ones back from bond geometry, turns every rotatable hydro"
+  },
+  {
+   "name": "FastaToPDB Structure File Fixer",
+   "stage": "structure",
+   "reason": "real science, different field (structure)",
+   "url": "https://fastatopdb.com/fixer",
+   "description": "Two small repairs that break downstream tools more often than anything else: crystallographic waters removed, and the el"
   },
   {
    "name": "FlexPortal",
@@ -7653,13 +7877,6 @@
    "description": "Residue-level protein model accuracy estimation with machine learning on sequential and 3D structural features."
   },
   {
-   "name": "AMIDD",
-   "stage": "infra",
-   "reason": "teaching material",
-   "url": "https://github.com/Accio/AMIDD",
-   "description": "Introduction to Applied Mathematics and Informatics in Drug Discovery (AMIDD)"
-  },
-  {
    "name": "awesome-AI4MolConformation-MD",
    "stage": "md",
    "reason": "teaching material",
@@ -7821,13 +8038,6 @@
    "description": "This tutorial aims to illustrate the process of building up a CWL workflow using the BioExcel Building Blocks library (b"
   },
   {
-   "name": "BioExcel Building Blocks tutorials: Mutation Free Energy Calculations",
-   "stage": "md",
-   "reason": "teaching material",
-   "url": "http://mmb.irbbarcelona.org/biobb/workflows/#mutation-free-energy-calculations",
-   "description": "This tutorial aims to illustrate how to compute a fast-growth mutation free energy calculation, step by step, using the "
-  },
-  {
    "name": "BioExcel Building Blocks tutorials: Protein Conformational Transitions",
    "stage": "md",
    "reason": "teaching material",
@@ -7847,6 +8057,13 @@
    "reason": "teaching material",
    "url": "https://mmb.irbbarcelona.org/biobb/availability/tutorials/rest-api",
    "description": "This tutorial aims to illustrate the process of setting up a simulation system containing a protein, step by step, using"
+  },
+  {
+   "name": "BioExcel Building Blocks tutorials: Protein MD Setup with Mutations",
+   "stage": "md",
+   "reason": "teaching material",
+   "url": "https://github.com/bioexcel/biobb_workflows/tree/main/biobb_wf_md_setup_mutations",
+   "description": "This BioExcel Building Blocks library (biobb) workflow sets up and runs a molecular dynamics simulation of a protein for"
   },
   {
    "name": "BioExcel Building Blocks tutorials: Protein-Ligand Complex MD Setup (Amber Version)",
@@ -7905,6 +8122,13 @@
    "description": "List of Computer Science courses with video lectures."
   },
   {
+   "name": "DFT-Tutorials",
+   "stage": "qm",
+   "reason": "teaching material",
+   "url": "https://github.com/zenggs05/DFT-Tutorials",
+   "description": "第一性原理计算中文教程与脚本：VASP / Gaussian / CP2K / OpenMX 从入门到进阶，含示例输入、前后处理脚本与 GitHub 资源精选 | DFT tutorials & scripts for VASP, Gaus"
+  },
+  {
    "name": "drug-computing",
    "stage": "md",
    "reason": "teaching material",
@@ -7912,18 +8136,18 @@
    "description": "Educational materials for, and related to, UC Irvine's Drug Discovery Computing Techniques course (PharmSci 175/275), cu"
   },
   {
+   "name": "ENCORI",
+   "stage": "docking",
+   "reason": "teaching material",
+   "url": "https://rnasysu.com/encori/",
+   "description": "ENCORI (Encyclopedia of RNA Interactomes) is a web-accessible database portal for searching AGO CLIP- and RBP CLIP-suppo"
+  },
+  {
    "name": "famd-course",
    "stage": "md",
    "reason": "teaching material",
    "url": "https://github.com/molmod/famd-course",
    "description": "OpenMM tutorial for the course \"Foundations and Applications of Molecular Dynamics\""
-  },
-  {
-   "name": "graphene_tensile_test",
-   "stage": "md",
-   "reason": "teaching material",
-   "url": "https://github.com/nuwan-d/graphene_tensile_test",
-   "description": "LAMMPS scripts to simulate uniaxial tensile test of a graphene Sample"
   },
   {
    "name": "KBbox",
@@ -7987,6 +8211,13 @@
    "reason": "teaching material",
    "url": "https://github.com/nuwan-d/polymer_metal_interface",
    "description": "Provides some useful information and the LAMMPS input files to model a polymer-metal interface."
+  },
+  {
+   "name": "practical-biopython-course",
+   "stage": "structure",
+   "reason": "teaching material",
+   "url": "https://github.com/hentablihamza/practical-biopython-course",
+   "description": "Hands-on Biopython course: 12 beginner-to-intermediate Jupyter/Colab notebooks from sequences to BLAST, alignments, phyl"
   },
   {
    "name": "pylj",
